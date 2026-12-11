@@ -1,0 +1,28 @@
+{
+ "note": "Realms of the novels as this site draws them. Shapes are illustrative: a stated area is drawn as stated; elsewhere an outline of the given radius (degrees of arc) round the placed capital, made irregular by orbcraft's seeded midpoint displacement. Coordinates in the Barsoomian frame (latitude; karads east of Horz).",
+ "realms": [
+  { "id": "gathol", "kind": "nation", "box": [-20, 0, -10, 10], "basis": "stated", "ref": "pg1153:393" },
+  { "id": "okar", "kind": "polar", "capAbove": 80, "basis": "assumed", "ref": "pg68:3718", "why": "the land of the yellow men beyond the ice barrier near the north pole" },
+  { "id": "valley-dor", "kind": "polar", "capBelow": -84, "basis": "derived", "ref": "pg64:3510", "why": "the Otz valley is a bowl at the south pole; the Otz mountains ring the inner valley of Dor" },
+  { "id": "thark", "kind": "horde", "band": [-80, -40], "halfWidth": 30, "around": "thark", "basis": "derived", "ref": "pg62:1615", "why": "the Thark range lies between 40 and 80 degrees south; its east and west limits are not stated" },
+  { "id": "toonolian-marshes", "kind": "marsh", "corridor": ["phundahl", "toonol"], "halfWidth": 3.5, "basis": "derived", "ref": "pg69703:2405" },
+  { "id": "helium", "kind": "nation", "around": "helium", "radius": 9, "basis": "assumed" },
+  { "id": "zodanga", "kind": "nation", "around": "zodanga", "radius": 6, "basis": "assumed" },
+  { "id": "ptarth", "kind": "nation", "around": "ptarth", "radius": 8, "basis": "assumed" },
+  { "id": "kaol", "kind": "nation", "around": "kaol", "radius": 8, "basis": "assumed", "ref": "pg68:1916" },
+  { "id": "dusar", "kind": "nation", "around": "dusar", "radius": 6, "basis": "assumed" },
+  { "id": "manator", "kind": "nation", "around": "manator", "radius": 5, "basis": "assumed" },
+  { "id": "jahar", "kind": "nation", "around": "jahar", "radius": 7, "basis": "assumed" },
+  { "id": "duhor", "kind": "nation", "around": "duhor", "radius": 5, "basis": "assumed" },
+  { "id": "amhor", "kind": "nation", "around": "amhor", "radius": 5, "basis": "assumed" },
+  { "id": "torquas", "kind": "horde", "around": "torquas", "radius": 11, "basis": "assumed" },
+  { "id": "warhoon", "kind": "horde", "around": "warhoon", "radius": 7, "basis": "assumed" },
+  { "id": "bantoom", "kind": "wild", "around": "bantoom", "radius": 3, "basis": "assumed" }
+ ],
+ "canals": [
+  { "id": "canal-thark-helium", "from": "thark", "to": "helium", "ref": "pg62:3926", "why": "Sola: the great waterway that leads to Helium" },
+  { "id": "canal-helium-zodanga", "from": "helium", "to": "zodanga", "ref": "pg62:5333", "why": "flying along one of the great waterways" },
+  { "id": "canal-helium-lesser", "from": "helium", "to": "lesser-helium", "ref": "pg62:6076" },
+  { "id": "canal-helium-hastor", "from": "helium", "to": "hastor", "ref": "pg64:7562", "assumed": true }
+ ]
+}

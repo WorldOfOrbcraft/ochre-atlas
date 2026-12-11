@@ -1,0 +1,1189 @@
+[
+  {
+    "id": "aaanthor",
+    "name": {
+      "en": "Aaanthor",
+      "zh": "阿安索尔"
+    },
+    "summary": {
+      "en": "Aaanthor is a dead city of ancient Mars, placed at fifty degrees south latitude and forty degrees east of Horz.",
+      "zh": "阿安索尔是古代火星上的一座死城，位于南纬五十度、霍尔兹以东四十度。"
+    },
+    "body": {
+      "en": "Aaanthor lies at fifty degrees south latitude and forty degrees east of Horz. The book's note describes it as a dead city of ancient Mars, so it belongs to a vanished age rather than to the living nations of the story. Its location is given only in relation to Horz, which is the reference point the text uses. Because the record is short, the entry can say little more than this.",
+      "zh": "阿安索尔（Aaanthor）位于南纬五十度、霍尔兹（Horz）以东四十度。书中的注释将它列为古代火星上的一座死城，因此它属于已经消逝的时代，而不是故事中仍然存在的国家。它的位置只能参照霍尔兹来确定。由于记载很少，这一条目也只能简略地说明这些内容。"
+    },
+    "facts_zh": [
+      "阿安索尔位于南纬五十度、霍尔兹以东四十度。",
+      "阿安索尔是古代火星上的一座死城。"
+    ],
+    "related": []
+  },
+  {
+    "id": "avenue-of-ancestors",
+    "name": {
+      "en": "Avenue of Ancestors",
+      "zh": "祖先大道"
+    },
+    "summary": {
+      "en": "The Avenue of Ancestors is a broad road that runs from the Gate of Jeddaks up to the Temple of Reward.",
+      "zh": "祖先大道是一条宽阔的大道，从杰达克之门一直通向奖赏神殿。"
+    },
+    "body": {
+      "en": "The Avenue of Ancestors is a broad avenue that runs from the Gate of Jeddaks to the Temple of Reward. The text shows people moving up it through dense crowds, which suggests how busy the route could be. Because it links two named places, the avenue works as a road between a gate and a temple, and it gives the reader a sense of the distance between them.",
+      "zh": "祖先大道（Avenue of Ancestors）是一条宽阔的大道，从杰达克之门（Gate of Jeddaks）一直通到奖赏神殿（Temple of Reward）。书中写到人群密集地沿着这条大道向上行进，可见这条路十分繁忙。它连接两处有名字的地点，既是门与神殿之间的通路，也让读者看到两者之间的距离。"
+    },
+    "facts_zh": [
+      "祖先大道从杰达克之门通往奖赏神殿。"
+    ],
+    "related": [
+      "gate-of-jeddaks"
+    ]
+  },
+  {
+    "id": "banth",
+    "name": {
+      "en": "Banth",
+      "zh": "班斯"
+    },
+    "summary": {
+      "en": "The banth is a fierce Barsoomian lion that prowls the low hills near the dead seas and is treated as dangerous.",
+      "zh": "班斯是一种凶猛的巴尔苏姆狮子，在死海周围的低矮山丘间游荡，是危险的猛兽。"
+    },
+    "body": {
+      "en": "The banth is a fierce Barsoomian lion. The book's notes describe it as a predatory beast that haunts the low hills around the dead seas, and a later passage calls it that fierce Barsoomian lion.\n\nThe text gives several glimpses of the animal. The narrator says that in his past he would have charged a great banth itself by day, and in the Golden Cliffs a woman calls the fierce banths around her. Together these passages show a formidable animal that appears in several parts of the story.",
+      "zh": "班斯（banth）是一种凶猛的巴尔苏姆（Barsoom）狮子。书中的注释将它描述为在死海周围低矮山丘上游荡的猛兽，另一处也称它为那种凶猛的巴尔苏姆狮子。\n\n书中多次写到它。叙述者说，自己过去也曾在白天冲向大班斯，而在金崖一带，有一名女子把身边凶猛的班斯唤到身旁。这些段落显示，班斯是一种令人畏惧、在故事中多次出现的动物。"
+    },
+    "facts_zh": [
+      "卡特说，他从前在白天也敢直接冲向大班斯。",
+      "金崖中的一名女子把凶猛的班斯召到身边。",
+      "班斯是一种巴尔苏姆狮子，在死海周围的低矮山丘间游荡。",
+      "班斯是一种凶猛的巴尔苏姆狮子。"
+    ],
+    "related": []
+  },
+  {
+    "id": "calot",
+    "name": {
+      "en": "Calot",
+      "zh": "卡洛特"
+    },
+    "summary": {
+      "en": "The calot is a ten-legged dog roughly as big as a Shetland pony, and it is omnivorous.",
+      "zh": "卡洛特是一种有十条短腿的狗，体型约如设得兰矮种马，且为杂食动物。"
+    },
+    "body": {
+      "en": "The calot is a dog roughly as big as a Shetland pony, and the book's note says it has ten short legs. The text also says the calot is omnivorous. In one scene Woola easily finds a full meal among these creatures, which the book explains by their mixed diet.",
+      "zh": "卡洛特（calot）是一种狗，体型约如设得兰矮种马，书中的注释说它有十条短腿。书中还说它是杂食动物，因此伍拉（Woola）在它们中间轻松就找到了一顿饱饭。"
+    },
+    "facts_zh": [
+      "卡洛特是杂食动物，伍拉在它们中间轻松找到了一顿饱饭。",
+      "卡洛特是一种狗，体型约如设得兰矮种马，有十条短腿。"
+    ],
+    "related": []
+  },
+  {
+    "id": "cluros",
+    "name": {
+      "en": "Cluros (farther moon)",
+      "zh": "克鲁罗斯（远卫星）"
+    },
+    "summary": {
+      "en": "Cluros is the farther moon of Barsoom, the cold husband set against the swifter Thuria, and it sets about nineteen and a half Earth hours after rising.",
+      "zh": "克鲁罗斯是巴尔苏姆较远的卫星，被称为与苏里亚相对的寒冷丈夫，升起后约十九个半地球小时落下。"
+    },
+    "body": {
+      "en": "Cluros is the farther moon of Barsoom. The text calls it the cold husband, set against Thuria, the nearer moon, and gives the pair a contrast of character.\n\nThe timing is given in Earth terms. Cluros sets about nineteen and a half Earth hours after rising. During a night's journey, the farther moon sinks below the horizon.",
+      "zh": "克鲁罗斯（Cluros）是巴尔苏姆较远的卫星。书中称它为寒冷的丈夫，与较近的苏里亚（Thuria）形成对照，两者性格截然不同。\n\n书中用地球时间给出它的时刻：克鲁罗斯升起后约十九个半地球小时落下。在一段夜间的旅程中，较远的卫星沉到了地平线以下。"
+    },
+    "facts_zh": [
+      "克鲁罗斯升起后约十九个半地球小时落下。",
+      "克鲁罗斯被称为较远的月亮，是与苏里亚相对的寒冷丈夫。",
+      "较远的卫星在夜间旅途中沉到了地平线以下。"
+    ],
+    "related": [
+      "thuria"
+    ]
+  },
+  {
+    "id": "dak-kova",
+    "name": {
+      "en": "Dak Kova",
+      "zh": "达克·科瓦"
+    },
+    "summary": {
+      "en": "Dak Kova is a Warhoon jed who kills Bar Comas and then takes the title of Jeddak of Warhoon.",
+      "zh": "达克·科瓦是沃洪的杰德，他杀死巴尔·科马斯后自封为沃洪的杰达克。"
+    },
+    "body": {
+      "en": "Dak Kova is a Warhoon jed. According to the book, he kills his erstwhile ruler, Bar Comas, and then takes the title of Jeddak of Warhoon for himself. The book records this single event, a takeover that brings him the title, and it gives no other detail about his life or reign.",
+      "zh": "达克·科瓦（Dak Kova）是沃洪（Warhoon）的杰德（王）。书中写到，他杀死了原来的统治者巴尔·科马斯（Bar Comas），随后自封为沃洪的杰达克（皇帝）。书中只记录了这一次夺权事件，使他获得了这一称号，没有提供他生平或统治的其他细节。"
+    },
+    "facts_zh": [
+      "达克·科瓦杀死了原来的统治者巴尔·科马斯，并自封为沃洪的杰达克。"
+    ],
+    "related": []
+  },
+  {
+    "id": "dejah-thoris",
+    "name": {
+      "en": "Dejah Thoris",
+      "zh": "德加·索丽丝"
+    },
+    "summary": {
+      "en": "Dejah Thoris is the Princess of Helium, daughter of Mors Kajak, granddaughter of Tardos Mors, and the wife of John Carter.",
+      "zh": "德加·索丽丝是赫利厄姆的公主，莫尔斯·卡亚克之女，塔多斯·莫尔斯的孙女，约翰·卡特的妻子。"
+    },
+    "body": {
+      "en": "Dejah Thoris is the daughter of Mors Kajak of Helium and a princess of the red men. The book names her as the granddaughter of Tardos Mors, the greatest of the red jeddaks, and her father is Mors Kajak, Jed of Helium. She is therefore of a royal line, and the story presents her as the Princess of Helium.\n\nHer story is marked by captivity and pressure. The Tharks take her as a captive, and under pressure from Zodanga she promises to wed Sab Than, Prince of Zodanga, before Carter later wins her back. Yersted says that Issus would confine her in the Temple of the Sun, a little temple far within the inner court of the Temple of Issus.\n\nShe is the wife of John Carter, who calls himself her husband in the text. She is also Tara's mother, and the book says that only Dejah Thoris could be more beautiful than Tara. After a meal she plays a game of jetan with The Warlord, which is Carter.",
+      "zh": "德加·索丽丝（Dejah Thoris）是赫利厄姆（Helium）的公主，莫尔斯·卡亚克（Mors Kajak）之女，也是红种人的一位公主。书中称她是最伟大的红色杰达克之孙，也就是塔多斯·莫尔斯（Tardos Mors）的孙女。她的父亲莫尔斯·卡亚克是赫利厄姆的杰德（王）。\n\n她的经历充满了被囚与压力。萨克（Thark）把她俘为囚犯。在佐丹加（Zodanga）的压力下，她答应嫁给佐丹加王子萨布·桑（Sab Than），后来卡特把她夺了回来。耶斯特德（Yersted）说，伊苏斯（Issus）会把她关进太阳神殿，那是伊苏斯神庙内院深处的一座小神殿。\n\n她是约翰·卡特的妻子，卡特自称是赫利厄姆公主的丈夫。她也是塔拉（Tara）的母亲，书中说，除了她，没有人比塔拉更美。在一顿饭之后，她还与卡特（The Warlord）下过杰坦棋。"
+    },
+    "facts_zh": [
+      "德加·索丽丝是莫尔斯·卡亚克之女，也是赫利厄姆的一位红种人公主。",
+      "她是最伟大的红色杰达克之孙，萨克人把她俘为囚犯。",
+      "在佐丹加的压力下，她答应嫁给佐丹加王子萨布·桑，后来卡特把她夺回。",
+      "德加·索丽丝是赫利厄姆的公主，也是约翰·卡特的妻子。",
+      "耶斯特德说，伊苏斯会把德加·索丽丝关在太阳神殿。",
+      "德加·索丽丝是塔多斯·莫尔斯的孙女，莫尔斯·卡亚克之女。",
+      "德加·索丽丝是赫利厄姆的公主。",
+      "德加·索丽丝是塔拉的母亲，是一位美貌无双的赫利厄姆公主。",
+      "德加·索丽丝与卡特在一顿饭后下了杰坦棋。"
+    ],
+    "related": [
+      "john-carter",
+      "temple-of-the-sun",
+      "temple-of-issus"
+    ]
+  },
+  {
+    "id": "djor-kantos",
+    "name": {
+      "en": "Djor Kantos",
+      "zh": "乔尔·坎托斯"
+    },
+    "summary": {
+      "en": "Djor Kantos is the son of Kantos Kan, Overlord of the Navy of Helium.",
+      "zh": "乔尔·坎托斯是赫利厄姆海军统帅坎托斯·坎的儿子。"
+    },
+    "body": {
+      "en": "Djor Kantos is named in the book as the son of Kantos Kan, who is described as Overlord of the Navy of Helium. The text gives only this family link, so the entry can say little more about him. It places him within the family of a senior naval commander of Helium, and that is the only detail the book records.",
+      "zh": "乔尔·坎托斯（Djor Kantos）是坎托斯·坎（Kantos Kan）之子。书中称坎托斯·坎是赫利厄姆（Helium）海军的统帅。除了这层家族关系之外，书中没有提供更多关于他的细节。"
+    },
+    "facts_zh": [
+      "乔尔·坎托斯是赫利厄姆海军统帅坎托斯·坎的儿子。"
+    ],
+    "related": []
+  },
+  {
+    "id": "gate-of-jeddaks",
+    "name": {
+      "en": "Gate of Jeddaks",
+      "zh": "杰达克之门"
+    },
+    "summary": {
+      "en": "The Gate of Jeddaks is a gate in Helium, five miles from the Temple of Reward along the Avenue of Ancestors.",
+      "zh": "杰达克之门是赫利厄姆的一座城门，沿祖先大道距奖赏神殿约五英里。"
+    },
+    "body": {
+      "en": "The Gate of Jeddaks is a gate in Helium. The book places it five miles from the Temple of Reward, measured along the Avenue of Ancestors that links the two points. The gate is therefore a fixed marker on that road, and the book's glossary lists it briefly as a gate in Helium.",
+      "zh": "杰达克之门（Gate of Jeddaks）是赫利厄姆（Helium）的一座城门。书中写明，它沿祖先大道距奖赏神殿五英里。因此，这座城门可以看作祖先大道上的一个固定地标。书中的注释也简单地把它列为赫利厄姆的一座城门。"
+    },
+    "facts_zh": [
+      "杰达克之门位于距奖赏神殿沿祖先大道五英里处。",
+      "杰达克之门是赫利厄姆的一座城门。"
+    ],
+    "related": [
+      "avenue-of-ancestors"
+    ]
+  },
+  {
+    "id": "ghron",
+    "name": {
+      "en": "Ghron",
+      "zh": "格隆"
+    },
+    "summary": {
+      "en": "Ghron is the Jed of Ghasta, who welcomes visitors.",
+      "zh": "格隆是加斯塔的杰德，他欢迎来访者。"
+    },
+    "body": {
+      "en": "Ghron is the Jed of Ghasta. The book shows him welcoming visitors, and that is the only action the entry can record. The title jed marks him as a ruler, and the text presents him in that role when visitors arrive.",
+      "zh": "格隆（Ghron）是加斯塔（Ghasta）的杰德（王）。书中写他欢迎来访者，这是这一条目能记录的唯一行动。杰德是王一级的统治者称号，书中正是在这一身份下写他接待客人。"
+    },
+    "facts_zh": [
+      "格隆是加斯塔的杰德，他欢迎来访者。"
+    ],
+    "related": []
+  },
+  {
+    "id": "great-white-apes",
+    "name": {
+      "en": "Great white apes",
+      "zh": "大白猿"
+    },
+    "summary": {
+      "en": "The great white apes of Barsoom are fifteen-foot, gorilla-like white creatures that prey on green men and roam the grim cities of the dead past.",
+      "zh": "巴尔苏姆的大白猿身高约十五英尺，形似大猩猩，捕食绿人，游荡在阴森的远古死城中。"
+    },
+    "body": {
+      "en": "The great white apes are fifteen-foot, gorilla-like white creatures that prey on the green men and plant men. The book says they are so savage that even the banth avoids their path, which shows how fierce they are.\n\nThe apes roam the grim cities of the dead past. Carter also warns of their fangs in the country of Dor, so the danger they pose is named in more than one setting.",
+      "zh": "大白猿身高约十五英尺，形似大猩猩，通体雪白，书中称它们捕食绿人与植物人。它们凶猛到连班斯（banth）都避开它们的路径，可见其凶残。\n\n书中写到，大白猿游荡在阴森的远古死城之中。卡特也警告人们提防多尔（Dor）一带大白猿的獠牙，可见它们在不同场景中都构成危险。"
+    },
+    "facts_zh": [
+      "大白猿身高十五英尺，形似大猩猩，雪白色，捕食绿人和植物人。",
+      "巴尔苏姆的大白猿在阴森的远古死城中游荡。",
+      "卡特警告人们提防多尔一带大白猿的獠牙。",
+      "巴尔苏姆的大白猿凶猛到连班斯都避开它们的路径。"
+    ],
+    "related": [
+      "banth"
+    ]
+  },
+  {
+    "id": "green-men",
+    "name": {
+      "en": "Green men of Mars",
+      "zh": "火星绿人"
+    },
+    "summary": {
+      "en": "The green men of Mars are a nomadic, tusked, four-armed people who wage constant war and are the hereditary enemies of other races.",
+      "zh": "火星绿人是游牧民族，长着獠牙和四条手臂，常年交战，是其他种族世代的敌人。"
+    },
+    "body": {
+      "en": "The green men of Mars are a nomadic race without high intellectual development. They are described as tusked and four-armed, and they wage constant war between hordes. The book also calls the green men the hereditary enemies of the other races, so their hostility is a standing feature of Barsoomian life.",
+      "zh": "火星绿人是一个游牧民族，智力发展程度不高，长着獠牙和四条手臂。他们的部族之间不断交战，群落往往成群作战。书中称绿人是其他种族世代的敌人，这种敌意是巴尔苏姆（Barsoom）生活中的常态。"
+    },
+    "facts_zh": [
+      "火星绿人是游牧的、长着獠牙与四条手臂的民族，在各部族之间持续交战。",
+      "绿人是所有其他种族的世代敌人。"
+    ],
+    "related": []
+  },
+  {
+    "id": "gridley-wave",
+    "name": {
+      "en": "Gridley Wave",
+      "zh": "格里德利波"
+    },
+    "summary": {
+      "en": "The Gridley Wave is a signal from Earth that Helium's scientists analysed, reproduced and tried to answer.",
+      "zh": "格里德利波是来自地球的信号，赫利厄姆的科学家分析、复制了它，并尝试回应。"
+    },
+    "body": {
+      "en": "The Gridley Wave is a signal from Earth. According to the book, Helium's scientists analysed it and reproduced it, and then tried to answer it. The entry therefore records a scientific response to an Earth signal. The book does not say more about the signal's content or origin.",
+      "zh": "格里德利波（Gridley Wave）是来自地球的一种信号。书中写到，赫利厄姆（Helium）的科学家对它进行了分析和复制，随后尝试回应。因此，这一条目记录的是科学上对地球信号的反应，书中并未进一步说明信号的内容或来源。"
+    },
+    "facts_zh": [
+      "赫利厄姆的科学家复制了格里德利波这一来自地球的信号，并尝试回应。"
+    ],
+    "related": []
+  },
+  {
+    "id": "hastor",
+    "name": {
+      "en": "Hastor",
+      "zh": "哈斯托尔"
+    },
+    "summary": {
+      "en": "A Helium city in the distant southwest, where battleships are refitted and a great fleet lies at the docks.",
+      "zh": "哈斯托尔是赫利厄姆的城市，位于遥远的西南方，战舰在此改装，大舰队停泊在码头。"
+    },
+    "body": {
+      "en": "Hastor is a city of Helium in the distant southwest, and the book notes that battleships are refitted there. A fleet of a thousand battleships lies at its great docks, which makes Hastor a centre of Helium's naval strength.\n\nHastor is also a place where battleships were launched, and a new motor was tested there the year before the story. The book describes the city's girls as beautiful. Olvia Marthis is from Hastor and is Tara's friend.\n\nSeveral passages place Hastor among the cities of Helium, so its shipyards and fleet belong to that nation.",
+      "zh": "哈斯托尔（Hastor）是赫利厄姆（Helium）的另一座城市，位于遥远的西南方，书中写到，战舰在这里进行改装。一支由一千艘战舰组成的大舰队停在它的大码头上，使哈斯托尔成为赫利厄姆海军力量的重要基地。\n\n战舰曾在哈斯托尔下水，故事发生前一年，那里还试验过一台新发动机。书中称这座城市的女子十分美丽，奥尔维亚·马西斯（Olvia Marthis）来自哈斯托尔，是塔拉（Tara）的朋友。\n\n书中多次把哈斯托尔列为赫利厄姆的城市之一，因此它的船坞与舰队都属于赫利厄姆。"
+    },
+    "facts_zh": [
+      "哈斯托尔是另一座位于遥远西南方的赫利厄姆城市，战舰在那里改装。",
+      "一支由一千艘战舰组成的大舰队停在哈斯托尔的码头。",
+      "哈斯托尔是赫利厄姆的一座城市。",
+      "哈斯托尔的女子被描写为美丽，奥尔维亚·马西斯来自哈斯托尔，是塔拉的朋友。",
+      "战舰曾在哈斯托尔下水。",
+      "故事发生之前一年，一台新发动机在哈斯托尔进行了试验。",
+      "哈斯托尔是赫利厄姆的城市之一。"
+    ],
+    "related": []
+  },
+  {
+    "id": "hortan-gur",
+    "name": {
+      "en": "Hortan Gur",
+      "zh": "霍坦·古尔"
+    },
+    "summary": {
+      "en": "Hortan Gur is the Jeddak of Torquas.",
+      "zh": "霍坦·古尔是托尔夸斯的杰达克。"
+    },
+    "body": {
+      "en": "Hortan Gur is the Jeddak of Torquas, a place the book names in its glossary. The text gives no other detail about him, so the entry records only his title and the city he rules. As a jeddak he holds one of the highest ruling titles in the book.",
+      "zh": "霍坦·古尔（Hortan Gur）是托尔夸斯（Torquas）的杰达克（皇帝）。书中没有提供他的其他细节，因此这一条目只记录他的称号和所统治的地方。杰达克是书中最高一级的统治者称号之一。"
+    },
+    "facts_zh": [
+      "霍坦·古尔是托尔夸斯的杰达克。"
+    ],
+    "related": []
+  },
+  {
+    "id": "hovan-du",
+    "name": {
+      "en": "Hovan Du",
+      "zh": "霍万·杜"
+    },
+    "summary": {
+      "en": "Hovan Du is an ape-man who travels with the expedition, and he needs raw meat as provisions.",
+      "zh": "霍万·杜是随探险队同行的猿人，需要生肉作为口粮。"
+    },
+    "body": {
+      "en": "Hovan Du is an ape-man whom the group takes along on the expedition. The text says a collar and chain are prepared for him. He requires raw meat as provisions, so feeding him is one of the practical concerns of the journey. The book records no other details about him.",
+      "zh": "霍万·杜（Hovan Du）是一个猿人，探险队把他带在身边。书中写到，队伍为他准备了项圈和链条。他需要生肉作为口粮，因此给他备粮也是这次旅程中需要照顾的实际事务。书中没有记录他的其他细节。"
+    },
+    "facts_zh": [
+      "霍万·杜是一个猿人，探险队把他带在身边。",
+      "霍万·杜需要生肉作为口粮。"
+    ],
+    "related": []
+  },
+  {
+    "id": "jal-had",
+    "name": {
+      "en": "Jal Had",
+      "zh": "贾尔·哈德"
+    },
+    "summary": {
+      "en": "Jal Had is the Prince of Amhor, who sought the Princess of Duhor and attacked Duhor with a great fleet.",
+      "zh": "贾尔·哈德是安霍尔的王子，他追求杜霍尔的公主，并以大舰队进攻杜霍尔。"
+    },
+    "body": {
+      "en": "Jal Had is the Prince of Amhor. The book says that, out of ruthlessness, he sought the Princess of Duhor and attacked Duhor with a great fleet. This is the only action the book records for him, and it is presented as the cause of the attack on Duhor.",
+      "zh": "贾尔·哈德（Jal Had）是安霍尔（Amhor）的王子。书中说，他以残忍的手段追求杜霍尔（Duhor）的公主，并用一支大舰队进攻杜霍尔。书中记录的他的行动只有这一件。"
+    },
+    "facts_zh": [
+      "贾尔·哈德是安霍尔的王子，他因残忍而追求杜霍尔的公主，并以大舰队进攻杜霍尔。"
+    ],
+    "related": []
+  },
+  {
+    "id": "john-carter",
+    "name": {
+      "en": "John Carter",
+      "zh": "约翰·卡特"
+    },
+    "summary": {
+      "en": "John Carter is an Earth-born Virginian who becomes the Warlord of Barsoom and the husband of Dejah Thoris.",
+      "zh": "约翰·卡特是出生于地球的弗吉尼亚人，后来成为巴尔苏姆的战神，也是德加·索丽丝的丈夫。"
+    },
+    "body": {
+      "en": "John Carter is an Earth-born Virginian who calls himself Captain Jack Carter of Virginia. He names Virginia, a state of the American union on Earth, as his home. He first reached Mars twenty years before his return. In the story he counts his days on Barsoom from the fifth day after he was transported from a cottage on the Hudson.\n\nOn Barsoom he goes by the Martian name Dotar Sojat, built from the family names of his first two chieftains who were killed. He is the Warlord of Barsoom, who organizes the search for Tara from Helium, and he is named as the Warlord among those who approved peace in Manator. Another book calls him a man from Helium whose fame reached the far corners of Barsoom.\n\nCarthoris tells Carter that his father has been thought dead for years. Carter calls himself the husband of the Princess of Helium, and he gives Hadron a flier. When the fleet returns to Helium, he commands it as flagship.\n\nThe book's glossary gives him the title Warlord of Mars, which matches his role across these accounts.",
+      "zh": "约翰·卡特（John Carter）是出生于地球的弗吉尼亚人，自称杰克·卡特上尉，并以美国的弗吉尼亚州为家。他首次到达火星是在这次返回的二十年前。书中写到，他从在哈德逊河畔小屋被转移的第五天起计算自己在巴尔苏姆（Barsoom）的日子。\n\n卡特在巴尔苏姆的名字是多塔尔·索加特（Dotar Sojat），取自他最初两位被杀头领的姓氏。他是巴尔苏姆的战神，从赫利厄姆（Helium）组织了寻找塔拉（Tara）的行动，并在批准马纳托尔（Manator）和平的人中被点名为战神。另一部书称他是来自赫利厄姆的人，名声传遍巴尔苏姆的遥远角落。\n\n卡索里斯（Carthoris）告诉卡特，他的父亲多年来被认为已经死去。卡特自称是赫利厄姆公主的丈夫，他把一艘飞行器交给了哈德隆（Hadron）。舰队返回赫利厄姆时，他担任旗舰指挥官。\n\n书中的注释也将他列为火星的战神，这与他在各段叙述中的角色相符。"
+    },
+    "facts_zh": [
+      "约翰·卡特是出生于地球的弗吉尼亚人，自称杰克·卡特上尉。",
+      "他称弗吉尼亚州（美国，位于地球）为自己的家乡。",
+      "卡索里斯告诉卡特，他的父亲多年来被认为已经死去。",
+      "卡特从他在哈德逊河畔小屋被转移的第五天起计算自己在巴尔苏姆的日子。",
+      "他首次到达火星是在这次返回的二十年前。",
+      "约翰·卡特是火星的战神。",
+      "卡特在巴尔苏姆的名字是多塔尔·索加特，取自他最初两位被杀头领的姓氏。",
+      "约翰·卡特是巴尔苏姆的战神，他从赫利厄姆组织了寻找塔拉的行动。",
+      "卡特是批准马纳托尔和平的人中，被点名的巴尔苏姆战神之一。",
+      "约翰·卡特即战神，是来自赫利厄姆的人，名声传遍巴尔苏姆的遥远角落。",
+      "他把一艘飞行器交给了哈德隆，并在舰队返回赫利厄姆时担任旗舰指挥官。"
+    ],
+    "related": [
+      "dejah-thoris",
+      "manator"
+    ]
+  },
+  {
+    "id": "judges-of-helium",
+    "name": {
+      "en": "Thirty-one judges",
+      "zh": "三十一名法官"
+    },
+    "summary": {
+      "en": "Thirty-one judges, chosen by lot from the noble class, hear Carter's case.",
+      "zh": "三十一名法官从贵族阶层中抽签选出，审理卡特的案件。"
+    },
+    "body": {
+      "en": "A panel of thirty-one judges hears Carter's case. The book says they were supposedly selected by lot from men of the noble class. The text records only this detail about the judges, so the entry can say no more about how they reached a verdict.",
+      "zh": "三十一名法官审理卡特（Carter）的案件。书中说，他们据称是从贵族阶层的人中通过抽签选出的。书中只记录了这一点，因此这一条目不再说明他们如何作出裁决。"
+    },
+    "facts_zh": [
+      "三十一名法官从贵族阶层中抽签选出，审理卡特的案件。"
+    ],
+    "related": []
+  },
+  {
+    "id": "karad",
+    "name": {
+      "en": "Karad",
+      "zh": "卡拉德"
+    },
+    "summary": {
+      "en": "A karad is one degree, a unit of latitude or longitude, and 100 haads make one karad.",
+      "zh": "卡拉德是一度，是纬度或经度的单位，一百个哈德为一卡拉德。"
+    },
+    "body": {
+      "en": "A karad is one degree, and 100 haads make one karad. The book's glossary gives this relationship, and the karad is used as a unit of latitude or longitude. The text measures Gathol's territory in karads.\n\nAnother passage equates the karad with a degree of longitude, which matches the one-degree definition.",
+      "zh": "卡拉德（karad）是一度，一百个哈德（haad）等于一卡拉德。书中的注释给出了这一换算关系，卡拉德被用作纬度或经度的单位。书中也用卡拉德来测量加索尔（Gathol）的领地。\n\n另一段文字把卡拉德与经度一度相对应，这与“一卡拉德为一度”的说法相符。"
+    },
+    "facts_zh": [
+      "一卡拉德为一度，一百哈德为一卡拉德。",
+      "卡拉德是一度。",
+      "卡拉德是纬度或经度的单位，加索尔的领地以卡拉德计量。",
+      "卡拉德相当于一度经度。"
+    ],
+    "related": []
+  },
+  {
+    "id": "komal",
+    "name": {
+      "en": "Komal",
+      "zh": "科马尔"
+    },
+    "summary": {
+      "en": "Komal is the Lotharian god, described as a huge banth.",
+      "zh": "科马尔是洛萨尔人的神，被描述为一头巨大的班斯。"
+    },
+    "body": {
+      "en": "Komal is the Lotharian god. The book describes it as a huge banth, linking the deity to the great Barsoomian lion. The text gives no further detail about its worship or powers, so the entry records only these two facts.",
+      "zh": "科马尔（Komal）是洛萨尔人的神。书中把它描述为一头巨大的班斯（banth），即巴尔苏姆（Barsoom）的狮子。书中没有提供它的其他细节，因此这一条目只记录这两点。"
+    },
+    "facts_zh": [
+      "科马尔是洛萨尔人的神，是一头巨大的班斯。"
+    ],
+    "related": [
+      "banth"
+    ]
+  },
+  {
+    "id": "lesser-helium",
+    "name": {
+      "en": "Lesser Helium",
+      "zh": "小赫利厄姆"
+    },
+    "summary": {
+      "en": "Lesser Helium is a city about seventy-five miles across a level plain from a point in the story, where a tower crashed in a storm.",
+      "zh": "小赫利厄姆是一座城市，距故事中某点约七十五英里，一场暴风雨中它的高塔倒塌。"
+    },
+    "body": {
+      "en": "Lesser Helium lies about seventy-five miles across a level plain from a point in the story. The book describes a lofty scarlet tower that had marked the city for ages. During a storm the tower crashed to the ground, causing panic and fire.",
+      "zh": "小赫利厄姆（Lesser Helium）位于故事中某一地点以外约七十五英里的平原上。书中写到，这座城市有一座高耸的猩红色塔楼，长期作为它的标志。一场暴风雨中，塔楼倒塌，引起恐慌和大火。"
+    },
+    "facts_zh": [
+      "小赫利厄姆位于平原上距故事中某点约七十五英里处。",
+      "一座长期标示小赫利厄姆的高耸猩红色塔楼在暴风雨中倒塌，引起恐慌和大火。"
+    ],
+    "related": []
+  },
+  {
+    "id": "manator",
+    "name": {
+      "en": "Manator",
+      "zh": "马纳托尔"
+    },
+    "summary": {
+      "en": "Manator is a Barsoomian nation whose cities include Manatos, where prisoners and slaves fight in living games of jetan in an arena.",
+      "zh": "马纳托尔是巴尔苏姆的国家，城市包括马纳托斯，囚犯与奴隶在竞技场中进行活人杰坦棋。"
+    },
+    "body": {
+      "en": "Manator is a nation of Mars whose cities include Manator itself and Manatos, the second city of Manator. The text uses the name for both city and country. The Towers of Jetan in Manator are where prisoners were held.\n\nJustice and games are linked in Manator. When a piece is moved onto an opposing one, living pieces fight to the death for each square, and justice is carried out in an amphitheatre where prisoners and slaves fight in living games of jetan. The game is therefore tied to judgment.\n\nGeography is given with some uncertainty. One passage places Manator about twenty-one degrees from Gathol, and a note gives twenty-two degrees, about 814 Earth miles, in another passage. Manator lies west of Gathol.\n\nAfter O-Tar dies, the chiefs and jeddak of Manator choose a new ruler, A-Kor, and U-Thor speaks in the council that names him.",
+      "zh": "马纳托尔（Manator）是巴尔苏姆（Barsoom）的一个国家，其城市包括马纳托尔本城和马纳托斯（Manatos）。书中用同一个名字同时称城市与国家。马纳托尔的杰坦棋塔（Towers of Jetan）曾关押囚犯。\n\n马纳托尔的正义与棋戏相连。棋子移入对方棋子所在的格时，活人棋子要为每一格生死相搏；而裁决在圆形竞技场中执行，囚犯和奴隶在活人杰坦棋中相斗。因此，这里的棋与裁决相互交织。\n\n书中给出的地理位置并不一致：一处说马纳托尔距加索尔（Gathol）约二十一度，另一处注释则给出二十二度，约合814英里。马纳托尔位于加索尔以西。\n\n奥·塔尔（O-Tar）死后，马纳托尔的首领与杰达克选出新统治者阿科尔（A-Kor），乌索尔（U-Thor）在议会中发言支持他。"
+    },
+    "facts_zh": [
+      "马纳托尔有一座杰坦棋塔，囚犯曾被关押在那里。",
+      "两段文字给出的角度不一：21度与22度，指的是同一段距离。",
+      "在马纳托尔的竞技场中，活人棋子移到对方棋子所在格时，会为每一格而生死相搏。",
+      "马纳托尔的裁决在竞技场中执行，囚犯和奴隶在活人杰坦棋中相斗。",
+      "马纳托尔是巴尔苏姆的一个国家，城市包括马纳托尔与马纳托斯，书中两者同名。",
+      "马纳托尔位于加索尔以西。",
+      "从马纳托尔到加索尔约二十一度，注释另给出二十二度。",
+      "奥·塔尔死后，马纳托尔的首领与杰达克选出新统治者阿科尔。"
+    ],
+    "related": [
+      "a-kor",
+      "u-thor"
+    ]
+  },
+  {
+    "id": "marentina",
+    "name": {
+      "en": "Marentina",
+      "zh": "马伦蒂娜"
+    },
+    "summary": {
+      "en": "Marentina is a little valley principality of Okar, in revolt against Salensus Oll and ruled by his nephew Talu.",
+      "zh": "马伦蒂娜是奥卡的一个小公国，正在反抗萨伦苏斯·奥尔，由他的侄子塔卢统治。"
+    },
+    "body": {
+      "en": "Marentina is a principality in revolt against Salensus Oll, and it is ruled by his nephew Talu. The text describes the place as the little valley of Marentina. The revolt is the main political fact the book gives about it.\n\nThe book also places Marentina within Okar, the land of the yellow men. Its status as a principality of Okar ties the revolt to the wider state.",
+      "zh": "马伦蒂娜（Marentina）是一个公国，正在反抗萨伦苏斯·奥尔（Salensus Oll），由他的侄子塔卢（Talu）统治。书中把这里称为一个小山谷。这场叛乱是书中给出的关于它的主要政治事实。\n\n书中把马伦蒂娜放在奥卡（Okar）之内，奥卡是黄种人的土地。它作为奥卡公国的身份，使这场叛乱与更大的国家联系在一起。"
+    },
+    "facts_zh": [
+      "马伦蒂娜是一个反抗萨伦苏斯·奥尔的公国，由他的侄子塔卢统治。",
+      "马伦蒂娜被描述为一个小山谷。",
+      "马伦蒂娜是奥卡的一个公国。"
+    ],
+    "related": [
+      "okar"
+    ]
+  },
+  {
+    "id": "milk-shrub",
+    "name": {
+      "en": "Milk-giving shrub",
+      "zh": "产奶灌木"
+    },
+    "summary": {
+      "en": "Huge milk-giving shrubs supply food and drink to the green men on Barsoom.",
+      "zh": "巨大的产奶灌木部分为巴尔苏姆的绿人提供食物与饮料。"
+    },
+    "body": {
+      "en": "The book describes huge milk-giving shrubs in the land where the party found them. These shrubs serve in part as food and drink for the green men, so the plants are part of their diet and daily life. The text gives no further detail on how the shrubs grow or where else they occur.",
+      "zh": "书中写到，队伍在那里发现了许多巨大的产奶灌木。这种灌木一部分为绿人提供食物和饮料，因此也是他们日常生活的一部分。书中没有说明这种植物如何生长，或者还分布在何处。"
+    },
+    "facts_zh": [
+      "巨大的产奶灌木部分为绿人提供食物和饮料。"
+    ],
+    "related": [
+      "green-men"
+    ]
+  },
+  {
+    "id": "moons",
+    "name": {
+      "en": "Martian moons",
+      "zh": "火星卫星"
+    },
+    "summary": {
+      "en": "Both moons of Mars are far nearer their planet than our Moon is to Earth; the nearer one completes an orbit in just over seven and a half hours.",
+      "zh": "火星的两颗卫星都比地月距离近得多，较近的那颗约七个半小时绕行一周。"
+    },
+    "body": {
+      "en": "Both moons of Mars are much nearer their planet than the Moon is to Earth. The book makes this comparison directly, giving the reader the contrast at once. The nearer moon is about five thousand miles away and goes round Mars in a little over seven and one-half hours.",
+      "zh": "火星的两颗卫星都比地球的月亮离行星近得多。书中直接做了这样的比较。较近的那颗卫星距火星约五千英里，绕行火星一周需要略多于七个半小时。"
+    },
+    "facts_zh": [
+      "火星的两颗卫星都比地球月亮近得多。",
+      "较近的卫星距火星约五千英里，绕行一周略多于七个半小时。"
+    ],
+    "related": []
+  },
+  {
+    "id": "nur-an",
+    "name": {
+      "en": "Nur An",
+      "zh": "努尔·安"
+    },
+    "summary": {
+      "en": "Nur An is a Jaharian prisoner in Tjanath who later goes with Hadron to gather information for Phor Tak.",
+      "zh": "努尔·安是特亚纳斯的贾哈尔囚犯，后来与哈德隆一同为福尔·塔克前往贾哈尔搜集情报。"
+    },
+    "body": {
+      "en": "Nur An introduces himself as a prisoner in Tjanath, and the book identifies him as a Jaharian. The plan is for Nur An and Hadron to go to Jahar and obtain information for Phor Tak. The text gives this mission as the purpose of their journey.",
+      "zh": "努尔·安（Nur An）自称是特亚纳斯（Tjanath）的囚犯，是贾哈尔人。书中写到，他与哈德隆（Hadron）计划前往贾哈尔，替福尔·塔克（Phor Tak）取得所需的情报。这是他们此行的目的。"
+    },
+    "facts_zh": [
+      "努尔·安是特亚纳斯的一名贾哈尔囚犯，后来与哈德隆同行。",
+      "努尔·安和哈德隆将前往贾哈尔，为福尔·塔克取得所需情报。"
+    ],
+    "related": []
+  },
+  {
+    "id": "ochre-moss",
+    "name": {
+      "en": "Ochre moss-like vegetation",
+      "zh": "赭色苔藓状植被"
+    },
+    "summary": {
+      "en": "Ochre moss-like vegetation overgrows most uncultivated land on Mars and feeds thoats.",
+      "zh": "赭色苔藓状植被几乎覆盖火星上所有未开垦的土地，并为索特提供食物。"
+    },
+    "body": {
+      "en": "Ochre moss-like vegetation overgrows nearly all the uncultivated area of Mars. The book also says that it feeds thoats, so the vegetation serves as food for these animals across much of the planet. The entry records only these two points, since the text gives no further detail on the plant's appearance or growth.",
+      "zh": "赭色苔藓状植被几乎覆盖了火星上所有未开垦的地区，并且是索特（thoat）的食物。因此，它是那里这类动物的重要食物来源。书中没有提供这种植物外形或生长方式的细节，这一条目只记录这两点。"
+    },
+    "facts_zh": [
+      "赭色苔藓状植被几乎覆盖了火星上所有未开垦的地区，并喂养索特。"
+    ],
+    "related": []
+  },
+  {
+    "id": "okar",
+    "name": {
+      "en": "Okar",
+      "zh": "奥卡"
+    },
+    "summary": {
+      "en": "Okar is the land of the yellow men, ruled by Salensus Oll, and Talu, its Jeddak, sends a navy north.",
+      "zh": "奥卡是黄种人的土地，由萨伦苏斯·奥尔统治，其杰达克塔卢派出舰队北上。"
+    },
+    "body": {
+      "en": "Okar is the land of the yellow men, ruled by Salensus Oll, Jeddak of Jeddaks. Other Okarian cities lie to the north of Kadabra, which gives a point from which the nation can be placed.\n\nLater, Talu, Jeddak of Okar, sends a new navy into the north. The principality of Marentina is also part of Okar, and it is in revolt against Salensus Oll.",
+      "zh": "奥卡（Okar）是黄种人的土地，由萨伦苏斯·奥尔（Salensus Oll）统治，他自称杰达克之杰达克。书中写到，奥卡的其他城市位于卡达布拉（Kadabra）以北。\n\n后来，奥卡的杰达克塔卢（Talu）派出新的舰队北上。马伦蒂娜（Marentina）同样是奥卡的一个公国，并正在反抗奥尔。"
+    },
+    "facts_zh": [
+      "奥卡是黄种人的土地，由萨伦苏斯·奥尔统治。",
+      "奥卡的其他城市位于卡达布拉以北。",
+      "奥卡的杰达克塔卢派遣新舰队北上。",
+      "奥卡是黄种人的土地。"
+    ],
+    "related": [
+      "marentina"
+    ]
+  },
+  {
+    "id": "omean",
+    "name": {
+      "en": "Omean",
+      "zh": "奥米安海"
+    },
+    "summary": {
+      "en": "A buried sea roughly two miles under the crust, where the ships of the First Born lie.",
+      "zh": "奥米安海是埋藏在地下的海，位于地壳表面以下约两英里，长子族的船只停在那里。"
+    },
+    "body": {
+      "en": "Omean is a buried sea reached by a shaft from the surface, and it lies perhaps two miles beneath the crust. The book's glossary describes it simply as the buried sea.\n\nThousands of men are said to sail north from the sea of Omean. Earlier, the party could not tell whether the river they followed would reach Korus or Omean, the buried sea that holds the First Born's ships.",
+      "zh": "奥米安海（Omean）是一片埋藏在地下的海，可以通过从地表延伸的竖井到达，位于地壳表面以下约两英里处。书中的注释也简单地称它为埋藏之海。\n\n据书中说，成千上万的人从奥米安海向北航行。在队伍的旅途中，他们不知道所沿之河会通往科鲁斯失落之海（Lost Sea of Korus）还是奥米安。奥米安是长子族（First Born）的船只所在的埋藏之海。"
+    },
+    "facts_zh": [
+      "奥米安是一片埋藏的海，通过竖井从地表到达，位于地壳表面以下约两英里。",
+      "成千上万的人从奥米安海向北航行。",
+      "奥米安在注释中被描述为埋藏之海。",
+      "队伍不知道所沿之河会通往科鲁斯还是奥米安。",
+      "奥米安是埋藏之海，长子族的船只停在那里。"
+    ],
+    "related": []
+  },
+  {
+    "id": "parthak",
+    "name": {
+      "en": "Parthak",
+      "zh": "帕萨克"
+    },
+    "summary": {
+      "en": "Parthak is the young Zodangan jailer who carried Carter's note to Carthoris and stayed loyal to Zat Arras.",
+      "zh": "帕萨克是年轻的佐丹加狱卒，他把卡特的字条带给卡索里斯，并始终效忠扎特·阿拉斯。"
+    },
+    "body": {
+      "en": "Parthak is the young Zodangan jailer. He picked up Carter's note and carried it to Carthoris. The book also says he remained loyal to Zat Arras. The text gives no further detail about his background or his later actions, so the entry records only these three points.",
+      "zh": "帕萨克（Parthak）是年轻的佐丹加（Zodanga）狱卒。他拾起卡特的字条，并把它带给卡索里斯（Carthoris）。书中说，他始终效忠于扎特·阿拉斯（Zat Arras）。书中没有提供他的背景或之后行动的其他细节。"
+    },
+    "facts_zh": [
+      "帕萨克是年轻的佐丹加狱卒，他把卡特的字条带给卡索里斯，并始终效忠扎特·阿拉斯。"
+    ],
+    "related": [
+      "xodar"
+    ]
+  },
+  {
+    "id": "phundahl",
+    "name": {
+      "en": "Phundahl",
+      "zh": "芬达尔"
+    },
+    "summary": {
+      "en": "Phundahl is a nation ruled by a Jeddara, at the western end of the Toonolian Marshes, far west of Toonol.",
+      "zh": "芬达尔是由杰达拉统治的国家，位于图诺尔沼泽西端，在图诺尔以西遥远处。"
+    },
+    "body": {
+      "en": "Phundahl is ruled by a Jeddara, and Xaxa, Jeddara of Phundahl, is named at its court. The text mentions a warrior attached to her court.\n\nPhundahl lies at the western end of the Toonolian Marshes, with Toonol at the east end. The book places it far to the west across desolate leagues of marsh, and it names a triangle formed by Phundahl, Ptarth and Duhor.",
+      "zh": "芬达尔（Phundahl）由杰达拉（Jeddara）统治，书中提到其宫廷中的扎扎（Xaxa），她是芬达尔的杰达拉。书中还写到，一名武士隶属于她的宫廷。\n\n芬达尔位于图诺尔沼泽（Toonolian Marshes）的西端，图诺尔（Toonol）位于东端。书中说，芬达尔在图诺尔以西，中间隔着荒凉的沼泽。书中还提到芬达尔、普塔斯（Ptarth）与杜霍尔（Duhor）构成的三角。"
+    },
+    "facts_zh": [
+      "芬达尔由杰达拉统治，宫廷中有扎扎，她是芬达尔的杰达拉。",
+      "芬达尔位于图诺尔沼泽西端，书中提到芬达尔、普塔斯与杜霍尔构成的三角。",
+      "芬达尔位于图诺尔以西，中间隔着荒凉的沼泽。"
+    ],
+    "related": [
+      "toonol"
+    ]
+  },
+  {
+    "id": "polodona",
+    "name": {
+      "en": "Polodona",
+      "zh": "波洛多纳"
+    },
+    "summary": {
+      "en": "Polodona is named as the Equator, the reference line from which Gathol's territory is measured north.",
+      "zh": "波洛多纳被称为赤道，是测量加索尔领土向北位置的基准线。"
+    },
+    "body": {
+      "en": "Polodona is named as the Equator. The book uses it as the reference line from which Gathol's territory is measured northward, and the text says the country extends north from Polodona. Gathol's latitude figures are therefore counted from this baseline. The entry records no other feature of the place.",
+      "zh": "波洛多纳（Polodona）在书中被称为赤道。加索尔（Gathol）的领土从波洛多纳开始向北延伸，以它为起算线进行测量。加索尔的纬度数字因此都从这一基准线算起。这一条目不记录此地的其他特征。"
+    },
+    "facts_zh": [
+      "波洛多纳被称为赤道，是测量加索尔领土向北位置的基准线。"
+    ],
+    "related": [
+      "karad"
+    ]
+  },
+  {
+    "id": "radium-lamps",
+    "name": {
+      "en": "Radium torches",
+      "zh": "镭火炬"
+    },
+    "summary": {
+      "en": "Radium hand-lights and torches lit hidden places, including the pits beneath the palace of Zat Arras.",
+      "zh": "镭手灯与镭火炬用于照亮隐秘之地，包括扎特·阿拉斯宫殿下方的深坑。"
+    },
+    "body": {
+      "en": "A radium hand-light illuminates the pits beneath the palace of Zat Arras. The book also says that radium torches had been applied for countless ages in a hidden place. The two passages show radium light used to light underground passages and concealed spaces.",
+      "zh": "书中写到，一盏镭手灯照亮了扎特·阿拉斯（Zat Arras）宫殿下方的深坑。另一处写到，镭火炬在一处隐秘之地被使用了无数个时代。这两段文字显示，镭光是照亮地下通道与隐蔽空间的工具。"
+    },
+    "facts_zh": [
+      "一盏镭手灯照亮了扎特·阿拉斯宫殿下方的深坑。",
+      "镭火炬在一处隐秘之地使用了无数个时代。"
+    ],
+    "related": []
+  },
+  {
+    "id": "radium-rifle",
+    "name": {
+      "en": "Radium rifle",
+      "zh": "镭步枪"
+    },
+    "summary": {
+      "en": "The Martian rifle is a light metal weapon that fires radium projectiles, with a theoretical effective range of three hundred miles.",
+      "zh": "火星步枪是一种轻金属武器，发射镭制弹丸，理论有效射程三百英里。"
+    },
+    "body": {
+      "en": "The Martian rifle is a light metal weapon that fires radium projectiles. The text gives its theoretic effective radius as three hundred miles, though in service it is about two hundred. The difference between theory and practice is noted in the book itself.",
+      "zh": "火星步枪是一种轻金属武器，发射镭制弹丸。书中给出的理论有效半径为三百英里，但在实际服役中约为两百英里。理论与实际之间的差距，书中自己有所注明。"
+    },
+    "facts_zh": [
+      "火星步枪是一种轻金属武器，发射镭制弹丸，理论有效射程三百英里，实际服役中约两百英里。"
+    ],
+    "related": []
+  },
+  {
+    "id": "sarkoja",
+    "name": {
+      "en": "Sarkoja",
+      "zh": "萨尔科亚"
+    },
+    "summary": {
+      "en": "Sarkoja was the oldest and most trusted female of Tars Tarkas at the time of the story.",
+      "zh": "故事发生时，萨尔科亚是塔斯·塔卡斯年纪最大、最受信任的女性。"
+    },
+    "body": {
+      "en": "Sarkoja was at this time the oldest and most trusted female of Tars Tarkas. The book gives this as her defining position within his household, and it offers no further detail about her history, her family or her actions. The entry therefore records only this one fact.",
+      "zh": "萨尔科亚（Sarkoja）当时是塔斯·塔卡斯（Tars Tarkas）年纪最大、最受信任的女性。书中以此确定她的地位，没有提供她的经历、家族或行动的其他细节。因此，这一条目只记录这一事实。"
+    },
+    "facts_zh": [
+      "萨尔科亚当时是塔斯·塔卡斯年纪最大、最受信任的女性。"
+    ],
+    "related": []
+  },
+  {
+    "id": "sith",
+    "name": {
+      "en": "Sith",
+      "zh": "西斯"
+    },
+    "summary": {
+      "en": "The sith is an almost extinct, hornet-like monster with a poisoned sting and many facets to its eyes.",
+      "zh": "西斯是一种几近灭绝的似黄蜂怪物，有毒刺，眼睛有许多小面。"
+    },
+    "body": {
+      "en": "The sith is almost extinct, and its spear point is smeared with its poison. The book describes it as a hornet-like monster with a poisoned sting and many facets to its eyes. The book gives no more detail about its habits.",
+      "zh": "西斯（sith）几乎已经灭绝，它的矛尖上涂着它的毒液。书中把它描述为一种似黄蜂的怪物，有毒刺，眼睛有许多小面。书中没有提供它的其他习性。"
+    },
+    "facts_zh": [
+      "西斯几乎灭绝，其矛尖上涂有毒液。",
+      "西斯是一种似黄蜂的怪物，有毒刺，眼睛有许多小面。"
+    ],
+    "related": []
+  },
+  {
+    "id": "sorapus",
+    "name": {
+      "en": "Sorapus",
+      "zh": "索拉普斯"
+    },
+    "summary": {
+      "en": "Sorapus is a Martian hardwood.",
+      "zh": "索拉普斯是火星上的一种硬木。"
+    },
+    "body": {
+      "en": "Sorapus is a Martian hardwood, and the book's glossary gives this as its only description. The entry therefore records the tree's category. The text gives nothing about its appearance, growth or uses, and this entry does not add to it.",
+      "zh": "索拉普斯（Sorapus）是一种火星硬木。书中的注释只给出了这一说明，因此这一条目只记录它属于硬木这一类。书中没有提供它的外形、生长或用途，这里也不作补充。"
+    },
+    "facts_zh": [
+      "索拉普斯是一种火星硬木。"
+    ],
+    "related": []
+  },
+  {
+    "id": "south-pole",
+    "name": {
+      "en": "South pole",
+      "zh": "南极"
+    },
+    "summary": {
+      "en": "The south pole of Mars is a frozen region where, in summer, the ice cap melts and cold air moves outward, and travellers cross it to the north.",
+      "zh": "火星南极是冰封地区，夏季冰盖融化，冷空气向外扩散，旅行者可以从这里穿越到北方。"
+    },
+    "body": {
+      "en": "It is summer at the south pole, and the ice cap is melting while clouds shut out the light of heaven. This is the seasonal condition the book describes at the pole.\n\nCold air from the frozen region of the pole filters into the narrator's surroundings, so its chill reaches well beyond the pole itself. The text also records travellers crossing from the south pole to the north, for the sake of someone dear to them.",
+      "zh": "书中写到，南极正值夏季，冰盖正在融化，云层遮住了天光。这是书中对极地季节状态的描述。\n\n极地冰封地区的冷空气渗入叙述者周围，寒意远远超出了极地本身。书中还写到，有人为了一位心爱之人，从南极一路穿行到北方。"
+    },
+    "facts_zh": [
+      "南极正值夏季，冰盖正在融化，云层遮住了天空的光。",
+      "来自极地冰封地区的冷空气渗入叙述者周围。",
+      "旅行者为了一位珍爱之人，从南极穿越到北方。"
+    ],
+    "related": []
+  },
+  {
+    "id": "temple-of-issus",
+    "name": {
+      "en": "Temple of Issus",
+      "zh": "伊苏斯神庙"
+    },
+    "summary": {
+      "en": "The Temple of Issus is a temple where Carter is reported to have spoken blasphemy and which black warriors set on fire during an assault.",
+      "zh": "伊苏斯神庙是卡特被报告曾说渎神之言的地方，进攻中被黑色战士放火烧毁。"
+    },
+    "body": {
+      "en": "The book says Carter was reported to have spoken blasphemy about the Temple of Issus in the presence of men of Helium. Later, during an assault, black warriors set fire to the temple. Both events concern the same building, and the text gives no further detail about its layout, its keepers or its rituals.",
+      "zh": "书中说，卡特在赫利厄姆（Helium）人面前被报告曾就伊苏斯神庙（Temple of Issus）说了渎神之言。后来，在一次进攻中，黑色的战士放火烧了这座神庙。两件事都与同一座建筑有关，书中没有进一步描述神庙的布局、看守者或仪式。"
+    },
+    "facts_zh": [
+      "卡特被报告在赫利厄姆人面前对伊苏斯神庙说了渎神之言。",
+      "进攻中，黑色战士放火烧了伊苏斯神庙。"
+    ],
+    "related": [
+      "temple-of-the-sun"
+    ]
+  },
+  {
+    "id": "temple-of-the-sun",
+    "name": {
+      "en": "Temple of the Sun",
+      "zh": "太阳神殿"
+    },
+    "summary": {
+      "en": "A stacked structure of 687 round chambers within the Temple of Issus, each of which opens only once a year.",
+      "zh": "太阳神殿是伊苏斯神庙内院深处的小神殿，有六百八十七间圆形密室，每年仅有一次与走廊相通。"
+    },
+    "body": {
+      "en": "The Temple of the Sun is a small shrine set deep within the innermost courtyard of the Temple of Issus. Its core holds 687 round chambers stacked one above another, so it is a layered structure rather than a single hall.\n\nEach full turn of Mars makes the entire structure rotate once, so every chamber meets its corridor only once a year.",
+      "zh": "太阳神殿（Temple of the Sun）是伊苏斯神庙（Temple of Issus）内院深处的一座小神殿。它的主体由六百八十七间圆形密室组成，一间叠着一间。\n\n整座太阳神殿随火星每转动一周而旋转一次，所以每间密室每年只与走廊相通一次。"
+    },
+    "facts_zh": [
+      "太阳神殿是伊苏斯神庙内院深处的一座小神殿。",
+      "太阳神殿主体由六百八十七间圆形密室组成，一间叠着一间。",
+      "太阳神殿每个火星年旋转一次，所以每间密室每年只与走廊相通一次。"
+    ],
+    "related": [
+      "temple-of-issus"
+    ]
+  },
+  {
+    "id": "thor-ban",
+    "name": {
+      "en": "Thor Ban",
+      "zh": "索尔·班"
+    },
+    "summary": {
+      "en": "Thor Ban is a jed among the green men of Torquas.",
+      "zh": "索尔·班是托尔夸斯绿人中的一位杰德。"
+    },
+    "body": {
+      "en": "Thor Ban is a jed among the green men of Torquas. The book gives his rank among the green men and places him with the people of Torquas. It offers no further detail about his life, his deeds or his position, so the entry records only this identification.",
+      "zh": "索尔·班（Thor Ban）是托尔夸斯（Torquas）绿人中的一位杰德（王）。书中给出了他在绿人中的身份，并把他与托尔夸斯的人民联系在一起。书中没有提供他的生平、事迹或地位的其他细节，因此这一条目只记录这一身份。"
+    },
+    "facts_zh": [
+      "索尔·班是托尔夸斯绿人中的一位杰德。"
+    ],
+    "related": []
+  },
+  {
+    "id": "thuria",
+    "name": {
+      "en": "Thuria (nearer moon)",
+      "zh": "苏里亚（近卫星）"
+    },
+    "summary": {
+      "en": "Thuria is the nearer moon of Barsoom, a swift racer of the night that circles the planet twice in the time Cluros makes one circuit.",
+      "zh": "苏里亚是巴尔苏姆较近的卫星，夜空中的快速奔跑者，每当克鲁罗斯绕行一周，它便绕行两周。"
+    },
+    "body": {
+      "en": "Thuria is named the nearer moon. The text says it circles the planet twice in the time it takes Cluros to make one circuit, so it is the faster of the pair. It is described as the swift racer of the night, moving faster across the sky than Cluros.\n\nThe book also gives Thuria a more personal image. One passage calls it an elusive mistress who flees through the heavens, and another has the nearer moon shoot suddenly above the horizon during the night.",
+      "zh": "苏里亚（Thuria）被称为较近的卫星。书中写到，它绕行星球两周的时间，克鲁罗斯（Cluros）才绕行一周，因此它比克鲁罗斯更快。书中称它是夜空中迅捷的赛跑者，在天空中移动得比克鲁罗斯更快。\n\n书中还用更具人格化的意象描写它：一段文字把它称为难以捉摸的情人，在天空中飞逝而去。另一段则写到，夜里，较近的卫星突然跃出地平线之上。"
+    },
+    "facts_zh": [
+      "苏里亚绕行星球两周的时间，克鲁罗斯才绕行一周。",
+      "苏里亚被描述为夜空的快速赛跑者，移动得比克鲁罗斯更快。",
+      "苏里亚被描述为他那难以捉摸的情人，在天空中飞逝而去。",
+      "苏里亚是较近的卫星，在夜里突然跃出地平线之上。"
+    ],
+    "related": [
+      "cluros"
+    ]
+  },
+  {
+    "id": "thurid",
+    "name": {
+      "en": "Thurid",
+      "zh": "瑟里德"
+    },
+    "summary": {
+      "en": "Thurid is a black dator of the First Born who pursues the narrator's party.",
+      "zh": "瑟里德是长子族的一位黑色达托尔，追赶叙述者一行人。"
+    },
+    "body": {
+      "en": "Thurid is the black dator of the First Born, and the book says he pursues the narrator's party. The text gives his title and his role in the chase. A separate passage also names him a black dator, which confirms the title. Beyond the pursuit and the title, the book gives no further detail about him.",
+      "zh": "瑟里德（Thurid）是长子族（First Born）的黑色达托尔。书中写他追赶叙述者一行人，并给出了他的称号与追击中的角色。另一处同样称他为黑色达托尔，确认了这一称号。除了追击与称号，书中没有提供他的其他细节。"
+    },
+    "facts_zh": [
+      "瑟里德是长子族的黑色达托尔，追赶叙述者一行人。",
+      "瑟里德是一名黑色达托尔。"
+    ],
+    "related": []
+  },
+  {
+    "id": "toonol",
+    "name": {
+      "en": "Toonol",
+      "zh": "图诺尔"
+    },
+    "summary": {
+      "en": "Toonol is a city at the east end of the Toonolian Marshes, ruled by Vobis Kan, whose people deny deity while worshipping science.",
+      "zh": "图诺尔是图诺尔沼泽东端的城市，由沃比斯·坎统治，其人民否认神性而崇拜科学。"
+    },
+    "body": {
+      "en": "Toonol is a city whose towers, domes and minarets can be seen across the marshes from Ras Thavas's island. It lies at the east end of the Toonolian Marshes, while Phundahl lies at their western end. Ras Thavas says he has many enemies in Toonol who might creep upon him by night from the city.\n\nToonol is ruled by Vobis Kan, Jeddak of Toonol. The book says it is not a flying nation and has far fewer fleets than Helium or Ptarth. Its people are described as denying deity while worshipping science.",
+      "zh": "图诺尔（Toonol）是一座城市，其塔楼、圆顶和尖塔可从拉斯·萨瓦斯（Ras Thavas）的岛上越过沼泽望见。它位于图诺尔沼泽（Toonolian Marshes）的东端，芬达尔（Phundahl）位于西端。拉斯·萨瓦斯说，他在图诺尔有许多敌人，可能夜里从城中潜来对付他。\n\n图诺尔的杰达克是沃比斯·坎（Vobis Kan）。书中说，图诺尔不是飞行国家，舰队远少于赫利厄姆（Helium）或普塔斯（Ptarth）。书中还写到，图诺尔人否认神性，却崇拜科学。"
+    },
+    "facts_zh": [
+      "图诺尔是一座城市，其塔楼、圆顶和尖塔可从拉斯·萨瓦斯的岛上越过沼泽望见。",
+      "图诺尔位于图诺尔沼泽东端，芬达尔位于其西端。",
+      "拉斯·萨瓦斯说，他在图诺尔有许多敌人，可能夜里从城中潜来对付他。",
+      "图诺尔的杰达克是沃比斯·坎。",
+      "图诺尔不是飞行国家，其舰队远少于赫利厄姆或普塔斯。",
+      "图诺尔人被描述为否认神性而崇拜科学。"
+    ],
+    "related": [
+      "phundahl"
+    ]
+  },
+  {
+    "id": "tor-hatan",
+    "name": {
+      "en": "Tor Hatan",
+      "zh": "托尔·哈坦"
+    },
+    "summary": {
+      "en": "Tor Hatan is Odwar, a powerful man whose influence reaches far in Hastor.",
+      "zh": "托尔·哈坦是奥德瓦尔，一位有权势的人，其影响力远及哈斯托尔。"
+    },
+    "body": {
+      "en": "Tor Hatan is a powerful man, and the book identifies him as Odwar. His influence is said to reach far in Hastor, which the book names as one of the cities of Helium. No further detail about his position or actions appears in the text.",
+      "zh": "托尔·哈坦（Tor Hatan）是一位有权势的人，书中写他是奥德瓦尔（Odwar）。书中说他的影响力远及哈斯托尔（Hastor），那是赫利厄姆（Helium）的城市之一。书中没有提供他的职位或行动的其他细节。"
+    },
+    "facts_zh": [
+      "托尔·哈坦是奥德瓦尔，是一位有权势的人，其影响力远及哈斯托尔。"
+    ],
+    "related": [
+      "hastor"
+    ]
+  },
+  {
+    "id": "u-thor",
+    "name": {
+      "en": "U-Thor",
+      "zh": "乌索尔"
+    },
+    "summary": {
+      "en": "U-Thor is the Great Jed of Manatos, loved by the people of Manator, who speaks in the council that names A-Kor ruler.",
+      "zh": "乌索尔是马纳托斯的大杰德，受马纳托尔人民爱戴，在选出阿科尔为统治者的议会中发言。"
+    },
+    "body": {
+      "en": "U-Thor is the Great Jed of Manatos, and the book says he is loved by the people of Manator. He speaks in the council that names A-Kor the new jeddak of Manator, so he takes part in the choice of ruler.",
+      "zh": "乌索尔（U-Thor）是马纳托斯（Manatos）的大杰德，书中说马纳托尔（Manator）的人民爱戴他。他在选出阿科尔（A-Kor）为马纳托尔新杰达克的议会上发言，参与了这次选择。"
+    },
+    "facts_zh": [
+      "乌索尔是马纳托斯的大杰德，马纳托尔的人民爱戴他。",
+      "乌索尔在选出阿科尔为马纳托尔新杰达克的议会上发言。"
+    ],
+    "related": [
+      "a-kor",
+      "manator"
+    ]
+  },
+  {
+    "id": "utan",
+    "name": {
+      "en": "Utan",
+      "zh": "乌坦"
+    },
+    "summary": {
+      "en": "A utan is a company of one hundred men in the military.",
+      "zh": "乌坦是军队中一百人的连。"
+    },
+    "body": {
+      "en": "A utan is a military unit of one hundred men, a company. The book's glossary gives this single definition, and the text uses the term without adding any other detail. The entry therefore records only the size of the unit, which is the fact the book supplies.",
+      "zh": "乌坦（utan）是军队中的一个单位，即一百人的连。书中的注释只给出了这一定义，正文也没有补充其他细节。因此这一条目只记录这一单位的人数。"
+    },
+    "facts_zh": [
+      "乌坦是军队中一百人的连。"
+    ],
+    "related": []
+  },
+  {
+    "id": "valley-dor",
+    "name": {
+      "en": "Valley Dor",
+      "zh": "多尔谷"
+    },
+    "summary": {
+      "en": "Valley Dor is the Valley of Heaven, holding a natural forest beside the Lost Sea of Korus and surrounded by the Otz Mountains.",
+      "zh": "多尔谷是天堂之谷，谷中有一片天然森林，位于科鲁斯失落之海旁，被奥茨山脉环绕。"
+    },
+    "body": {
+      "en": "Valley Dor, known in the glossary as the Valley of Heaven, holds a natural forest beside the Lost Sea of Korus. The Otz Mountains surround the valley and the lost sea, and the book says the valley contains the lost sea of Korus.\n\nDejah Thoris is said to have set out on a pilgrimage that reaches the grounds of Valley Dor. Carter says he has just returned from Valley Dor and from the homeland of the First Born.\n\nThe book says that John Carter and Tars Tarkas exposed the myth of Issus in the valley.",
+      "zh": "多尔谷（Valley Dor）在书中被称为天堂之谷（Valley of Heaven）。谷中有一片天然森林，位于科鲁斯失落之海（Lost Sea of Korus）旁，而奥茨山脉（Otz Mountains）环绕着谷地与这片海。\n\n书中写到，德加·索丽丝被说成去了通往多尔谷圣地的朝圣之路。卡特说，他刚刚从多尔谷与长子族之地（Land of the First Born）回来。\n\n书中还说，卡特与塔斯·塔卡斯（Tars Tarkas）在多尔谷中揭穿了伊苏斯（Issus）的神话。"
+    },
+    "facts_zh": [
+      "德加·索丽丝被说成去了通往多尔谷圣地的朝圣之路。",
+      "卡特说，他刚刚从多尔谷与长子族之地回来。",
+      "多尔谷中有一片天然森林，位于科鲁斯失落之海旁。",
+      "多尔是天堂之谷。",
+      "奥茨山脉环绕多尔谷与科鲁斯失落之海。",
+      "多尔谷包含科鲁斯失落之海。",
+      "卡特与塔斯·塔卡斯在多尔谷揭穿了伊苏斯的神话。"
+    ],
+    "related": []
+  },
+  {
+    "id": "valley-hohr",
+    "name": {
+      "en": "Valley of Hohr",
+      "zh": "霍尔谷"
+    },
+    "summary": {
+      "en": "The Valley of Hohr is a small hollow ringed by cliffs, reached through a river cavern, in a remote and desolate corner of Barsoom.",
+      "zh": "霍尔谷是一处被悬崖环绕的小洼地，需经河流岩洞进入，位于巴尔苏姆一个偏远荒凉的角落。"
+    },
+    "body": {
+      "en": "The valley of Hohr is a small hollow hemmed in by mighty cliffs, as far as the eye can see, and it is reached through a river cavern. The book also places it in a remote and desolate corner of Barsoom, and the entry records only this location and physical setting.",
+      "zh": "霍尔谷（Valley of Hohr）是一个小洼地，视野所及之处四周都被高大的悬崖围住，需经由河流岩洞才能进入。书中也把它放在巴尔苏姆（Barsoom）一处偏远荒凉的角落。"
+    },
+    "facts_zh": [
+      "霍尔谷是一个小洼地，四周被高大的悬崖环绕，可经河洞进入。",
+      "霍尔谷位于巴尔苏姆一个偏远而荒凉的角落。"
+    ],
+    "related": []
+  },
+  {
+    "id": "voluntary-pilgrimage",
+    "name": {
+      "en": "Voluntary pilgrimage",
+      "zh": "自愿朝圣"
+    },
+    "summary": {
+      "en": "The voluntary pilgrimage is a journey to Dor from which none returns.",
+      "zh": "自愿朝圣是前往多尔的旅程，踏上的人无一返回。"
+    },
+    "body": {
+      "en": "The voluntary pilgrimage is a journey to Dor, and those who go on it never return. The book presents it as a voluntary act, so people choose to set out on it. The entry records only this fact, since the text gives no further detail about the route, the purpose or the rites of the journey.",
+      "zh": "自愿朝圣（voluntary pilgrimage）是前往多尔（Dor）的一次旅程，踏上的人从不回来。书中把它描述为自愿的行为。书中没有提供这段旅程的路线、目的或仪式，因此这一条目只记录这一事实。"
+    },
+    "facts_zh": [
+      "踏上自愿朝圣前往多尔的人，从不回来。"
+    ],
+    "related": [
+      "valley-dor"
+    ]
+  },
+  {
+    "id": "xodar",
+    "name": {
+      "en": "Xodar",
+      "zh": "克索达"
+    },
+    "summary": {
+      "en": "Xodar is a fiend for subtle craftiness who devised a plan to get information from Parthak and later becomes ruler of the First Born.",
+      "zh": "克索达是极擅长精巧诡计的人，他设计了从帕萨克处获取情报的计划，后来成为长子族的统治者。"
+    },
+    "body": {
+      "en": "Xodar is described as a fiend for subtle craftiness, and he devised the plan to get information from Parthak. Carter later transfers him to another battleship to lead the transports toward the Temple of Issus.\n\nXodar becomes the ruler of the First Born.",
+      "zh": "克索达（Xodar）被描述为极擅长精巧诡计的人，他设计了从帕萨克（Parthak）处获取情报的计划。卡特后来把他调到另一艘战舰，让他带领运输船驶向伊苏斯神庙（Temple of Issus）。\n\n克索达成为长子族（First Born）的统治者。"
+    },
+    "facts_zh": [
+      "克索达被描述为极擅长精巧诡计的人，他设计了从帕萨克处获取情报的计划。",
+      "卡特把克索达调到另一艘战舰，让他带领运输船驶向伊苏斯神庙。",
+      "克索达成为长子族的统治者。"
+    ],
+    "related": [
+      "parthak",
+      "temple-of-issus"
+    ]
+  },
+  {
+    "id": "yamdor",
+    "name": {
+      "en": "Yamdor",
+      "zh": "亚姆多尔"
+    },
+    "summary": {
+      "en": "Yamdor is a huge personal slave and body servant of Ras Thavas, whose loyalty is noted in the book.",
+      "zh": "亚姆多尔是拉斯·萨瓦斯身材高大的私人奴隶兼随身仆人，书中提到他的忠诚。"
+    },
+    "body": {
+      "en": "Yamdor is described as the personal slave and body servant of Ras Thavas. The book calls him a huge fellow, and it mentions his loyalty to his master. The text gives no other details about his role, his duties or his life, so the entry records only these points.",
+      "zh": "亚姆多尔（Yamdor）是拉斯·萨瓦斯（Ras Thavas）的私人奴隶兼随身仆人。书中称他是一个身材高大的人，并提到他对主人的忠诚。书中没有提供他的职责或生活的其他细节，因此这一条目只记录这些。"
+    },
+    "facts_zh": [
+      "亚姆多尔是拉斯·萨瓦斯的私人奴隶兼随身仆人，是一个身材高大的人，书中提到他的忠诚。"
+    ],
+    "related": []
+  },
+  {
+    "id": "zithad",
+    "name": {
+      "en": "Zithad",
+      "zh": "齐萨德"
+    },
+    "summary": {
+      "en": "Zithad is the dator of the guards of Issus.",
+      "zh": "齐萨德是伊苏斯卫队的达托尔。"
+    },
+    "body": {
+      "en": "Zithad is named as the dator of the guards of Issus. The book gives this one office and no other detail about him. The entry therefore records only his post, and it does not say more about the guards or the people who command them.",
+      "zh": "齐萨德（Zithad）是伊苏斯（Issus）卫队的达托尔（dator）。书中只给出了这一职位，没有提供他的其他细节。因此这一条目只记录他的职位，不对卫队或其指挥者作进一步说明。"
+    },
+    "facts_zh": [
+      "齐萨德是伊苏斯卫队的达托尔。"
+    ],
+    "related": []
+  },
+  {
+    "id": "zode",
+    "name": {
+      "en": "Zode",
+      "zh": "佐德"
+    },
+    "summary": {
+      "en": "A zode is a Martian hour, about one-tenth of an Earth day, or roughly 2.462 Earth hours.",
+      "zh": "佐德是火星上的一个小时，约等于地球日的十分之一，约合2.462个地球小时。"
+    },
+    "body": {
+      "en": "A zode is a Martian hour. The book also describes it as a unit of time equal to about one-tenth of an Earth day, and a later passage gives its length as 2.462 Earth hours.\n\nThe book also uses zodes in its timing. It says that Cluros sets eight zodes after rising, a little over nineteen and a half Earth hours.",
+      "zh": "佐德（zode）是火星上的一个小时。书中也把它描述为约等于地球日十分之一的时间单位，另一处给出它约合2.462个地球小时。\n\n书中在计时时也使用佐德：克鲁罗斯（Cluros）升起八个佐德后落下，约合十九个半多地球小时。"
+    },
+    "facts_zh": [
+      "佐德是火星上的一个小时。",
+      "佐德是一种时间单位，约等于地球日的十分之一。",
+      "克鲁罗斯在升起八个佐德后落下，约合十九个半地球小时。",
+      "佐德约合2.462个地球小时。"
+    ],
+    "related": [
+      "cluros"
+    ]
+  }
+]

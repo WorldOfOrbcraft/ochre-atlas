@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+.env*
+*.log
+*.tsbuildinfo
+.vite/
+# Local source snapshots (public-domain texts, MOLA, IAU), extraction and writer drafts
+.local/

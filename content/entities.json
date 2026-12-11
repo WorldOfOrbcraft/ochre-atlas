@@ -1,0 +1,6531 @@
+[
+ {
+  "id": "a-kor",
+  "type": "person",
+  "name": "A-Kor",
+  "names": [
+   "A-Kor"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "A-Kor is praised by Lan-O as the nobler man in Manator.",
+    "book": "pg1153",
+    "line": 4579,
+    "quote": "there be no nobler man in"
+   },
+   {
+    "text": "A-Kor is named jeddak of Manator after O-Tar's death; his mother was a slave girl from Gathol.",
+    "book": "pg1153",
+    "line": 4581,
+    "quote": "a slave girl from Gathol."
+   }
+  ]
+ },
+ {
+  "id": "aaanthor",
+  "type": "city",
+  "name": "Aaanthor",
+  "names": [
+   "Aaanthor"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Aaanthor lies in fifty south latitude and forty east of Horz.",
+    "book": "pg72",
+    "line": 4554,
+    "quote": "Aaanthor lies in fifty south latitude, and forty east of Horz, the"
+   },
+   {
+    "text": "Aaanthor is a dead city of ancient Mars.",
+    "book": "pg72",
+    "line": 5721,
+    "quote": "Aaanthor. A dead city of ancient Mars."
+   }
+  ]
+ },
+ {
+  "id": "ad",
+  "type": "unit",
+  "name": "Ad",
+  "names": [
+   "Ad"
+  ],
+  "books": [
+   "pg72",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "The ad is the basis of linear measurement on Barsoom and equals about 11.694 Earth inches.",
+    "book": "pg72",
+    "line": 2367,
+    "quote": "measuring about 11.694 Earth inches."
+   },
+   {
+    "text": "Ten sofads make one ad.",
+    "book": "pg72",
+    "line": 2374,
+    "quote": "10 sofads = 1 ad"
+   },
+   {
+    "text": "An ad is about 9.75 earth feet.",
+    "book": "pg70691",
+    "line": 1338,
+    "quote": "An ad is about 9.75 earth feet."
+   }
+  ]
+ },
+ {
+  "id": "aisle-of-hope",
+  "type": "place",
+  "name": "Aisle of Hope",
+  "names": [
+   "Aisle of Hope"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "Prisoners are marched down the Aisle of Hope to the platform in the hall of the temple.",
+    "book": "pg64",
+    "line": 7047,
+    "quote": "marched down the broad Aisle of"
+   }
+  ]
+ },
+ {
+  "id": "amhor",
+  "type": "nation",
+  "name": "Amhor",
+  "names": [
+   "Amhor"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "Amhor is the hereditary enemy of Duhor, ruled by its Prince Jal Had.",
+    "book": "pg69703",
+    "line": 1578,
+    "quote": "Hereditary enemies were Duhor and Amhor;"
+   },
+   {
+    "text": "Jal Had's war ship carried captured women of Duhor back to Amhor as hostages.",
+    "book": "pg69703",
+    "line": 1617,
+    "quote": "ship which was sent back to Amhor ahead of the balance of the fleet"
+   }
+  ]
+ },
+ {
+  "id": "apt",
+  "type": "creature",
+  "name": "Apt",
+  "names": [
+   "Apt"
+  ],
+  "books": [
+   "pg68",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "The apt is a dangerous foe to the narrator and his companions.",
+    "book": "pg68",
+    "line": 3151,
+    "quote": "The apt was our most consistent and dangerous foe."
+   },
+   {
+    "text": "Salensus Oll reveres the apt as sacred.",
+    "book": "pg68",
+    "line": 3574,
+    "quote": "kill the sacred apt which Salensus Oll so much reveres."
+   },
+   {
+    "text": "The apt is an Arctic monster with six limbs and a white fur.",
+    "book": "pg72",
+    "line": 5725,
+    "quote": "Apt. An Arctic monster. A huge, white-furred creature with six limbs,"
+   }
+  ]
+ },
+ {
+  "id": "artolian-hills",
+  "type": "region",
+  "name": "Artolian Hills",
+  "names": [
+   "Artolian Hills"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "The snow-clad Artolian Hills lie between Duhor and Toonol.",
+    "book": "pg69703",
+    "line": 1642,
+    "quote": "Artolian Hills. You, a stranger and alone"
+   }
+  ]
+ },
+ {
+  "id": "astok",
+  "type": "person",
+  "name": "Astok",
+  "names": [
+   "Astok"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Astok is the Prince of Dusar.",
+    "book": "pg72",
+    "line": 5740,
+    "quote": "Astok. Prince of Dusar."
+   }
+  ]
+ },
+ {
+  "id": "atmosphere-plant",
+  "type": "technology",
+  "name": "Atmosphere plant",
+  "names": [
+   "Atmosphere plant"
+  ],
+  "books": [
+   "pg62",
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Carter finds the atmosphere plant's keeper and learns that its machinery pumps air using the ninth ray.",
+    "book": "pg62",
+    "line": 4883,
+    "quote": "contained the machinery which"
+   },
+   {
+    "text": "The machinery that makes the artificial atmosphere is housed in the building where Carter finds the old keeper.",
+    "book": "pg62",
+    "line": 4883,
+    "quote": "The building in which I found myself contained the machinery which"
+   },
+   {
+    "text": "A madman attempted to destroy the atmosphere plant.",
+    "book": "pg1153",
+    "line": 735,
+    "quote": "destroy the atmosphere plant."
+   }
+  ]
+ },
+ {
+  "id": "avenue-of-ancestors",
+  "type": "place",
+  "name": "Avenue of Ancestors",
+  "names": [
+   "Avenue of Ancestors"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "The Avenue of Ancestors runs from the Gate of Jeddaks to the Temple of Reward.",
+    "book": "pg64",
+    "line": 6989,
+    "quote": "Temple of Reward up the broad Avenue of Ancestors through dense crowds"
+   }
+  ]
+ },
+ {
+  "id": "banth",
+  "type": "creature",
+  "name": "Banth",
+  "names": [
+   "Banth"
+  ],
+  "books": [
+   "pg64",
+   "pg68",
+   "pg72",
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "Carter says he would once have charged the great banth itself by day.",
+    "book": "pg64",
+    "line": 6276,
+    "quote": "charged the great banth itself"
+   },
+   {
+    "text": "A woman in the Golden Cliffs calls fierce banths about her.",
+    "book": "pg68",
+    "line": 1547,
+    "quote": "she called the fierce banths about her"
+   },
+   {
+    "text": "The banth is a Barsoomian lion that roams the low hills around the dead seas.",
+    "book": "pg72",
+    "line": 5744,
+    "quote": "Banth. Barsoomian lion. A fierce beast of prey that roams the low hills"
+   },
+   {
+    "text": "The banth is a fierce Barsoomian lion.",
+    "book": "pg69703",
+    "line": 2423,
+    "quote": "that fierce Barsoomian lion, the banth,"
+   }
+  ]
+ },
+ {
+  "id": "bantoom",
+  "type": "region",
+  "name": "Bantoom (valley)",
+  "names": [
+   "Bantoom (valley)"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Anyone who enters Bantoom is said never to leave, according to Luud.",
+    "book": "pg1153",
+    "line": 1983,
+    "quote": "None who enters Bantoom ever leaves,"
+   },
+   {
+    "text": "The hills bounding Bantoom lie to its south and east.",
+    "book": "pg1153",
+    "line": 2886,
+    "quote": "hills that bound Bantoom upon the south and east,"
+   },
+   {
+    "text": "The valley of Bantoom is a land of cultivated fields and towers where rykors are kept by kaldanes.",
+    "book": "pg1153",
+    "line": 3552,
+    "quote": "the northeast across the valley of Bantoom."
+   }
+  ]
+ },
+ {
+  "id": "bar-comas",
+  "type": "person",
+  "name": "Bar Comas",
+  "names": [
+   "Bar Comas"
+  ],
+  "books": [
+   "pg62"
+  ],
+  "facts": [
+   {
+    "text": "Bar Comas is the young Jeddak of Warhoon, killed in a duel with his lieutenant Dak Kova.",
+    "book": "pg62",
+    "line": 4452,
+    "quote": "The jeddak, Bar Comas, who was comparatively young, was the object of"
+   }
+  ]
+ },
+ {
+  "id": "blue-paint-of-jahar",
+  "type": "technology",
+  "name": "Blue protective paint of Jahar",
+  "names": [
+   "Blue protective paint of Jahar"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "The blue protective paint of Jahar safeguards ships against the disintegrating ray.",
+    "book": "pg70691",
+    "line": 8233,
+    "quote": "Realizing that the blue protective paint of Jahar would safeguard"
+   }
+  ]
+ },
+ {
+  "id": "calot",
+  "type": "creature",
+  "name": "Calot",
+  "names": [
+   "Calot"
+  ],
+  "books": [
+   "pg68",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Calots are omnivorous, and Woola finds a meal among them.",
+    "book": "pg68",
+    "line": 2005,
+    "quote": "calots are omnivorous, Woola had no difficulty in making a square meal"
+   },
+   {
+    "text": "A calot is a dog about the size of a Shetland pony with ten short legs.",
+    "book": "pg72",
+    "line": 5763,
+    "quote": "Calot. A dog. About the size of a Shetland pony and has ten short legs."
+   }
+  ]
+ },
+ {
+  "id": "canals",
+  "type": "concept",
+  "name": "Martian canals",
+  "names": [
+   "Martian canals",
+   "Canals of Mars"
+  ],
+  "books": [
+   "pg62",
+   "pg68",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Martian canals are the waterways that cross the planet, and the Thark headquarters lies near the crossing of two of them.",
+    "book": "pg62",
+    "line": 1617,
+    "quote": "crossing of two of the so-called Martian canals."
+   },
+   {
+    "text": "Earth men call the Martian waterways bordered by cultivated land the canals of Mars.",
+    "book": "pg68",
+    "line": 1866,
+    "quote": "Earth men call the canals of Mars."
+   },
+   {
+    "text": "Irrigated canals run through lands where many red Martians live in isolated farms.",
+    "book": "pg70691",
+    "line": 242,
+    "quote": "those rich irrigated ribbons of land that we of earth know"
+   }
+  ]
+ },
+ {
+  "id": "carrion-caves",
+  "type": "place",
+  "name": "Carrion Caves",
+  "names": [
+   "Carrion Caves"
+  ],
+  "books": [
+   "pg68"
+  ],
+  "facts": [
+   {
+    "text": "The Carrion Caves consist of a series of twenty-seven connecting caverns.",
+    "book": "pg68",
+    "line": 3433,
+    "quote": "The Carrion Caves consist of a series of twenty-seven connecting"
+   }
+  ]
+ },
+ {
+  "id": "carthoris",
+  "type": "person",
+  "name": "Carthoris",
+  "names": [
+   "Carthoris",
+   "Carthoris of Helium"
+  ],
+  "books": [
+   "pg64",
+   "pg68",
+   "pg72",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Carthoris is the son of John Carter and Dejah Thoris, named from both parents.",
+    "book": "pg64",
+    "line": 5867,
+    "quote": "she called me is the one that you desired, a combination of hers and"
+   },
+   {
+    "text": "Carter found Carthoris in the prison of Shador on the Sea of Omean.",
+    "book": "pg64",
+    "line": 6469,
+    "quote": "I found him in the prison of Shador, on the Sea of Omean, in the"
+   },
+   {
+    "text": "The narrator refers to his son Carthoris of Helium.",
+    "book": "pg68",
+    "line": 5305,
+    "quote": "the face of my son—Carthoris of"
+   },
+   {
+    "text": "Carthoris is the son of John Carter and Dejah Thoris.",
+    "book": "pg72",
+    "line": 5770,
+    "quote": "Carthoris of Helium. Son of John Carter and Dejah Thoris."
+   },
+   {
+    "text": "Carthoris of Helium perfected the destination control compass.",
+    "book": "pg70691",
+    "line": 1104,
+    "quote": "The perfection of the destination control compass by Carthoris of"
+   },
+   {
+    "text": "Carthoris is the son of John Carter.",
+    "book": "pg70691",
+    "line": 1111,
+    "quote": "Carthoris of Helium, inheriting the restless, inquiring mind of his"
+   }
+  ]
+ },
+ {
+  "id": "cluros",
+  "type": "concept",
+  "name": "Cluros (farther moon)",
+  "names": [
+   "Cluros (farther moon)"
+  ],
+  "books": [
+   "pg1153",
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "Cluros sets about nineteen and a half Earth hours after rising.",
+    "book": "pg1153",
+    "line": 1216,
+    "quote": "a trifle over nineteen and a half Earth"
+   },
+   {
+    "text": "Cluros is called the farther moon, and is described as the cold husband in contrast to Thuria.",
+    "book": "pg1153",
+    "line": 1404,
+    "quote": "And Cluros, the cold husband, continued"
+   },
+   {
+    "text": "The farther moon sank below the horizon during the night's journey.",
+    "book": "pg69703",
+    "line": 3437,
+    "quote": "the farther moon sank below the horizon and"
+   }
+  ]
+ },
+ {
+  "id": "dak-kova",
+  "type": "person",
+  "name": "Dak Kova",
+  "names": [
+   "Dak Kova"
+  ],
+  "books": [
+   "pg62"
+  ],
+  "facts": [
+   {
+    "text": "Dak Kova is a Warhoon jed who kills Bar Comas and then takes the title of Jeddak of Warhoon.",
+    "book": "pg62",
+    "line": 4500,
+    "quote": "upon the neck of his erstwhile ruler he assumed the title of Jeddak of"
+   }
+  ]
+ },
+ {
+  "id": "dar-tarus",
+  "type": "person",
+  "name": "Dar Tarus",
+  "names": [
+   "Dar Tarus"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "Dar Tarus is a companion who takes the controls of the flier.",
+    "book": "pg69703",
+    "line": 3494,
+    "quote": "Dar Tarus, at the controls, turned the nose of our flier upward"
+   }
+  ]
+ },
+ {
+  "id": "darseen",
+  "type": "creature",
+  "name": "Darseen",
+  "names": [
+   "Darseen"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "The darseen is a chameleon-like reptile.",
+    "book": "pg72",
+    "line": 5774,
+    "quote": "Darseen. Chameleon-like reptile."
+   }
+  ]
+ },
+ {
+  "id": "dator",
+  "type": "concept",
+  "name": "Dator",
+  "names": [
+   "Dator"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "A dator is a chief or prince among the First Born, a black race of pirates.",
+    "book": "pg72",
+    "line": 5776,
+    "quote": "Dator. Chief or prince among the First Born."
+   },
+   {
+    "text": "Xodar is a dator among the First Born.",
+    "book": "pg72",
+    "line": 6043,
+    "quote": "Xodar. Dator among the First Born."
+   }
+  ]
+ },
+ {
+  "id": "dead-sea-bottoms",
+  "type": "region",
+  "name": "Dead sea bottoms",
+  "names": [
+   "Ochre sea-bottoms",
+   "Dead sea bottoms",
+   "Dead sea-bottoms"
+  ],
+  "books": [
+   "pg62",
+   "pg68",
+   "pg72",
+   "pg1153",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "The dead sea bottoms are the long-dead seas of Mars, crossed by the green men in their wanderings.",
+    "book": "pg62",
+    "line": 924,
+    "quote": "the edge of one of"
+   },
+   {
+    "text": "Green warriors come from the ocher sea bottoms of outer Mars.",
+    "book": "pg68",
+    "line": 119,
+    "quote": "Fierce green warriors from the ocher sea bottoms of outer Mars had"
+   },
+   {
+    "text": "Low hills and dead sea bottoms lie between the cities of Mars.",
+    "book": "pg68",
+    "line": 1863,
+    "quote": "hills and dead sea bottoms; above long-deserted cities"
+   },
+   {
+    "text": "Savage hordes from the dead sea bottoms of the far south join the allies of Helium.",
+    "book": "pg68",
+    "line": 5326,
+    "quote": "the savage hordes from the dead"
+   },
+   {
+    "text": "Savage green hordes inhabit the dead sea-bottoms of Barsoom.",
+    "book": "pg72",
+    "line": 202,
+    "quote": "savage green hordes of the dead sea-bottoms."
+   },
+   {
+    "text": "Dead sea-bottoms, covered with ochre moss, lie outside Helium.",
+    "book": "pg1153",
+    "line": 617,
+    "quote": "Far out across the ochre sea-bottoms beyond the twin cities of Helium"
+   },
+   {
+    "text": "Savage allies would come up from the dead sea bottoms.",
+    "book": "pg1153",
+    "line": 4426,
+    "quote": "would swarm up from the dead sea bottoms lusting"
+   },
+   {
+    "text": "The dead sea bottoms are where green hordes roam among ruined cities of another age.",
+    "book": "pg70691",
+    "line": 251,
+    "quote": "of the dead sea bottoms, often inhabiting the ruined cities of another"
+   },
+   {
+    "text": "The dead sea bottoms are covered by ocher moss and mark where an ancient ocean once rolled.",
+    "book": "pg70691",
+    "line": 1185,
+    "quote": "ocher moss that clothed the dead sea bottoms where once rolled a mighty"
+   }
+  ]
+ },
+ {
+  "id": "dejah-thoris",
+  "type": "person",
+  "name": "Dejah Thoris",
+  "names": [
+   "Dejah Thoris"
+  ],
+  "books": [
+   "pg62",
+   "pg64",
+   "pg68",
+   "pg72",
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Dejah Thoris is the daughter of Mors Kajak of Helium and a princess of the red men.",
+    "book": "pg62",
+    "line": 2163,
+    "quote": "Dejah Thoris, daughter of Mors Kajak of Helium."
+   },
+   {
+    "text": "She is the granddaughter of the greatest of the red jeddaks, and the Tharks take her as a captive.",
+    "book": "pg62",
+    "line": 2192,
+    "quote": "The granddaughter of the greatest"
+   },
+   {
+    "text": "Under pressure from Zodanga she promises to wed Sab Than, prince of Zodanga, and Carter later wins her back.",
+    "book": "pg62",
+    "line": 5519,
+    "quote": "wed Sab Than, Prince of Zodanga."
+   },
+   {
+    "text": "Dejah Thoris is Princess of Helium and the wife of John Carter.",
+    "book": "pg64",
+    "line": 5956,
+    "quote": "I am the husband of the Princess of Helium."
+   },
+   {
+    "text": "Yersted says Issus would confine Dejah Thoris in the Temple of the Sun.",
+    "book": "pg64",
+    "line": 8595,
+    "quote": "It is there that they will put her. It lies"
+   },
+   {
+    "text": "Dejah Thoris is the granddaughter of Tardos Mors and the daughter of Mors Kajak.",
+    "book": "pg68",
+    "line": 138,
+    "quote": "or his son, Mors Kajak, Jed of Helium, her father."
+   },
+   {
+    "text": "Dejah Thoris is Princess of Helium.",
+    "book": "pg72",
+    "line": 5778,
+    "quote": "Dejah Thoris. Princess of Helium."
+   },
+   {
+    "text": "Dejah Thoris is Tara's mother, a Princess of Helium of deathless beauty.",
+    "book": "pg1153",
+    "line": 143,
+    "quote": "Only Dejah Thoris, her mother, could be more beautiful than Tara"
+   },
+   {
+    "text": "Dejah Thoris plays a game of jetan with The Warlord after a meal.",
+    "book": "pg1153",
+    "line": 739,
+    "quote": "Dejah Thoris and The Warlord played at jetan,"
+   }
+  ]
+ },
+ {
+  "id": "destination-compass",
+  "type": "technology",
+  "name": "Destination compass",
+  "names": [
+   "Destination compass",
+   "Destination control compass"
+  ],
+  "books": [
+   "pg68",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "The narrator sets his destination compass upon the other flier to follow it.",
+    "book": "pg68",
+    "line": 1858,
+    "quote": "destination compass upon her—that wonderful little Martian mechanism"
+   },
+   {
+    "text": "The destination control compass carries a ship to a chosen point on either hemisphere and stops it near the ground.",
+    "book": "pg70691",
+    "line": 1170,
+    "quote": "Set your pointer upon any spot on either hemisphere"
+   }
+  ]
+ },
+ {
+  "id": "disintegrating-ray-rifle",
+  "type": "technology",
+  "name": "Disintegrating ray rifle",
+  "names": [
+   "Disintegrating ray rifle"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Jahar's warships carry disintegrating ray rifles.",
+    "book": "pg70691",
+    "line": 5602,
+    "quote": "the disintegrating ray rifles of Jahar"
+   }
+  ]
+ },
+ {
+  "id": "djor-kantos",
+  "type": "person",
+  "name": "Djor Kantos",
+  "names": [
+   "Djor Kantos"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Djor Kantos is the son of Kantos Kan, Overlord of the Navy of Helium.",
+    "book": "pg1153",
+    "line": 182,
+    "quote": "Kantos, son of Kantos Kan,"
+   }
+  ]
+ },
+ {
+  "id": "duhor",
+  "type": "nation",
+  "name": "Duhor",
+  "names": [
+   "Duhor"
+  ],
+  "books": [
+   "pg69703",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Duhor is the country of Valla Dia's ancestors and her home.",
+    "book": "pg69703",
+    "line": 1572,
+    "quote": "Duhor is my home, the country of my ancestors."
+   },
+   {
+    "text": "Kor San is Jeddak of Duhor and has an only daughter, whose great beauty drew the attention of Jal Had.",
+    "book": "pg69703",
+    "line": 1580,
+    "quote": "the only daughter of Kor San, Jeddak of Duhor; and"
+   },
+   {
+    "text": "Duhor was attacked by Jal Had and his fleet while Duhor was at war with Helium and its forces were away.",
+    "book": "pg69703",
+    "line": 1590,
+    "quote": "Duhor was, at that time, at war with Helium and all"
+   },
+   {
+    "text": "Duhor is about five thousand haads from Amhor.",
+    "book": "pg69703",
+    "line": 1621,
+    "quote": "the five thousand haads that separate Duhor from Amhor"
+   },
+   {
+    "text": "Duhor lies about seven thousand eight hundred haads from Toonol, across the snow-clad Artolian Hills.",
+    "book": "pg69703",
+    "line": 1640,
+    "quote": "Duhor lies a full seven thousand,"
+   },
+   {
+    "text": "Duhor lies north and a little west of Ptarth.",
+    "book": "pg69703",
+    "line": 2206,
+    "quote": "Duhor, which lay north and"
+   },
+   {
+    "text": "Kor San is the Jeddak of Duhor, and his daughter Valla Dia married Paxton.",
+    "book": "pg70691",
+    "line": 187,
+    "quote": "daughter of Kor San, Jeddak of Duhor."
+   },
+   {
+    "text": "A flier was sent to Duhor with an urgent request for Paxton to come to Helium.",
+    "book": "pg70691",
+    "line": 195,
+    "quote": "to Duhor bearing an urgent request to Paxton to come at once to the"
+   }
+  ]
+ },
+ {
+  "id": "dusar",
+  "type": "city",
+  "name": "Dusar",
+  "names": [
+   "Dusar"
+  ],
+  "books": [
+   "pg72",
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Dusar lies fifteen degrees north of the equator and twenty degrees east of Horz.",
+    "book": "pg72",
+    "line": 4556,
+    "quote": "lies fifteen degrees north of the equator and twenty degrees east from"
+   },
+   {
+    "text": "Dusar is a Martian kingdom.",
+    "book": "pg72",
+    "line": 5787,
+    "quote": "Dusar. A Martian kingdom."
+   },
+   {
+    "text": "Rumours of war from Dusar reached Helium.",
+    "book": "pg1153",
+    "line": 733,
+    "quote": "There were rumors of war from Dusar."
+   },
+   {
+    "text": "A slave from distant Dusar is mentioned in Manator.",
+    "book": "pg1153",
+    "line": 8736,
+    "quote": "fingers of a slave from distant Dusar."
+   }
+  ]
+ },
+ {
+  "id": "eighth-ray",
+  "type": "technology",
+  "name": "Eighth ray",
+  "names": [
+   "Eighth ray"
+  ],
+  "books": [
+   "pg62"
+  ],
+  "facts": [
+   {
+    "text": "The eighth Barsoomian ray is a repulsive force that lifts weight, and it allows Barsoomian ships to fly.",
+    "book": "pg62",
+    "line": 5294,
+    "quote": "the eighth Barsoomian ray, or ray of"
+   }
+  ]
+ },
+ {
+  "id": "ersite",
+  "type": "technology",
+  "name": "Ersite",
+  "names": [
+   "Ersite"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Ersite is a kind of stone.",
+    "book": "pg72",
+    "line": 5791,
+    "quote": "Ersite. A kind of stone."
+   }
+  ]
+ },
+ {
+  "id": "first-born",
+  "type": "people",
+  "name": "First Born",
+  "names": [
+   "First Born",
+   "Black men of the south polar region"
+  ],
+  "books": [
+   "pg64",
+   "pg68",
+   "pg72",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Carter says he escaped from the land of the First Born.",
+    "book": "pg64",
+    "line": 5787,
+    "quote": "we had escaped from the land of the First Born."
+   },
+   {
+    "text": "A fleet of the First Born was meant to be bottled up in Omean but got free and returned.",
+    "book": "pg64",
+    "line": 8355,
+    "quote": "the fleet of the First Born, that should have been safely bottled up in"
+   },
+   {
+    "text": "The First Born include black dators such as Thurid.",
+    "book": "pg68",
+    "line": 180,
+    "quote": "the black dator of the First Born, Thurid,"
+   },
+   {
+    "text": "Some of the First Born swore fealty to Xodar as their new ruler.",
+    "book": "pg68",
+    "line": 187,
+    "quote": "had sworn fealty to Xodar, his new ruler"
+   },
+   {
+    "text": "The First Born are a black race of pirates.",
+    "book": "pg72",
+    "line": 5795,
+    "quote": "First Born. Black race; black pirates."
+   },
+   {
+    "text": "A race of handsome and intelligent black men dwells in the far south.",
+    "book": "pg70691",
+    "line": 245,
+    "quote": "In the far south, that is in the south polar region, dwells a race of"
+   }
+  ]
+ },
+ {
+  "id": "flier",
+  "type": "technology",
+  "name": "Flier",
+  "names": [
+   "Flier",
+   "Air craft",
+   "Fliers"
+  ],
+  "books": [
+   "pg62",
+   "pg68",
+   "pg1153",
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "Martian air craft are long, low, gray-painted battle ships that sail through the thin atmosphere.",
+    "book": "pg62",
+    "line": 1680,
+    "quote": "A huge craft, long, low, and gray-painted, swung slowly over the"
+   },
+   {
+    "text": "A small flier carried the narrator north toward the city of Kaol.",
+    "book": "pg68",
+    "line": 2230,
+    "quote": "to the city of Kaol from the north in a small flier"
+   },
+   {
+    "text": "Fliers are the only form of artificial transportation used in the north.",
+    "book": "pg68",
+    "line": 3652,
+    "quote": "fliers that are the only form of artificial transportation used north"
+   },
+   {
+    "text": "Tara uses a small flier to fly out of Helium at night.",
+    "book": "pg1153",
+    "line": 618,
+    "quote": "raced the swift flier of Tara of Helium."
+   },
+   {
+    "text": "A flier was prepared for the expedition with its ownership signs removed and its lines altered.",
+    "book": "pg69703",
+    "line": 3433,
+    "quote": "prepared a flier for us,"
+   }
+  ]
+ },
+ {
+  "id": "gahan",
+  "type": "person",
+  "name": "Gahan of Gathol",
+  "names": [
+   "Gahan of Gathol"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Gahan is the Jed of Gathol, introduced to Tara as such.",
+    "book": "pg1153",
+    "line": 327,
+    "quote": "Tara of Helium, I bring you Gahan, Jed of Gathol,"
+   },
+   {
+    "text": "Gahan is also called Turan the panthan while he serves in Manator.",
+    "book": "pg1153",
+    "line": 6778,
+    "quote": "Once as jed of Gathol and again as Turan the panthan."
+   }
+  ]
+ },
+ {
+  "id": "gate-of-enemies",
+  "type": "place",
+  "name": "The Gate of Enemies",
+  "names": [
+   "The Gate of Enemies"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "The Gate of Enemies is a gate of Manator through which troops marched into the city.",
+    "book": "pg1153",
+    "line": 5344,
+    "quote": "to The Gate of Enemies, through which troops"
+   }
+  ]
+ },
+ {
+  "id": "gate-of-jeddaks",
+  "type": "place",
+  "name": "Gate of Jeddaks",
+  "names": [
+   "Gate of Jeddaks"
+  ],
+  "books": [
+   "pg64",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "The Gate of Jeddaks is five miles from the Temple of Reward along the Avenue of Ancestors.",
+    "book": "pg64",
+    "line": 7002,
+    "quote": "Gate of Jeddaks, five miles away."
+   },
+   {
+    "text": "The Gate of Jeddaks is a gate in Helium.",
+    "book": "pg72",
+    "line": 5799,
+    "quote": "Gate of Jeddaks. A gate in Helium."
+   }
+  ]
+ },
+ {
+  "id": "gathol",
+  "type": "city",
+  "name": "Gathol",
+  "names": [
+   "Gathol"
+  ],
+  "books": [
+   "pg1153",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Gathol was built on an island in the ocean Throxeus, and as the ocean receded the city crept down the mountain's sides.",
+    "book": "pg1153",
+    "line": 364,
+    "quote": "an island in Throxeus, mightiest of the five oceans of old Barsoom."
+   },
+   {
+    "text": "Gathol's mountain city is surrounded by a great salt marsh that protects it from invasion by land.",
+    "book": "pg1153",
+    "line": 369,
+    "quote": "Entirely surrounding us is a great salt marsh"
+   },
+   {
+    "text": "Gathol's mines are honeycombed through the great hill, and the city has a large diamond treasury.",
+    "book": "pg1153",
+    "line": 388,
+    "quote": "so great is the wealth of Gathol's diamond"
+   },
+   {
+    "text": "Gathol's country extends from Polodona (the Equator) north ten karads, and from ten karads west of Horz to twenty karads west, covering about a million square haads.",
+    "book": "pg1153",
+    "line": 393,
+    "quote": "(Equator) north ten karads and from the tenth karad west of Horz to the"
+   },
+   {
+    "text": "The cruiser Vanator was painted with the device of Gathol.",
+    "book": "pg1153",
+    "line": 954,
+    "quote": "the Vanator was painted the device of Gathol"
+   },
+   {
+    "text": "Ambiguous: Gahan's flight in a storm takes him to a plain, and the text says Gathol lay far to the northeast of where he thought it was.",
+    "book": "pg1153",
+    "line": 2800,
+    "quote": "whereas, in reality, it lay far to the northeast."
+   },
+   {
+    "text": "Tara is told that Gathol is far from Helium, though the text does not state a distance.",
+    "book": "pg1153",
+    "line": 4598,
+    "quote": "It is far from Helium to Gathol,"
+   },
+   {
+    "text": "Gathol's fleet commander took part in the final council at Manator.",
+    "book": "pg1153",
+    "line": 9026,
+    "quote": "and the commander of the fleet"
+   },
+   {
+    "text": "Hadron's mother was a princess of Gathol.",
+    "book": "pg70691",
+    "line": 362,
+    "quote": "mother is a princess of Gathol."
+   },
+   {
+    "text": "north of u-gor, 7000 haads",
+    "book": "pg70691",
+    "line": 7676,
+    "quote": "which I estimated lay some seven thousand haads almost due"
+   },
+   {
+    "text": "Gathol is the city of Hadron's mother's birth and the nearest friendly city the party aims for.",
+    "book": "pg70691",
+    "line": 7680,
+    "quote": "city of my mother's birth."
+   }
+  ]
+ },
+ {
+  "id": "ghasta",
+  "type": "city",
+  "name": "Ghasta",
+  "names": [
+   "Ghasta"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Ghasta is a city built of black volcanic rock in the valley of Hohr.",
+    "book": "pg70691",
+    "line": 4159,
+    "quote": "It was a gloomy pile, apparently built of black volcanic rock."
+   },
+   {
+    "text": "Many of Ghasta's slaves come down the river from Tjanath.",
+    "book": "pg70691",
+    "line": 4435,
+    "quote": "Many of them come down the river from Tjanath, where they have died"
+   },
+   {
+    "text": "Ghasta is the city where the Jed of Ghasta runs a torture chamber.",
+    "book": "pg70691",
+    "line": 4621,
+    "quote": "the Jed of Ghasta was creating"
+   },
+   {
+    "text": "Ghasta lies in the bed of a crater in the valley of Hohr.",
+    "book": "pg70691",
+    "line": 5025,
+    "quote": "formed the bed of the valley in which lay somber Ghasta"
+   }
+  ]
+ },
+ {
+  "id": "ghek",
+  "type": "creature",
+  "name": "Ghek",
+  "names": [
+   "Ghek"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Ghek introduces himself to Tara as a kaldane and Luud's servant.",
+    "book": "pg1153",
+    "line": 1968,
+    "quote": "Yes, Luud; I am called Ghek."
+   },
+   {
+    "text": "Ghek is a kaldane who serves Luud and is an offspring of Luud's eggs.",
+    "book": "pg1153",
+    "line": 2059,
+    "quote": "all of us are from Luud's eggs, just as all the"
+   }
+  ]
+ },
+ {
+  "id": "ghron",
+  "type": "person",
+  "name": "Ghron",
+  "names": [
+   "Ghron"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Ghron is the Jed of Ghasta who welcomes visitors.",
+    "book": "pg70691",
+    "line": 4357,
+    "quote": "Ghron, the Jed,"
+   }
+  ]
+ },
+ {
+  "id": "giant-spiders-hohr",
+  "type": "creature",
+  "name": "Giant spiders of Hohr",
+  "names": [
+   "Giant spiders of Hohr"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Huge spiders in the valley of Hohr spin silver threads finer than a woman's hair.",
+    "book": "pg70691",
+    "line": 4419,
+    "quote": "were set upon by huge spiders that sped along silver threads, finer"
+   }
+  ]
+ },
+ {
+  "id": "golden-cliffs",
+  "type": "region",
+  "name": "Golden Cliffs",
+  "names": [
+   "Golden Cliffs"
+  ],
+  "books": [
+   "pg68"
+  ],
+  "facts": [
+   {
+    "text": "The Golden Cliffs have a cavernous portal through which the river Iss pours.",
+    "book": "pg68",
+    "line": 282,
+    "quote": "Golden Cliffs, through which the river poured."
+   },
+   {
+    "text": "The Golden Cliffs contain a Chamber of Mystery.",
+    "book": "pg68",
+    "line": 1175,
+    "quote": "the incident of the Chamber of Mystery in the Golden Cliffs"
+   }
+  ]
+ },
+ {
+  "id": "gor-hajus",
+  "type": "person",
+  "name": "Gor Hajus",
+  "names": [
+   "Gor Hajus"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "Vobis Kan had an enmity with Gor Hajus, which led to his arrest and condemnation.",
+    "book": "pg69703",
+    "line": 2227,
+    "quote": "the enmity of Vobis Kan, Jeddak of"
+   },
+   {
+    "text": "Gor Hajus is the assassin of Toonol, found unconscious with the others and revived by the narrator.",
+    "book": "pg69703",
+    "line": 2483,
+    "quote": "Gor Hajus, the assassin of Toonol,"
+   }
+  ]
+ },
+ {
+  "id": "great-games",
+  "type": "concept",
+  "name": "Great Games",
+  "names": [
+   "Great Games"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "Captured prisoners are saved for the rare sport they furnish at the Great Games.",
+    "book": "pg64",
+    "line": 6232,
+    "quote": "the rare sport he would furnish at the Great Games."
+   }
+  ]
+ },
+ {
+  "id": "great-tur",
+  "type": "place",
+  "name": "The Great Tur",
+  "names": [
+   "The Great Tur"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "A dead man was found at the foot of a ladder below a circular platform forty feet up, and the narrator thinks he carried to his death the secret of the entrance to the Great Tur.",
+    "book": "pg69703",
+    "line": 4444,
+    "quote": "secret of the entrance to the interior of the Great Tur."
+   }
+  ]
+ },
+ {
+  "id": "great-white-apes",
+  "type": "creature",
+  "name": "Great white apes",
+  "names": [
+   "Great white apes",
+   "Great white apes of Barsoom"
+  ],
+  "books": [
+   "pg62",
+   "pg64",
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "The great white apes are fifteen-foot, gorilla-like white creatures that prey on the green men and plant men.",
+    "book": "pg62",
+    "line": 764,
+    "quote": "fifteen feet in height and"
+   },
+   {
+    "text": "The great white apes of Barsoom roam the grim cities of the dead past.",
+    "book": "pg64",
+    "line": 5898,
+    "quote": "by the great white apes of Barsoom."
+   },
+   {
+    "text": "Carter warns of the fangs of the great white apes of Dor.",
+    "book": "pg64",
+    "line": 7128,
+    "quote": "from the fangs of the great white apes of Dor"
+   },
+   {
+    "text": "The great white apes of Barsoom are so savage that even the banth avoids their path.",
+    "book": "pg69703",
+    "line": 2422,
+    "quote": "They were great white apes of Barsoom,"
+   }
+  ]
+ },
+ {
+  "id": "green-men",
+  "type": "people",
+  "name": "Green men of Mars",
+  "names": [
+   "Green men of Mars"
+  ],
+  "books": [
+   "pg62",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "The green men of Mars are a nomadic, tusked, four-armed people who wage constant war between hordes.",
+    "book": "pg62",
+    "line": 1221,
+    "quote": "the green men of Mars, being a nomadic race without high intellectual"
+   },
+   {
+    "text": "The green men are the hereditary enemies of all the other races.",
+    "book": "pg70691",
+    "line": 254,
+    "quote": "The terrible green warriors of Barsoom are the hereditary enemies of"
+   }
+  ]
+ },
+ {
+  "id": "gridley-wave",
+  "type": "concept",
+  "name": "Gridley Wave",
+  "names": [
+   "Gridley Wave"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Helium's scientists reproduced the Gridley Wave, a signal from Earth, and tried to answer it.",
+    "book": "pg70691",
+    "line": 206,
+    "quote": "analyzing and reproducing the Gridley Wave."
+   }
+  ]
+ },
+ {
+  "id": "gulf-of-torquas",
+  "type": "water",
+  "name": "Gulf of Torquas",
+  "names": [
+   "Gulf of Torquas"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "The Gulf of Torquas was once a large gulf where the ocean spread over plains.",
+    "book": "pg70691",
+    "line": 1323,
+    "quote": "large gulf when the waters of the ocean rolled over the vast plains"
+   },
+   {
+    "text": "The Gulf of Torquas is still a name on the land, bounded to the south by low hills.",
+    "book": "pg70691",
+    "line": 1474,
+    "quote": "what is still known as the Gulf"
+   }
+  ]
+ },
+ {
+  "id": "haad",
+  "type": "unit",
+  "name": "Haad",
+  "names": [
+   "Haad"
+  ],
+  "books": [
+   "pg72",
+   "pg1153",
+   "pg69703",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Two hundred ads make one haad.",
+    "book": "pg72",
+    "line": 2375,
+    "quote": "200 ads    = 1 haad"
+   },
+   {
+    "text": "A haad, or Barsoomian mile, contains about 2,339 Earth feet.",
+    "book": "pg72",
+    "line": 2379,
+    "quote": "A haad, or Barsoomian mile, contains about 2,339 Earth feet."
+   },
+   {
+    "text": "Gathol's territory is about a million square haads.",
+    "book": "pg1153",
+    "line": 394,
+    "quote": "including thus a million square haads"
+   },
+   {
+    "text": "A flier was carried about seven thousand haads by a storm.",
+    "book": "pg1153",
+    "line": 896,
+    "quote": "had flown and been carried by the storm full seven thousand haads."
+   },
+   {
+    "text": "Duhor lies about five thousand haads from Amhor.",
+    "book": "pg69703",
+    "line": 1621,
+    "quote": "the five thousand haads that separate Duhor from Amhor"
+   },
+   {
+    "text": "Duhor lies about seven thousand eight hundred haads from Toonol.",
+    "book": "pg69703",
+    "line": 1640,
+    "quote": "Duhor lies a full seven thousand,"
+   },
+   {
+    "text": "A haad is 1949.0592 earth feet.",
+    "book": "pg70691",
+    "line": 1160,
+    "quote": "a haad being 1949.0592 earth feet and a zode 2.462 earth hours"
+   }
+  ]
+ },
+ {
+  "id": "had-urtur",
+  "type": "person",
+  "name": "Had Urtur",
+  "names": [
+   "Had Urtur"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Had Urtur is Odwar of the 1st Umak of the troops of Hastor and commands its largest ship of war.",
+    "book": "pg70691",
+    "line": 358,
+    "quote": "He commands the largest ship of war that"
+   }
+  ]
+ },
+ {
+  "id": "haj-osis",
+  "type": "person",
+  "name": "Haj Osis",
+  "names": [
+   "Haj Osis"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Haj Osis is the Jed of Tjanath and sentences Hadron to death.",
+    "book": "pg70691",
+    "line": 2972,
+    "quote": "as such I, Haj Osis, Jed of Tjanath, sentence"
+   }
+  ]
+ },
+ {
+  "id": "hall-of-chiefs",
+  "type": "place",
+  "name": "The Hall of Chiefs",
+  "names": [
+   "The Hall of Chiefs"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "O-Tar's dying act secured his place in the Hall of Chiefs.",
+    "book": "pg1153",
+    "line": 9015,
+    "quote": "Hall of Chiefs."
+   }
+  ]
+ },
+ {
+  "id": "hastor",
+  "type": "city",
+  "name": "Hastor",
+  "names": [
+   "Hastor"
+  ],
+  "books": [
+   "pg64",
+   "pg72",
+   "pg1153",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Hastor is another Heliumetic city, far to the south-west, where the battleships are refitted.",
+    "book": "pg64",
+    "line": 7562,
+    "quote": "another Heliumetic city, far to the south-west."
+   },
+   {
+    "text": "The great fleet of a thousand battleships lies at the docks of Hastor.",
+    "book": "pg64",
+    "line": 8026,
+    "quote": "there lies about the great docks at Hastor a fleet of a"
+   },
+   {
+    "text": "Hastor is a city of Helium.",
+    "book": "pg72",
+    "line": 5809,
+    "quote": "Hastor. A city of Helium."
+   },
+   {
+    "text": "Hastor is a city whose girls are described as beautiful; Olvia Marthis is from Hastor and is Tara's friend.",
+    "book": "pg1153",
+    "line": 633,
+    "quote": "Olvia Marthis of Hastor"
+   },
+   {
+    "text": "Battleships were launched at Hastor.",
+    "book": "pg1153",
+    "line": 730,
+    "quote": "battleships had been launched at Hastor."
+   },
+   {
+    "text": "A new motor was tested at Hastor the year before the story.",
+    "book": "pg70691",
+    "line": 1157,
+    "quote": "In experimenting with the new motor at Hastor last year"
+   },
+   {
+    "text": "Hastor is one of the cities of Helium.",
+    "book": "pg70691",
+    "line": 2528,
+    "quote": "he is from Hastor, one of the cities of Helium."
+   }
+  ]
+ },
+ {
+  "id": "helium",
+  "type": "city",
+  "name": "Helium",
+  "names": [
+   "Helium"
+  ],
+  "books": [
+   "pg62",
+   "pg64",
+   "pg68",
+   "pg72",
+   "pg1153",
+   "pg69703",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Helium lies about a thousand miles southwest of Zodanga.",
+    "book": "pg62",
+    "line": 6070,
+    "quote": "Helium lies a thousand miles southwest of Zodanga,"
+   },
+   {
+    "text": "Helium is a red Martian nation whose twin walled cities lie about seventy-five miles apart.",
+    "book": "pg62",
+    "line": 6076,
+    "quote": "consists in two immense circular walled cities about seventy-five miles"
+   },
+   {
+    "text": "Helium's cities are marked by a scarlet tower and a yellow tower, each nearly a mile high.",
+    "book": "pg62",
+    "line": 6606,
+    "quote": "In the middle of the afternoon we sighted the scarlet and yellow towers"
+   },
+   {
+    "text": "Helium is marked by a mile-high scarlet tower that stands apart from its twin city.",
+    "book": "pg64",
+    "line": 6976,
+    "quote": "tower which marks greater Helium from her twin city."
+   },
+   {
+    "text": "Carter's palace lies on the outskirts of Helium near the Avenue of Ancestors.",
+    "book": "pg64",
+    "line": 7263,
+    "quote": "palace upon the outskirts."
+   },
+   {
+    "text": "Helium is the realm of the Heliumites, whose warriors returned home from the sea bottoms after a campaign.",
+    "book": "pg68",
+    "line": 135,
+    "quote": "while we of Helium returned to our own"
+   },
+   {
+    "text": "Tardos Mors, grandfather of Dejah Thoris, was the missing Jeddak of Helium at the time of the story.",
+    "book": "pg68",
+    "line": 137,
+    "quote": "the missing Jeddak of Helium, Tardos Mors, grandfather of"
+   },
+   {
+    "text": "Red men from Helium and Ptarth gathered in the audience chamber that had been Salensus Oll's.",
+    "book": "pg68",
+    "line": 6283,
+    "quote": "Red men from Helium and Ptarth"
+   },
+   {
+    "text": "Helium is described as an empire.",
+    "book": "pg72",
+    "line": 679,
+    "quote": "of the empire of Helium."
+   },
+   {
+    "text": "Helium is over eight thousand haads from Lothar, as Carthoris explains.",
+    "book": "pg72",
+    "line": 2197,
+    "quote": "eight thousand haads from Lothar, while Ptarth lies nine thousand five"
+   },
+   {
+    "text": "Helium is an empire among the three great powers of the eastern hemisphere.",
+    "book": "pg72",
+    "line": 3718,
+    "quote": "great powers of the eastern hemisphere—Helium, Ptarth and Kaol."
+   },
+   {
+    "text": "Helium is described as lying far from Gathol, separated by a great distance.",
+    "book": "pg1153",
+    "line": 342,
+    "quote": "the great distance that separates Helium"
+   },
+   {
+    "text": "Helium is a pair of twin cities, with Greater Helium and Lesser Helium both named in the text.",
+    "book": "pg1153",
+    "line": 617,
+    "quote": "beyond the twin cities of Helium"
+   },
+   {
+    "text": "Seven people were assassinated in Greater Helium during the ten zodes before the storm narrative.",
+    "book": "pg1153",
+    "line": 735,
+    "quote": "Seven people had been assassinated in"
+   },
+   {
+    "text": "Helium's ships and fliers took off from lofty landing stages and hangars on the city's roofs.",
+    "book": "pg1153",
+    "line": 1028,
+    "quote": "from Helium's lofty landing"
+   },
+   {
+    "text": "Duhor was at war with Helium at the time of the attack by Jal Had.",
+    "book": "pg69703",
+    "line": 1590,
+    "quote": "Duhor was, at that time, at war with Helium and all"
+   },
+   {
+    "text": "Helium is described as a city of twin cities and a great flying nation with large fleets.",
+    "book": "pg69703",
+    "line": 2964,
+    "quote": "the twin cities of Helium or"
+   },
+   {
+    "text": "Hastor contributes ships to the navy of Helium.",
+    "book": "pg70691",
+    "line": 359,
+    "quote": "Hastor has ever contributed to the navy of Helium, accommodating as it"
+   },
+   {
+    "text": "Tardos Mors is the Jeddak of Helium.",
+    "book": "pg70691",
+    "line": 368,
+    "quote": "of Tardos Mors, Jeddak of Helium, that I might be nearer the great John"
+   },
+   {
+    "text": "Helium is an empire whose capital is a pair of twin cities.",
+    "book": "pg70691",
+    "line": 378,
+    "quote": "the palaces of the twin cities of Helium were"
+   }
+  ]
+ },
+ {
+  "id": "holy-therns",
+  "type": "people",
+  "name": "Therns",
+  "names": [
+   "Therns",
+   "Holy Therns"
+  ],
+  "books": [
+   "pg64",
+   "pg68",
+   "pg72",
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Carter accuses the Holy Therns of a cruel lust toward the women of Barsoom.",
+    "book": "pg64",
+    "line": 7129,
+    "quote": "cruel lust of the Holy Therns"
+   },
+   {
+    "text": "Xodar identifies a dead red man as a Holy Thern, and half the Helium gate guards were therns in disguise.",
+    "book": "pg64",
+    "line": 8135,
+    "quote": "night had been therns disguised as red men."
+   },
+   {
+    "text": "The narrator rises above a fortress of the Holy Therns.",
+    "book": "pg68",
+    "line": 1848,
+    "quote": "fortress of the Holy Therns, and then raced straight toward the"
+   },
+   {
+    "text": "Some Kaolians still cling to the discredited religion of the Holy Therns.",
+    "book": "pg68",
+    "line": 1924,
+    "quote": "discredited religion of the Holy Therns"
+   },
+   {
+    "text": "The Holy Therns are a Martian religious cult.",
+    "book": "pg72",
+    "line": 5815,
+    "quote": "Holy Therns. A Martian religious cult."
+   },
+   {
+    "text": "A Holy Thern of the Tenth Cycle is named Sator Throg.",
+    "book": "pg72",
+    "line": 5945,
+    "quote": "Sator Throg. A Holy Thern of the Tenth Cycle."
+   },
+   {
+    "text": "A band of holy therns was trying to revive the old religion of Issus.",
+    "book": "pg1153",
+    "line": 730,
+    "quote": "A little band of holy therns"
+   }
+  ]
+ },
+ {
+  "id": "hor-vastus",
+  "type": "person",
+  "name": "Hor Vastus",
+  "names": [
+   "Hor Vastus"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "Hor Vastus greets Carthoris and swears fealty to John Carter by laying down his sword.",
+    "book": "pg64",
+    "line": 6671,
+    "quote": "Kaor! Kaor! Hor Vastus greets the"
+   },
+   {
+    "text": "Hor Vastus organises a secret force of fighting-men sworn to follow John Carter.",
+    "book": "pg64",
+    "line": 7583,
+    "quote": "Upon Hor Vastus devolved the delicate mission of organising a secret"
+   }
+  ]
+ },
+ {
+  "id": "hortan-gur",
+  "type": "person",
+  "name": "Hortan Gur",
+  "names": [
+   "Hortan Gur"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Hortan Gur is Jeddak of Torquas.",
+    "book": "pg72",
+    "line": 5817,
+    "quote": "Hortan Gur. Jeddak of Torquas."
+   }
+  ]
+ },
+ {
+  "id": "horz",
+  "type": "city",
+  "name": "Horz",
+  "names": [
+   "Horz (longitude reference)",
+   "Horz"
+  ],
+  "books": [
+   "pg72",
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Horz is a deserted city that serves as Barsoom's Greenwich.",
+    "book": "pg72",
+    "line": 5821,
+    "quote": "Horz. Deserted city; Barsoomian Greenwich."
+   },
+   {
+    "text": "Horz is a reference meridian from which Gathol's territory is measured in karads west; the text does not state its exact position.",
+    "book": "pg1153",
+    "line": 393,
+    "quote": "the tenth karad west of Horz to the"
+   }
+  ]
+ },
+ {
+  "id": "hovan-du",
+  "type": "creature",
+  "name": "Hovan Du",
+  "names": [
+   "Hovan Du"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "Hovan Du is an ape-man whom the group takes along on the expedition.",
+    "book": "pg69703",
+    "line": 3296,
+    "quote": "a collar and chain for Hovan Du, the ape-man."
+   },
+   {
+    "text": "Hovan Du requires raw meat as provisions.",
+    "book": "pg69703",
+    "line": 3437,
+    "quote": "meat for Hovan Du,"
+   }
+  ]
+ },
+ {
+  "id": "illall",
+  "type": "city",
+  "name": "Illall",
+  "names": [
+   "Illall"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Illall is a city of Okar.",
+    "book": "pg72",
+    "line": 5823,
+    "quote": "Illall. A city of Okar."
+   }
+  ]
+ },
+ {
+  "id": "incubator",
+  "type": "concept",
+  "name": "Incubator",
+  "names": [
+   "Incubator"
+  ],
+  "books": [
+   "pg62"
+  ],
+  "facts": [
+   {
+    "text": "Green Martian eggs are laid in vaults and then walled in incubators, where they hatch after a five-year period of sun incubation.",
+    "book": "pg62",
+    "line": 1556,
+    "quote": "in which they have lain for five years, the period of incubation"
+   }
+  ]
+ },
+ {
+  "id": "invisibility-compound",
+  "type": "technology",
+  "name": "Compound of invisibility",
+  "names": [
+   "Compound of invisibility"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Phor Tak's compound of invisibility was carried by Hadron, along with a cloak.",
+    "book": "pg70691",
+    "line": 7724,
+    "quote": "Through the inventive genius of Phor Tak, and the compound of"
+   }
+  ]
+ },
+ {
+  "id": "issus",
+  "type": "person",
+  "name": "Issus",
+  "names": [
+   "Issus"
+  ],
+  "books": [
+   "pg64",
+   "pg72",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Issus is invoked as the Goddess of Death and of Life Eternal.",
+    "book": "pg64",
+    "line": 7090,
+    "quote": "even against Issus, Goddess of Death, and"
+   },
+   {
+    "text": "Carter declares that Issus is no god but a cruel old woman who deceived her people.",
+    "book": "pg64",
+    "line": 9167,
+    "quote": "Issus is no god. She is a cruel and wicked old woman, who has deceived"
+   },
+   {
+    "text": "Issus is the goddess of death whose abode is on the banks of the Lost Sea of Korus.",
+    "book": "pg72",
+    "line": 5827,
+    "quote": "Issus. Goddess of Death, whose abode is upon the banks of the Lost Sea"
+   },
+   {
+    "text": "Issus, Goddess of Life Eternal, is a myth that John Carter and Tars Tarkas disproved.",
+    "book": "pg70691",
+    "line": 3755,
+    "quote": "Issus, Goddess of Life Eternal."
+   }
+  ]
+ },
+ {
+  "id": "jahar",
+  "type": "nation",
+  "name": "Jahar",
+  "names": [
+   "Jahar"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Sanoma Tora, a princess of Helium, was kidnapped and taken to Jahar.",
+    "book": "pg70691",
+    "line": 60,
+    "quote": "mysterious city of Jahar where Sanoma Tora, the kidnapped princess of"
+   },
+   {
+    "text": "The compass was set roughly at about thirty degrees south and thirty-five degrees east, as a guess, with Jahar believed to lie south-west of that point.",
+    "book": "pg70691",
+    "line": 1179,
+    "quote": "I set it roughly at a point about thirty"
+   },
+   {
+    "text": "Jahar is distant from Helium by roughly fifty to seventy-five karads, but the speaker's estimate is not a survey.",
+    "book": "pg70691",
+    "line": 1287,
+    "quote": "might still be fifty to seventy-five karads distant and I made up my"
+   },
+   {
+    "text": "Tul Axtar is the Jeddak of Jahar, a very rich ruler with thousands of women in his palace.",
+    "book": "pg70691",
+    "line": 2099,
+    "quote": "who could be richer than Tul Axtar, Jeddak of Jahar?"
+   },
+   {
+    "text": "north-east of tjanath",
+    "book": "pg70691",
+    "line": 2275,
+    "quote": "Beyond Jahar, to the southwest, lies Tjanath, the city of my birth."
+   },
+   {
+    "text": "Jahar admits no aliens into its empire except prisoners of war and slaves.",
+    "book": "pg70691",
+    "line": 2280,
+    "quote": "permits no alien within the confines of his empire other than those"
+   },
+   {
+    "text": "Jahar's fleet and fliers are painted a ghastly blue.",
+    "book": "pg70691",
+    "line": 2297,
+    "quote": "ghastly blue color of the flier."
+   }
+  ]
+ },
+ {
+  "id": "jal-had",
+  "type": "person",
+  "name": "Jal Had",
+  "names": [
+   "Jal Had"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "Jal Had is Prince of Amhor, who sought the Princess of Duhor and attacked Duhor with a great fleet.",
+    "book": "pg69703",
+    "line": 1577,
+    "quote": "It was because of the ruthlessness of Jal Had, Prince of Amhor,"
+   }
+  ]
+ },
+ {
+  "id": "jason-gridley",
+  "type": "person",
+  "name": "Jason Gridley",
+  "names": [
+   "Jason Gridley"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Jason Gridley discovered the Gridley Wave, a signal from Earth.",
+    "book": "pg70691",
+    "line": 180,
+    "quote": "Jason's discovery of the Gridley Wave"
+   }
+  ]
+ },
+ {
+  "id": "jasoom",
+  "type": "region",
+  "name": "Jasoom (Earth)",
+  "names": [
+   "Jasoom (Earth)"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "The narrator says Earth is the planet Barsoomians sometimes call Jasoom.",
+    "book": "pg69703",
+    "line": 1135,
+    "quote": "from Earth, the planet you sometimes call"
+   }
+  ]
+ },
+ {
+  "id": "jav",
+  "type": "person",
+  "name": "Jav",
+  "names": [
+   "Jav"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Jav is a Lotharian.",
+    "book": "pg72",
+    "line": 5830,
+    "quote": "Jav. A Lotharian."
+   }
+  ]
+ },
+ {
+  "id": "jetan",
+  "type": "concept",
+  "name": "Jetan",
+  "names": [
+   "Jetan"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Jetan is a Barsoomian chess game played on a board of a hundred alternate black and orange squares.",
+    "book": "pg1153",
+    "line": 740,
+    "quote": "Barsoomian game of chess, which is played upon a board of a hundred"
+   },
+   {
+    "text": "Each player has twenty pieces at jetan.",
+    "book": "pg1153",
+    "line": 741,
+    "quote": "One player has twenty black pieces,"
+   },
+   {
+    "text": "The game is won when a piece is placed on the opponent's Princess or a Chief takes a Chief.",
+    "book": "pg1153",
+    "line": 9197,
+    "quote": "The game is won when any piece is placed on same square with opponent's"
+   },
+   {
+    "text": "The Martians gamble at jetan, with a price on each piece.",
+    "book": "pg1153",
+    "line": 9228,
+    "quote": "Gambling: The Martians gamble at Jetan in several ways."
+   }
+  ]
+ },
+ {
+  "id": "john-carter",
+  "type": "person",
+  "name": "John Carter",
+  "names": [
+   "John Carter"
+  ],
+  "books": [
+   "pg62",
+   "pg64",
+   "pg72",
+   "pg1153",
+   "pg69703",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "The narrator is an Earth-born Virginian who calls himself Captain Jack Carter of Virginia.",
+    "book": "pg62",
+    "line": 249,
+    "quote": "My name is John Carter; I am better known as Captain Jack Carter of"
+   },
+   {
+    "text": "Carter claims Virginia, in the United States of America on Earth, as his home.",
+    "book": "pg62",
+    "line": 2278,
+    "quote": "claim Virginia, one of the United States of America, Earth, as my home;"
+   },
+   {
+    "text": "Carthoris tells Carter that his father has been thought dead for years.",
+    "book": "pg64",
+    "line": 5800,
+    "quote": "has been dead for years. I am his son."
+   },
+   {
+    "text": "Carter counts his days on Barsoom from the fifth day after his translation from the Hudson cottage.",
+    "book": "pg64",
+    "line": 5934,
+    "quote": "This was the beginning of my fifth day upon Barsoom since I"
+   },
+   {
+    "text": "Carter first arrived on Mars twenty years before this return.",
+    "book": "pg64",
+    "line": 6454,
+    "quote": "twenty years gone, which had witnessed my first advent upon Mars."
+   },
+   {
+    "text": "John Carter is Warlord of Mars.",
+    "book": "pg72",
+    "line": 5768,
+    "quote": "Carter, John. Warlord of Mars."
+   },
+   {
+    "text": "John Carter's Martian name is Dotar Sojat, taken from the surnames of his first two chieftains killed.",
+    "book": "pg72",
+    "line": 5784,
+    "quote": "Dotar Sojat. John Carter’s Martian name, from the surnames of the first"
+   },
+   {
+    "text": "John Carter is The Warlord of Barsoom, who organizes the search for Tara from Helium.",
+    "book": "pg1153",
+    "line": 1048,
+    "quote": "The Warlord ordered the men"
+   },
+   {
+    "text": "John Carter is named as the Warlord of Barsoom among those who approved peace in Manator.",
+    "book": "pg1153",
+    "line": 9027,
+    "quote": "the illustrious John Carter, Warlord of Barsoom,"
+   },
+   {
+    "text": "John Carter, The War Lord, is a man from Helium whose fame reached the far corners of Barsoom.",
+    "book": "pg69703",
+    "line": 1144,
+    "quote": "Yes, The War Lord. He was of Helium"
+   },
+   {
+    "text": "John Carter gave Hadron a flier and is the flagship commander at the fleet's return to Helium.",
+    "book": "pg70691",
+    "line": 9404,
+    "quote": "upon the deck of John Carter's"
+   }
+  ]
+ },
+ {
+  "id": "judges-of-helium",
+  "type": "concept",
+  "name": "Thirty-one judges",
+  "names": [
+   "Thirty-one judges"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "Thirty-one judges, selected by lot from the noble class, hear Carter's case.",
+    "book": "pg64",
+    "line": 7054,
+    "quote": "there were thirty-one, supposedly selected by lot from men"
+   }
+  ]
+ },
+ {
+  "id": "kadabra",
+  "type": "city",
+  "name": "Kadabra",
+  "names": [
+   "Kadabra"
+  ],
+  "books": [
+   "pg68",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Kadabra is the capital city of the Okar nation.",
+    "book": "pg68",
+    "line": 3685,
+    "quote": "Talu gave us careful directions for the journey to Kadabra, the capital"
+   },
+   {
+    "text": "Kadabra is walled and roofed with glass against the arctic cold.",
+    "book": "pg68",
+    "line": 3717,
+    "quote": "the walled and glass-roofed"
+   },
+   {
+    "text": "Kadabra lies in a low depression near the pole, surrounded by rocky, snow-clad hills.",
+    "book": "pg68",
+    "line": 3718,
+    "quote": "It lies in a low depression near the pole"
+   },
+   {
+    "text": "Kadabra is the capital of Okar.",
+    "book": "pg72",
+    "line": 5838,
+    "quote": "Kadabra. Capital of Okar."
+   }
+  ]
+ },
+ {
+  "id": "kaldane",
+  "type": "creature",
+  "name": "Kaldane",
+  "names": [
+   "Kaldane"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "A kaldane is the brain that directs a rykor, the body it rides.",
+    "book": "pg1153",
+    "line": 1876,
+    "quote": "is a kaldane. It is the brain, the"
+   },
+   {
+    "text": "Ninety per cent of a kaldane's volume is brain.",
+    "book": "pg1153",
+    "line": 2146,
+    "quote": "Ninety per centum of our volume is brain."
+   },
+   {
+    "text": "Kaldanes have no lungs because they do not require air.",
+    "book": "pg1153",
+    "line": 2149,
+    "quote": "We have no lungs, for we do not require air."
+   }
+  ]
+ },
+ {
+  "id": "kalksus",
+  "type": "technology",
+  "name": "Kalksus",
+  "names": [
+   "Kalksus"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "The Kalksus is a cruiser or transport under Vas Kor.",
+    "book": "pg72",
+    "line": 5842,
+    "quote": "Kalksus. Cruiser; transport under Vas Kor."
+   }
+  ]
+ },
+ {
+  "id": "kantos-kan",
+  "type": "person",
+  "name": "Kantos Kan",
+  "names": [
+   "Kantos Kan"
+  ],
+  "books": [
+   "pg62",
+   "pg64",
+   "pg72",
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Kantos Kan is a padwar (lieutenant) in the navy of Helium who is captured by the Warhoons.",
+    "book": "pg62",
+    "line": 4607,
+    "quote": "My fellow prisoner was Kantos Kan, a padwar (lieutenant) in the navy of"
+   },
+   {
+    "text": "Kantos Kan greets Carter on the Xavarian as the old comrade of the Warhoon dungeon and the Great Games.",
+    "book": "pg64",
+    "line": 6745,
+    "quote": "The first man to greet me was Kantos Kan himself."
+   },
+   {
+    "text": "Kantos Kan is the commander of the navy of Helium.",
+    "book": "pg64",
+    "line": 7180,
+    "quote": "Kantos Kan, head of the navy of Helium,"
+   },
+   {
+    "text": "Kantos Kan is a padwar in the Helium navy.",
+    "book": "pg72",
+    "line": 5844,
+    "quote": "Kantos Kan. Padwar in the Helium navy."
+   },
+   {
+    "text": "Kantos Kan is the Overlord of the Navy of Helium.",
+    "book": "pg1153",
+    "line": 181,
+    "quote": "Kantos Kan, Overlord of the Navy, and Prince Soran"
+   }
+  ]
+ },
+ {
+  "id": "kaol",
+  "type": "nation",
+  "name": "Kaol",
+  "names": [
+   "Kaol"
+  ],
+  "books": [
+   "pg68",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Kaol lies along the equator, roughly halfway round the planet from Helium.",
+    "book": "pg68",
+    "line": 1916,
+    "quote": "which lies along the equator almost halfway round the"
+   },
+   {
+    "text": "east of helium",
+    "book": "pg68",
+    "line": 1917,
+    "quote": "planet to the east of Helium."
+   },
+   {
+    "text": "Kaol is a sunken area of extreme tropical heat with low, swampy land.",
+    "book": "pg68",
+    "line": 1919,
+    "quote": "It comprises a sunken area of extreme tropical heat"
+   },
+   {
+    "text": "Kaol is a nation of red men whose customs are much like those of other red Martians.",
+    "book": "pg68",
+    "line": 1920,
+    "quote": "by a nation of red men varying but little in manners"
+   },
+   {
+    "text": "The Kaolians are isolated because no waterway connects their land with any other nation.",
+    "book": "pg68",
+    "line": 1930,
+    "quote": "no waterway connects their land with that of any other nation"
+   },
+   {
+    "text": "A great wall surrounds the city of Kaol.",
+    "book": "pg68",
+    "line": 2249,
+    "quote": "great wall which surrounds the city of Kaol."
+   },
+   {
+    "text": "Kulan Tith is Jeddak of Kaol, and Thuvia is affianced to him.",
+    "book": "pg72",
+    "line": 4489,
+    "quote": "Kulan Tith, Jeddak of Kaol, to whom she was affianced"
+   },
+   {
+    "text": "Kaol is a Martian kingdom in the eastern hemisphere.",
+    "book": "pg72",
+    "line": 5846,
+    "quote": "Kaol. A Martian kingdom in the eastern hemisphere."
+   }
+  ]
+ },
+ {
+  "id": "kaolian-road",
+  "type": "concept",
+  "name": "Kaolian Road",
+  "names": [
+   "Kaolian Road"
+  ],
+  "books": [
+   "pg68"
+  ],
+  "facts": [
+   {
+    "text": "The Kaolian Road is a highway that leads from the city of Kaol.",
+    "book": "pg68",
+    "line": 2236,
+    "quote": "My way leads along the Kaolian road, away from the city of Kaol,"
+   }
+  ]
+ },
+ {
+  "id": "kar-komak",
+  "type": "person",
+  "name": "Kar Komak",
+  "names": [
+   "Kar Komak"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Kar Komak is an odwar of the Lotharian bowmen.",
+    "book": "pg72",
+    "line": 5797,
+    "quote": "Kar Komak. Odwar of Lotharian bowmen."
+   }
+  ]
+ },
+ {
+  "id": "karad",
+  "type": "unit",
+  "name": "Karad",
+  "names": [
+   "Karad"
+  ],
+  "books": [
+   "pg72",
+   "pg1153",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "A karad is one degree, and 100 haads make one karad.",
+    "book": "pg72",
+    "line": 2376,
+    "quote": "100 haads  = 1 karad"
+   },
+   {
+    "text": "A karad is one degree.",
+    "book": "pg72",
+    "line": 2379,
+    "quote": "A karad is"
+   },
+   {
+    "text": "A karad is a unit of latitude or longitude, with Gathol's territory measured in karads.",
+    "book": "pg1153",
+    "line": 393,
+    "quote": "north ten karads and from the tenth karad west of Horz"
+   },
+   {
+    "text": "A karad is equivalent to a degree of longitude.",
+    "book": "pg70691",
+    "line": 1285,
+    "quote": "I had already flown about seventy karads (_Note: A karad is equivalent"
+   }
+  ]
+ },
+ {
+  "id": "komal",
+  "type": "creature",
+  "name": "Komal",
+  "names": [
+   "Komal"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Komal is the Lotharian god, a huge banth.",
+    "book": "pg72",
+    "line": 5852,
+    "quote": "Komal. The Lotharian god; a huge banth."
+   }
+  ]
+ },
+ {
+  "id": "kor-san",
+  "type": "person",
+  "name": "Kor San",
+  "names": [
+   "Kor San"
+  ],
+  "books": [
+   "pg69703",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Kor San is Jeddak of Duhor and had no son, so he planned to wed his daughter to one of his Jeds.",
+    "book": "pg69703",
+    "line": 1583,
+    "quote": "but Kor San, who had no son, had determined to wed"
+   },
+   {
+    "text": "Kor San is the Jeddak of Duhor and father of Valla Dia.",
+    "book": "pg70691",
+    "line": 187,
+    "quote": "daughter of Kor San, Jeddak of Duhor."
+   }
+  ]
+ },
+ {
+  "id": "korad",
+  "type": "city",
+  "name": "Korad",
+  "names": [
+   "Korad"
+  ],
+  "books": [
+   "pg62",
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "Korad is a dead city on a former harbour, said to have been a centre of commerce and culture.",
+    "book": "pg62",
+    "line": 2605,
+    "quote": "culture known as Korad. It had been built upon a beautiful, natural"
+   },
+   {
+    "text": "Korad is a dead city of age-old marble halls where Carter courted Dejah Thoris.",
+    "book": "pg64",
+    "line": 6067,
+    "quote": "of the dead city of Korad."
+   }
+  ]
+ },
+ {
+  "id": "kulan-tith",
+  "type": "person",
+  "name": "Kulan Tith",
+  "names": [
+   "Kulan Tith"
+  ],
+  "books": [
+   "pg68"
+  ],
+  "facts": [
+   {
+    "text": "Kulan Tith is the Jeddak of Kaol.",
+    "book": "pg68",
+    "line": 2652,
+    "quote": "palace of Kulan Tith, Jeddak of Kaol, to the great audience chamber in"
+   }
+  ]
+ },
+ {
+  "id": "lan-o",
+  "type": "person",
+  "name": "Lan-O",
+  "names": [
+   "Lan-O"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Lan-O is a slave girl who tells Tara of the customs of Manator and its arena.",
+    "book": "pg1153",
+    "line": 5185,
+    "quote": "Here they play at jetan with living pieces."
+   }
+  ]
+ },
+ {
+  "id": "land-of-lost-souls",
+  "type": "region",
+  "name": "Land of Lost Souls",
+  "names": [
+   "Land of Lost Souls"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "The Land of Lost Souls lies between the Mountains of Otz and the ice barrier, with broad fertile acres.",
+    "book": "pg64",
+    "line": 8190,
+    "quote": "in the Land of Lost Souls between the Mountains"
+   },
+   {
+    "text": "It lies between the Mountains of Otz and the ice barrier.",
+    "book": "pg64",
+    "line": 8191,
+    "quote": "of Otz and the ice barrier"
+   }
+  ]
+ },
+ {
+  "id": "lesser-helium",
+  "type": "city",
+  "name": "Lesser Helium",
+  "names": [
+   "Lesser Helium"
+  ],
+  "books": [
+   "pg72",
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Lesser Helium is about seventy-five miles across a level plain from a point in the story.",
+    "book": "pg72",
+    "line": 731,
+    "quote": "seventy-five miles across the level plain from Lesser Helium"
+   },
+   {
+    "text": "A lofty scarlet tower that had marked Lesser Helium for ages crashed to the ground during the storm, causing panic and fire.",
+    "book": "pg1153",
+    "line": 1045,
+    "quote": "tower that had marked Lesser Helium for ages crashed to ground,"
+   }
+  ]
+ },
+ {
+  "id": "lorquas-ptomel",
+  "type": "person",
+  "name": "Lorquas Ptomel",
+  "names": [
+   "Lorquas Ptomel"
+  ],
+  "books": [
+   "pg62"
+  ],
+  "facts": [
+   {
+    "text": "Lorquas Ptomel is the Jed who leads the community that captures Carter and carries Dejah Thoris to Thark.",
+    "book": "pg62",
+    "line": 1511,
+    "quote": "Ptomel, Jed; jed being his title."
+   }
+  ]
+ },
+ {
+  "id": "lost-sea-of-korus",
+  "type": "water",
+  "name": "Lost Sea of Korus",
+  "names": [
+   "Lost Sea of Korus",
+   "Lost sea of Korus"
+  ],
+  "books": [
+   "pg62",
+   "pg64",
+   "pg68",
+   "pg72",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "The Lost Sea of Korus lies in the Valley Dor, where the River Iss empties into it.",
+    "book": "pg62",
+    "line": 2457,
+    "quote": "Only in the valley Dor, where the river Iss empties into the lost sea"
+   },
+   {
+    "text": "The Iss, or River of Mystery, leads back from the shore of the Lost Sea of Korus.",
+    "book": "pg64",
+    "line": 6691,
+    "quote": "back from the shore of the Lost Sea of Korus, and the"
+   },
+   {
+    "text": "A natural forest such as the one beside the Lost Sea of Korus is otherwise rare on Mars.",
+    "book": "pg68",
+    "line": 1913,
+    "quote": "of Korus, I never before had seen its like upon the planet."
+   },
+   {
+    "text": "Thuvia traversed the Valley Dor, where the Lost Sea of Korus lies.",
+    "book": "pg72",
+    "line": 1136,
+    "quote": "the Valley Dor, where lies the Lost Sea of Korus"
+   },
+   {
+    "text": "Korus is the Lost Sea of Dor.",
+    "book": "pg72",
+    "line": 5856,
+    "quote": "Korus. The Lost Sea of Dor."
+   },
+   {
+    "text": "The lost sea of Korus lies in the valley Dor.",
+    "book": "pg70691",
+    "line": 4445,
+    "quote": "the lost sea of Korus, from which I was convinced I could"
+   }
+  ]
+ },
+ {
+  "id": "lothar",
+  "type": "city",
+  "name": "Lothar",
+  "names": [
+   "Lothar"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Beyond the Lotharian hills the speaker knows of nothing.",
+    "book": "pg72",
+    "line": 2202,
+    "quote": "I know of nothing beyond the Lotharian hills,"
+   },
+   {
+    "text": "Lothar is a city of the Lotharians that holds out in a single valley against the Torquasians.",
+    "book": "pg72",
+    "line": 2204,
+    "quote": "except this single valley and the city of Lothar."
+   },
+   {
+    "text": "The city of Lothar is reached through a single tiny entrance to its valley.",
+    "book": "pg72",
+    "line": 2713,
+    "quote": "entrance to the valley of Lothar."
+   },
+   {
+    "text": "Lothar is called a city of ghosts by Carthoris.",
+    "book": "pg72",
+    "line": 3358,
+    "quote": "Poor Lothar,” he said. “It is indeed a city of ghosts."
+   }
+  ]
+ },
+ {
+  "id": "lotharians",
+  "type": "people",
+  "name": "Lotharians",
+  "names": [
+   "Lotharians"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "The Lotharians were once seafarers who crossed the five seas.",
+    "book": "pg72",
+    "line": 3394,
+    "quote": "they crossed the five seas to"
+   },
+   {
+    "text": "Tario is Jeddak of Lothar.",
+    "book": "pg72",
+    "line": 5982,
+    "quote": "Tario. Jeddak of Lothar."
+   }
+  ]
+ },
+ {
+  "id": "luud",
+  "type": "creature",
+  "name": "Luud",
+  "names": [
+   "Luud"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Luud listens to the kaldanes and is their ruler.",
+    "book": "pg1153",
+    "line": 1864,
+    "quote": "Luud listens"
+   },
+   {
+    "text": "Luud is the king of the kaldanes in Bantoom and the producer of their eggs.",
+    "book": "pg1153",
+    "line": 2053,
+    "quote": "Luud is king. He is larger and more gorgeously marked;"
+   },
+   {
+    "text": "Luud sent for Tara.",
+    "book": "pg1153",
+    "line": 3117,
+    "quote": "Luud sent for her."
+   }
+  ]
+ },
+ {
+  "id": "manataj",
+  "type": "city",
+  "name": "Manataj",
+  "names": [
+   "Manataj"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "U-Kal is named as the Black Chief from Manataj in a jetan match.",
+    "book": "pg1153",
+    "line": 6760,
+    "quote": "The Black Chief is U-Kal of Manataj"
+   },
+   {
+    "text": "Manataj is a distant city of Manator where captives from Gathol were sold into slavery.",
+    "book": "pg1153",
+    "line": 7338,
+    "quote": "Manataj, a distant city of Manator, and there sold into slavery."
+   },
+   {
+    "text": "Ambiguous: at another point the text calls U-Thor a jed of Manataj, not Manatos.",
+    "book": "pg1153",
+    "line": 7379,
+    "quote": "offer your services to U-Thor of Manataj"
+   }
+  ]
+ },
+ {
+  "id": "manator",
+  "type": "nation",
+  "name": "Manator",
+  "names": [
+   "Manator"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "The city has a Towers of Jetan where prisoners were held.",
+    "book": "pg1153",
+    "line": 4570,
+    "quote": "prisoner in The Towers of Jetan in the city of Manator"
+   },
+   {
+    "text": "Ambiguous: the two passages give 21 and 22 degrees for the same distance.",
+    "book": "pg1153",
+    "line": 4586,
+    "quote": "twenty-two degrees* east, it lies."
+   },
+   {
+    "text": "In Manator's arena, living pieces fight to the death for each square when a piece is moved onto an opposing one.",
+    "book": "pg1153",
+    "line": 5203,
+    "quote": "But here in Manator, when they play in the great arena with living"
+   },
+   {
+    "text": "Justice in Manator is meted out in an arena, where prisoners and slaves fight in living games of jetan.",
+    "book": "pg1153",
+    "line": 5230,
+    "quote": "It is within this amphitheater that the justice of Manator is meted,"
+   },
+   {
+    "text": "Manator is a nation of Mars whose cities include Manator itself and Manatos, and the text uses the name for both city and country.",
+    "book": "pg1153",
+    "line": 5349,
+    "quote": "Manatos, second city of Manator."
+   },
+   {
+    "text": "west of gathol",
+    "book": "pg1153",
+    "line": 5509,
+    "quote": "Almost due east of Manator,"
+   },
+   {
+    "text": "The text gives the angular distance from Manator to Gathol as about twenty-one degrees, and a note gives twenty-two degrees (about 814 Earth miles) in another passage.",
+    "book": "pg1153",
+    "line": 5513,
+    "quote": "Some twenty-one degrees it is from the city of Manator to the city of"
+   },
+   {
+    "text": "Manator's chiefs and jeddak are shown choosing a new ruler, A-Kor, after O-Tar dies.",
+    "book": "pg1153",
+    "line": 9018,
+    "quote": "O-Tar is dead!"
+   }
+  ]
+ },
+ {
+  "id": "manatos",
+  "type": "city",
+  "name": "Manatos",
+  "names": [
+   "Manatos"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Manatos is the second city of Manator, and its jed U-Thor is loved by the people.",
+    "book": "pg1153",
+    "line": 5349,
+    "quote": "Manatos, second city of Manator."
+   },
+   {
+    "text": "U-Thor, the great Jed of Manatos, is a rival of O-Tar.",
+    "book": "pg1153",
+    "line": 7129,
+    "quote": "U-Thor, the great Jed of Manatos"
+   }
+  ]
+ },
+ {
+  "id": "mantalia-grove",
+  "type": "plant",
+  "name": "Mantalia",
+  "names": [
+   "Mantalia"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "A large grove of mantalia grows out on the dead sea bottom; its plants supply milk.",
+    "book": "pg70691",
+    "line": 2126,
+    "quote": "discovered a large grove of mantalia growing out upon the dead sea"
+   },
+   {
+    "text": "south-east of xanator",
+    "book": "pg70691",
+    "line": 2184,
+    "quote": "the grove lay to the southeast of Xanator"
+   }
+  ]
+ },
+ {
+  "id": "marentina",
+  "type": "nation",
+  "name": "Marentina",
+  "names": [
+   "Marentina"
+  ],
+  "books": [
+   "pg68",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Marentina is a principality in revolt against Salensus Oll, ruled by his nephew Talu.",
+    "book": "pg68",
+    "line": 3569,
+    "quote": "for I am at war with my"
+   },
+   {
+    "text": "Marentina is described as a little valley.",
+    "book": "pg68",
+    "line": 3583,
+    "quote": "the little valley of Marentina has paid no"
+   },
+   {
+    "text": "Marentina is a principality of Okar.",
+    "book": "pg72",
+    "line": 5868,
+    "quote": "Marentina. A principality of Okar."
+   }
+  ]
+ },
+ {
+  "id": "matai-shang",
+  "type": "person",
+  "name": "Matai Shang",
+  "names": [
+   "Matai Shang"
+  ],
+  "books": [
+   "pg64",
+   "pg68",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Matai Shang is the father of Phaidor.",
+    "book": "pg64",
+    "line": 9287,
+    "quote": "Phaidor, daughter of Matai Shang."
+   },
+   {
+    "text": "Matai Shang is the Father of Therns, also called Holy Hekkador.",
+    "book": "pg68",
+    "line": 1361,
+    "quote": "Here was the secret hiding place of Matai Shang, Father of Therns."
+   },
+   {
+    "text": "The narrator heard Kaol named as a destination from Matai Shang.",
+    "book": "pg68",
+    "line": 1849,
+    "quote": "the destination which I had heard from the lips of"
+   },
+   {
+    "text": "Matai Shang is a Father of Therns.",
+    "book": "pg72",
+    "line": 5870,
+    "quote": "Matai Shang. Father of Therns. (See THE GODS OF MARS.)"
+   }
+  ]
+ },
+ {
+  "id": "milk-shrub",
+  "type": "plant",
+  "name": "Milk-giving shrub",
+  "names": [
+   "Milk-giving shrub"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "Huge milk-giving shrubs serve in part as food and drink for the green men.",
+    "book": "pg64",
+    "line": 5927,
+    "quote": "There we found numbers of huge milk-giving shrubs"
+   }
+  ]
+ },
+ {
+  "id": "moak",
+  "type": "creature",
+  "name": "Moak",
+  "names": [
+   "Moak"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Moak is a kaldane king of a swarm, with towers in the valley of Bantoom.",
+    "book": "pg1153",
+    "line": 3554,
+    "quote": "towers of Moak and Nolach and the other kings of the swarms that"
+   }
+  ]
+ },
+ {
+  "id": "moons",
+  "type": "concept",
+  "name": "Martian moons",
+  "names": [
+   "Martian moons"
+  ],
+  "books": [
+   "pg62"
+  ],
+  "facts": [
+   {
+    "text": "Both of Mars's moons are much nearer the planet than the Moon is to Earth.",
+    "book": "pg62",
+    "line": 1208,
+    "quote": "Both of Mars’ moons are vastly nearer her than is our moon to Earth;"
+   },
+   {
+    "text": "The nearer moon is about five thousand miles away and goes round Mars in a little over seven and one-half hours.",
+    "book": "pg62",
+    "line": 1212,
+    "quote": "The nearer moon of Mars makes a complete revolution around the planet"
+   }
+  ]
+ },
+ {
+  "id": "mors-kajak",
+  "type": "person",
+  "name": "Mors Kajak",
+  "names": [
+   "Mors Kajak"
+  ],
+  "books": [
+   "pg62",
+   "pg64",
+   "pg68",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Mors Kajak is Jed of lesser Helium and the father of Dejah Thoris.",
+    "book": "pg62",
+    "line": 6820,
+    "quote": "We were then presented to Mors Kajak, Jed of lesser Helium, and father"
+   },
+   {
+    "text": "Mors Kajak is the father of Dejah Thoris and leads an expedition from Helium.",
+    "book": "pg64",
+    "line": 6789,
+    "quote": "Mors Kajak, her father, and Tardos Mors, her"
+   },
+   {
+    "text": "Mors Kajak is a Jed of Helium and the father of Dejah Thoris.",
+    "book": "pg68",
+    "line": 138,
+    "quote": "Mors Kajak, Jed of Helium, her father."
+   },
+   {
+    "text": "Mors Kajak is a jed of lesser Helium.",
+    "book": "pg72",
+    "line": 5872,
+    "quote": "Mors Kajak. A jed of lesser Helium."
+   }
+  ]
+ },
+ {
+  "id": "mountains-of-otz",
+  "type": "region",
+  "name": "Otz Mountains",
+  "names": [
+   "Mountains of Otz",
+   "Otz Mountains"
+  ],
+  "books": [
+   "pg64",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "The Land of Lost Souls lies between the Mountains of Otz and the ice barrier.",
+    "book": "pg64",
+    "line": 8190,
+    "quote": "in the Land of Lost Souls between the Mountains"
+   },
+   {
+    "text": "The Golden Cliffs lie within the Otz Mountains beneath the temples of the therns.",
+    "book": "pg72",
+    "line": 2110,
+    "quote": "Golden Cliffs within the Otz Mountains, beneath the temples of the"
+   }
+  ]
+ },
+ {
+  "id": "mu-tel",
+  "type": "person",
+  "name": "Mu Tel",
+  "names": [
+   "Mu Tel"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "Mu Tel is Prince of the House of Kan, who helps the narrator with a secret hangar in his palace tower.",
+    "book": "pg69703",
+    "line": 3227,
+    "quote": "Mu Tel, Prince of the House of Kan."
+   },
+   {
+    "text": "Mu Tel's artisans prepared a flier for the expedition in a secret hangar.",
+    "book": "pg69703",
+    "line": 3432,
+    "quote": "a secret hangar in one of the towers of his palace."
+   }
+  ]
+ },
+ {
+  "id": "new-motor",
+  "type": "technology",
+  "name": "New magnetic motor",
+  "names": [
+   "New magnetic motor"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "A new motor halves the weight of older motors while doubling speed, drawing power from the planet's magnetic field.",
+    "book": "pg70691",
+    "line": 1122,
+    "quote": "with one-half the weight of our present motors,"
+   },
+   {
+    "text": "The motor draws its energy from the planet's magnetic field.",
+    "book": "pg70691",
+    "line": 1126,
+    "quote": "seemingly fuelless motor, since it derived its invisible and"
+   }
+  ]
+ },
+ {
+  "id": "ninth-ray",
+  "type": "technology",
+  "name": "Ninth ray",
+  "names": [
+   "Ninth ray"
+  ],
+  "books": [
+   "pg62"
+  ],
+  "facts": [
+   {
+    "text": "The ninth ray is the light ray that the atmosphere plant separates, stores and treats to make breathable air.",
+    "book": "pg62",
+    "line": 4885,
+    "quote": "secret of the entire process hinges on the use of the ninth ray"
+   }
+  ]
+ },
+ {
+  "id": "nur-an",
+  "type": "person",
+  "name": "Nur An",
+  "names": [
+   "Nur An"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Nur An is a Jaharian prisoner in Tjanath who later goes with Hadron.",
+    "book": "pg70691",
+    "line": 2659,
+    "quote": "My name is Nur An."
+   },
+   {
+    "text": "Nur An and Hadron are to go to Jahar to gather information for Phor Tak.",
+    "book": "pg70691",
+    "line": 5488,
+    "quote": "Nur An and I will go to Jahar for you and obtain the"
+   }
+  ]
+ },
+ {
+  "id": "nutus",
+  "type": "person",
+  "name": "Nutus",
+  "names": [
+   "Nutus"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Nutus is Jeddak of Dusar.",
+    "book": "pg72",
+    "line": 5876,
+    "quote": "Nutus. Jeddak of Dusar."
+   }
+  ]
+ },
+ {
+  "id": "o-tar",
+  "type": "person",
+  "name": "O-Tar",
+  "names": [
+   "O-Tar"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "O-Tar is the jeddak of Manator who is overthrown.",
+    "book": "pg1153",
+    "line": 9003,
+    "quote": "A-Kor, jeddak of Manator!"
+   },
+   {
+    "text": "O-Tar kills himself with a dagger when the chiefs turn against him.",
+    "book": "pg1153",
+    "line": 9013,
+    "quote": "plunged it to the guard into his breast,"
+   }
+  ]
+ },
+ {
+  "id": "ochre-moss",
+  "type": "plant",
+  "name": "Ochre moss-like vegetation",
+  "names": [
+   "Ochre moss-like vegetation"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "Ochre moss-like vegetation overgrows nearly all the uncultivated area of Mars and feeds thoats.",
+    "book": "pg64",
+    "line": 6099,
+    "quote": "ochre vegetation which overgrows practically the entire uncultivated"
+   }
+  ]
+ },
+ {
+  "id": "od",
+  "type": "unit",
+  "name": "Od",
+  "names": [
+   "Od"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "An od is a Martian foot.",
+    "book": "pg72",
+    "line": 5878,
+    "quote": "Od. Martian foot."
+   }
+  ]
+ },
+ {
+  "id": "okar",
+  "type": "nation",
+  "name": "Okar",
+  "names": [
+   "Okar"
+  ],
+  "books": [
+   "pg68",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Okar is the land of the yellow men, ruled by Salensus Oll.",
+    "book": "pg68",
+    "line": 3568,
+    "quote": "Oll, Jeddak of Jeddaks, Ruler of Okar, land of the yellow men of"
+   },
+   {
+    "text": "Other Okarian cities lie to the north of Kadabra.",
+    "book": "pg68",
+    "line": 5256,
+    "quote": "north I descried other Okarian cities"
+   },
+   {
+    "text": "Talu, Jeddak of Okar, sends a navy into the north.",
+    "book": "pg72",
+    "line": 5149,
+    "quote": "the new navy of Talu, Jeddak of Okar"
+   },
+   {
+    "text": "Okar is the land of the yellow men.",
+    "book": "pg72",
+    "line": 5882,
+    "quote": "Okar. Land of the yellow men."
+   }
+  ]
+ },
+ {
+  "id": "omean",
+  "type": "water",
+  "name": "Omean",
+  "names": [
+   "Sea of Omean",
+   "Omean"
+  ],
+  "books": [
+   "pg64",
+   "pg72",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Omean is a buried sea reached by a shaft from the surface, and lies about two miles below the crust.",
+    "book": "pg64",
+    "line": 5762,
+    "quote": "Omean lies perhaps two miles below the surface crust of"
+   },
+   {
+    "text": "Thousands of men sail north from the sea of Omean.",
+    "book": "pg72",
+    "line": 5155,
+    "quote": "the sea of Omean and the cliffs of"
+   },
+   {
+    "text": "Omean is described in the glossary as the buried sea.",
+    "book": "pg72",
+    "line": 5888,
+    "quote": "Omean. The buried sea."
+   },
+   {
+    "text": "The party did not know where the river they followed would lead, whether to Korus or to Omean.",
+    "book": "pg70691",
+    "line": 3800,
+    "quote": "Where it would lead, we had not the slightest idea"
+   },
+   {
+    "text": "Omean is a buried sea where the ships of the First Born lie.",
+    "book": "pg70691",
+    "line": 3801,
+    "quote": "perhaps to Omean, the buried sea where lay the ships of the"
+   }
+  ]
+ },
+ {
+  "id": "one-man-air-scout",
+  "type": "technology",
+  "name": "One-man air scout",
+  "names": [
+   "One-man air scout"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "A thin line of one-man air scouts flies in advance of the fleet to protect it from surprise.",
+    "book": "pg64",
+    "line": 8222,
+    "quote": "Far in advance of all a thin line of one-man air scouts protected us"
+   }
+  ]
+ },
+ {
+  "id": "orluk",
+  "type": "creature",
+  "name": "Orluk",
+  "names": [
+   "Orluk"
+  ],
+  "books": [
+   "pg68",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Hunting orluks is described as a sport.",
+    "book": "pg68",
+    "line": 3757,
+    "quote": "that you were setting out to hunt orluks, which is a sport we do not"
+   },
+   {
+    "text": "The orluk is a black and yellow striped Arctic monster.",
+    "book": "pg72",
+    "line": 5890,
+    "quote": "Orluk. A black and yellow striped Arctic monster."
+   }
+  ]
+ },
+ {
+  "id": "panthan",
+  "type": "people",
+  "name": "Panthan",
+  "names": [
+   "Panthan"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Panthans are jetan pieces of the lowest rank, moving one space in any direction except backward.",
+    "book": "pg1153",
+    "line": 9186,
+    "quote": "Panthans: (8 of them): 1 feather; 1 space, forward, side, or diagonal,"
+   }
+  ]
+ },
+ {
+  "id": "parthak",
+  "type": "person",
+  "name": "Parthak",
+  "names": [
+   "Parthak"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "Parthak is the young Zodangan jailer who carried Carter's note to Carthoris and remained loyal to Zat Arras.",
+    "book": "pg64",
+    "line": 7846,
+    "quote": "Parthak picked it up and, without"
+   }
+  ]
+ },
+ {
+  "id": "pedestal-of-truth",
+  "type": "place",
+  "name": "Pedestal of Truth",
+  "names": [
+   "Pedestal of Truth"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "Carter is told to take his place upon the Pedestal of Truth to be judged.",
+    "book": "pg64",
+    "line": 7079,
+    "quote": "take your place upon the Pedestal of Truth"
+   }
+  ]
+ },
+ {
+  "id": "phaidor",
+  "type": "person",
+  "name": "Phaidor",
+  "names": [
+   "Phaidor"
+  ],
+  "books": [
+   "pg64",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Phaidor is the daughter of Matai Shang.",
+    "book": "pg64",
+    "line": 9287,
+    "quote": "Phaidor, daughter of Matai Shang."
+   },
+   {
+    "text": "Phaidor raises a dagger and vows that Dejah Thoris will die.",
+    "book": "pg64",
+    "line": 9290,
+    "quote": "Behold, she dies!"
+   },
+   {
+    "text": "Phaidor is the daughter of Matai Shang.",
+    "book": "pg72",
+    "line": 5903,
+    "quote": "Phaidor. Daughter of Matai Shang."
+   }
+  ]
+ },
+ {
+  "id": "phao",
+  "type": "person",
+  "name": "Phao",
+  "names": [
+   "Phao"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Phao's name is spoken by a companion when she is found again.",
+    "book": "pg70691",
+    "line": 3230,
+    "quote": "it is Phao!"
+   },
+   {
+    "text": "Phao helps Hadron and his companions escape the palace of Jahar.",
+    "book": "pg70691",
+    "line": 3306,
+    "quote": "Here is my plan, warrior,"
+   },
+   {
+    "text": "Phao's exact home city is not stated in this passage.",
+    "book": "pg70691",
+    "line": 3780,
+    "quote": "Phao is not the woman of whom I told you in"
+   }
+  ]
+ },
+ {
+  "id": "phor-tak",
+  "type": "person",
+  "name": "Phor Tak",
+  "names": [
+   "Phor Tak"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Phor Tak is an old scientist who develops a powerful rifle and later threatens Jahar and Helium.",
+    "book": "pg70691",
+    "line": 2817,
+    "quote": "an old man named Phor Tak,"
+   },
+   {
+    "text": "Phor Tak's laboratory produced the compound of invisibility that Hadron took.",
+    "book": "pg70691",
+    "line": 7724,
+    "quote": "Through the inventive genius of Phor Tak, and the compound of"
+   }
+  ]
+ },
+ {
+  "id": "phor-tak-castle",
+  "type": "place",
+  "name": "White castle of Phor Tak",
+  "names": [
+   "White castle of Phor Tak"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "The white castle of Phor Tak stands in the night and is where Hadron sets out from to reach Jahar.",
+    "book": "pg70691",
+    "line": 5689,
+    "quote": "the white castle of Phor Tak lay a lovely gem below me"
+   },
+   {
+    "text": "west of jahar, 2500 haads",
+    "book": "pg70691",
+    "line": 5694,
+    "quote": "Twenty-five hundred haads to the east lay Jahar and Sanoma Tora."
+   },
+   {
+    "text": "north-east of tjanath, 1500 haads",
+    "book": "pg70691",
+    "line": 5695,
+    "quote": "Fifteen hundred haads to the southwest were Tjanath and Tavia."
+   }
+  ]
+ },
+ {
+  "id": "phundahl",
+  "type": "nation",
+  "name": "Phundahl",
+  "names": [
+   "Phundahl"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "Phundahl is ruled by a Jeddara, and Xaxa, Jeddara of Phundahl, is named at its court.",
+    "book": "pg69703",
+    "line": 2197,
+    "quote": "warrior attached to the court of Xaxa, Jeddara of Phundahl"
+   },
+   {
+    "text": "Phundahl lies at the western end of the Toonolian Marshes; the text names a triangle of Phundahl, Ptarth and Duhor.",
+    "book": "pg69703",
+    "line": 2208,
+    "quote": "triangle formed by Phundahl,"
+   },
+   {
+    "text": "Phundahl lies far to the west across desolate leagues of marsh from Toonol.",
+    "book": "pg69703",
+    "line": 3429,
+    "quote": "the west across desolate leagues of marsh lay Phundahl,"
+   }
+  ]
+ },
+ {
+  "id": "pimalia",
+  "type": "plant",
+  "name": "Pimalia",
+  "names": [
+   "Pimalia"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Pimalia is a gorgeous flowering plant.",
+    "book": "pg72",
+    "line": 5905,
+    "quote": "Pimalia. Gorgeous flowering plant."
+   }
+  ]
+ },
+ {
+  "id": "pits-of-tjanath",
+  "type": "place",
+  "name": "Pits of Tjanath",
+  "names": [
+   "Pits of Tjanath"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "The pits of Tjanath are the gloomy dungeons where prisoners are held.",
+    "book": "pg70691",
+    "line": 2622,
+    "quote": "The pits of Tjanath, to which I was immediately conducted, are gloomy,"
+   }
+  ]
+ },
+ {
+  "id": "plant-men",
+  "type": "people",
+  "name": "Plant men",
+  "names": [
+   "Plant men",
+   "Plant men of Barsoom"
+  ],
+  "books": [
+   "pg62",
+   "pg64",
+   "pg68",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "The plant men are creatures that feed on blood and vegetation, descended from the Tree of Life, and purr when they attack.",
+    "book": "pg62",
+    "line": 2025,
+    "quote": "the great white apes"
+   },
+   {
+    "text": "Carter imagines Dejah Thoris facing the horrid plant men of the Land of the First Born.",
+    "book": "pg64",
+    "line": 6971,
+    "quote": "the horrid plant men"
+   },
+   {
+    "text": "Plant men are hideous beings who feast on victims floating down the river.",
+    "book": "pg68",
+    "line": 1503,
+    "quote": "the hideous plant men to the feast of victims floating down the"
+   },
+   {
+    "text": "The plant men of Barsoom inhabit the Valley Dor and have a single eye.",
+    "book": "pg72",
+    "line": 5907,
+    "quote": "Plant men of Barsoom. A race inhabiting the Valley Dor."
+   }
+  ]
+ },
+ {
+  "id": "polodona",
+  "type": "region",
+  "name": "Polodona",
+  "names": [
+   "Polodona"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Polodona is named as the Equator, the reference line from which Gathol's territory is measured north.",
+    "book": "pg1153",
+    "line": 392,
+    "quote": "My country extends from Polodona"
+   }
+  ]
+ },
+ {
+  "id": "prince-soran",
+  "type": "person",
+  "name": "Prince Soran",
+  "names": [
+   "Prince Soran"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Prince Soran is overlord of the navy of Ptarth.",
+    "book": "pg72",
+    "line": 5927,
+    "quote": "Prince Soran. Overlord of the navy of Ptarth."
+   }
+  ]
+ },
+ {
+  "id": "ptarth",
+  "type": "city",
+  "name": "Ptarth",
+  "names": [
+   "Ptarth"
+  ],
+  "books": [
+   "pg68",
+   "pg72",
+   "pg1153",
+   "pg69703",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Red men from Helium and Ptarth gathered in the court of Salensus Oll, so Ptarth is a red-man nation.",
+    "book": "pg68",
+    "line": 6283,
+    "quote": "Red men from Helium and Ptarth"
+   },
+   {
+    "text": "Thuvan Dihn is named as Jeddak of Ptarth.",
+    "book": "pg68",
+    "line": 6474,
+    "quote": "there was Thuvan Dihn, Jeddak of Ptarth"
+   },
+   {
+    "text": "Ptarth is a Martian kingdom whose capital city is named in the story.",
+    "book": "pg72",
+    "line": 973,
+    "quote": "capital city of Ptarth."
+   },
+   {
+    "text": "north-east of helium, 9500 haads",
+    "book": "pg72",
+    "line": 2198,
+    "quote": "hundred haads north-east of Helium.”[1]"
+   },
+   {
+    "text": "Ptarth is one of the three great powers of the eastern hemisphere.",
+    "book": "pg72",
+    "line": 3718,
+    "quote": "great powers of the eastern hemisphere—Helium, Ptarth and Kaol."
+   },
+   {
+    "text": "Thirteen and a half thousand haads separate Ptarth from the point of reference, which is not stated in the text.",
+    "book": "pg72",
+    "line": 5481,
+    "quote": "Thirteen and a half thousand haads away lay Ptarth"
+   },
+   {
+    "text": "Prince Soran of Ptarth is named among the guests at Helium.",
+    "book": "pg1153",
+    "line": 181,
+    "quote": "Prince Soran of Ptarth, and Djor"
+   },
+   {
+    "text": "Gahan and Tara talk of Hastor, Helium and Ptarth while they are held prisoner.",
+    "book": "pg1153",
+    "line": 7588,
+    "quote": "of Hastor, and Helium, and Ptarth"
+   },
+   {
+    "text": "Ptarth lies at a considerable distance west of Phundahl, a little south and about an equal distance from Duhor.",
+    "book": "pg69703",
+    "line": 2205,
+    "quote": "which lay at a considerable distance to the west of Phundahl and a"
+   },
+   {
+    "text": "Ptarth is described as the great capital of a nation, with fliers and landing stages comparable to Helium.",
+    "book": "pg69703",
+    "line": 2965,
+    "quote": "the great capital of Ptarth."
+   },
+   {
+    "text": "The fliers of Ptarth are named among the fastest, outstripped only by those of Helium.",
+    "book": "pg69703",
+    "line": 3452,
+    "quote": "outstripped in speed by the fliers of such nations as Helium and Ptarth"
+   },
+   {
+    "text": "Thuvia is of Ptarth.",
+    "book": "pg70691",
+    "line": 393,
+    "quote": "Thuvia of Ptarth,"
+   },
+   {
+    "text": "Wine from Ptarth is served at a gathering in Helium.",
+    "book": "pg70691",
+    "line": 8834,
+    "quote": "he added wine from Ptarth and jars of the famous honey of Dusar."
+   }
+  ]
+ },
+ {
+  "id": "ptor-brothers",
+  "type": "person",
+  "name": "Ptor brothers",
+  "names": [
+   "Ptor brothers"
+  ],
+  "books": [
+   "pg62"
+  ],
+  "facts": [
+   {
+    "text": "The three Ptor brothers are red Martian government officers who shelter Carter on a farm near Zodanga.",
+    "book": "pg62",
+    "line": 5069,
+    "quote": "attached to the house of Ptor, which"
+   }
+  ]
+ },
+ {
+  "id": "radio-aerogram",
+  "type": "technology",
+  "name": "Radio-aerogram",
+  "names": [
+   "Radio-aerogram"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "Radio-aerograms are seldom used in war time because enemies intercept them.",
+    "book": "pg64",
+    "line": 8208,
+    "quote": "radio-aerograms are seldom if ever used in war time"
+   }
+  ]
+ },
+ {
+  "id": "radium-lamps",
+  "type": "technology",
+  "name": "Radium torches",
+  "names": [
+   "Radium hand-light",
+   "Radium torches"
+  ],
+  "books": [
+   "pg64",
+   "pg68"
+  ],
+  "facts": [
+   {
+    "text": "A radium hand-light illuminates the pits beneath the palace of Zat Arras.",
+    "book": "pg64",
+    "line": 7705,
+    "quote": "with a radium hand-light to illumine the way"
+   },
+   {
+    "text": "Radium torches had been applied for countless ages in a hidden place.",
+    "book": "pg68",
+    "line": 1221,
+    "quote": "radium torches had been applied"
+   }
+  ]
+ },
+ {
+  "id": "radium-rifle",
+  "type": "technology",
+  "name": "Radium rifle",
+  "names": [
+   "Radium rifle"
+  ],
+  "books": [
+   "pg62"
+  ],
+  "facts": [
+   {
+    "text": "The Martian rifle is a light metal weapon firing radium projectiles with an effective range of up to three hundred miles, though in service about two hundred.",
+    "book": "pg62",
+    "line": 854,
+    "quote": "theoretic effective radius of this rifle is three hundred miles"
+   }
+  ]
+ },
+ {
+  "id": "ras-thavas",
+  "type": "person",
+  "name": "Ras Thavas",
+  "names": [
+   "Ras Thavas"
+  ],
+  "books": [
+   "pg69703",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Ras Thavas is the old surgeon of Toonol who performs brain transplants.",
+    "book": "pg69703",
+    "line": 595,
+    "quote": "the old surgeon of Toonol"
+   },
+   {
+    "text": "Ras Thavas has a laboratory on an island near Toonol.",
+    "book": "pg69703",
+    "line": 1646,
+    "quote": "laboratory of Ras Thavas"
+   },
+   {
+    "text": "Ras Thavas sold a beautiful Duhorian girl's body to Xaxa, Jeddara of Phundahl.",
+    "book": "pg69703",
+    "line": 2521,
+    "quote": "He sold her body to Xaxa, Jeddara of"
+   },
+   {
+    "text": "The Tower of Thavas is an inconsiderable distance from Toonol.",
+    "book": "pg69703",
+    "line": 2743,
+    "quote": "The distance from the Tower of Thavas to Toonol is inconsiderable,"
+   },
+   {
+    "text": "Ras Thavas is called the master mind of Mars.",
+    "book": "pg70691",
+    "line": 186,
+    "quote": "man of Ras Thavas, the master mind of Mars, and later the husband of"
+   }
+  ]
+ },
+ {
+  "id": "red-men",
+  "type": "people",
+  "name": "Red Martians",
+  "names": [
+   "Red Martians"
+  ],
+  "books": [
+   "pg62",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Red Martians greet one another with the word kaor.",
+    "book": "pg62",
+    "line": 4588,
+    "quote": "softly the Martian word of greeting, kaor."
+   },
+   {
+    "text": "The dominant race of Mars is red, with a light copper skin and oviparous reproduction.",
+    "book": "pg70691",
+    "line": 224,
+    "quote": "dominant race in whose hands rest the progress and civilization"
+   },
+   {
+    "text": "Most red Martians live in walled cities.",
+    "book": "pg70691",
+    "line": 240,
+    "quote": "The majority of red Martians live in walled cities, though there are"
+   }
+  ]
+ },
+ {
+  "id": "river-iss",
+  "type": "water",
+  "name": "Iss",
+  "names": [
+   "River Iss",
+   "Iss"
+  ],
+  "books": [
+   "pg62",
+   "pg64",
+   "pg68"
+  ],
+  "facts": [
+   {
+    "text": "The River Iss is described as dark and ancient, carrying the pilgrims to an unknown end.",
+    "book": "pg62",
+    "line": 1984,
+    "quote": "the dark and ancient Iss which carries us to an unknown"
+   },
+   {
+    "text": "Carter says he returned from the bosom of the Iss, the River of Mystery.",
+    "book": "pg64",
+    "line": 6690,
+    "quote": "that I had returned from the bosom of the Iss, the"
+   },
+   {
+    "text": "The pursuit of Thurid carries the narrator along the sea toward the mouth of the Iss.",
+    "book": "pg68",
+    "line": 265,
+    "quote": "The pursuit of Thurid carried me along the edge of the sea toward the"
+   },
+   {
+    "text": "The narrator turns up the grim river against a strong current toward the cliffs.",
+    "book": "pg68",
+    "line": 273,
+    "quote": "Without an instant’s hesitation he turned up the grim river,"
+   }
+  ]
+ },
+ {
+  "id": "river-syl",
+  "type": "water",
+  "name": "Syl",
+  "names": [
+   "Syl"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "The river Syl runs down through the forest of the valley of Hohr.",
+    "book": "pg70691",
+    "line": 4417,
+    "quote": "running down to the banks of the river Syl."
+   }
+  ]
+ },
+ {
+  "id": "rykor",
+  "type": "creature",
+  "name": "Rykor",
+  "names": [
+   "Rykor"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "A rykor is the body carried by a kaldane, with less value than its harness or jewels.",
+    "book": "pg1153",
+    "line": 1875,
+    "quote": "this is a rykor; but"
+   }
+  ]
+ },
+ {
+  "id": "sab-than",
+  "type": "person",
+  "name": "Sab Than",
+  "names": [
+   "Sab Than"
+  ],
+  "books": [
+   "pg62"
+  ],
+  "facts": [
+   {
+    "text": "Sab Than is the prince of Zodanga who holds Dejah Thoris and seeks to marry her.",
+    "book": "pg62",
+    "line": 5244,
+    "quote": "Than, prince of Zodanga, has her hidden in the city and has fallen"
+   },
+   {
+    "text": "Sab Than becomes jeddak of Zodanga on his father's death and is killed in the fight that follows.",
+    "book": "pg62",
+    "line": 6469,
+    "quote": "my sword found the spot that made Sab"
+   }
+  ]
+ },
+ {
+  "id": "sag-or",
+  "type": "person",
+  "name": "Sag Or",
+  "names": [
+   "Sag Or"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "Sag Or is a noble who is named in the text, and Dar Tarus is connected to him.",
+    "book": "pg69703",
+    "line": 4080,
+    "quote": "Sag Or! That was the name."
+   },
+   {
+    "text": "Sag Or is the favourite of Xaxa, the Jeddara.",
+    "book": "pg69703",
+    "line": 4242,
+    "quote": "the favorite of Xaxa, the Jeddara."
+   }
+  ]
+ },
+ {
+  "id": "salensus-oll",
+  "type": "person",
+  "name": "Salensus Oll",
+  "names": [
+   "Salensus Oll"
+  ],
+  "books": [
+   "pg68",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Salensus Oll is Jeddak of Jeddaks and ruler of Okar.",
+    "book": "pg68",
+    "line": 3568,
+    "quote": "Oll, Jeddak of Jeddaks, Ruler of Okar"
+   },
+   {
+    "text": "Salensus Oll holds his court in Kadabra.",
+    "book": "pg68",
+    "line": 3715,
+    "quote": "the court of Salensus Oll, Jeddak of Jeddaks."
+   },
+   {
+    "text": "Salensus Oll is Jeddak of Okar.",
+    "book": "pg72",
+    "line": 5939,
+    "quote": "Salensus Oll. Jeddak of Okar."
+   }
+  ]
+ },
+ {
+  "id": "sanoma-tora",
+  "type": "person",
+  "name": "Sanoma Tora",
+  "names": [
+   "Sanoma Tora"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Sanoma Tora is the daughter of Tor Hatan and the kidnapped princess of Helium held in Jahar.",
+    "book": "pg70691",
+    "line": 380,
+    "quote": "It was thus that I met Sanoma Tora, daughter of Tor Hatan, Odwar of the"
+   }
+  ]
+ },
+ {
+  "id": "sarkoja",
+  "type": "person",
+  "name": "Sarkoja",
+  "names": [
+   "Sarkoja"
+  ],
+  "books": [
+   "pg62"
+  ],
+  "facts": [
+   {
+    "text": "Sarkoja is the oldest and most trusted female of Tars Tarkas and is hostile to Carter and Dejah Thoris.",
+    "book": "pg62",
+    "line": 2680,
+    "quote": "Sarkoja was at this time Tars Tarkas’ oldest and most trusted female."
+   }
+  ]
+ },
+ {
+  "id": "shador",
+  "type": "region",
+  "name": "Shador",
+  "names": [
+   "Isle of Shador",
+   "Shador"
+  ],
+  "books": [
+   "pg64",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Carthoris was held in the prison of Shador on the Sea of Omean.",
+    "book": "pg64",
+    "line": 6469,
+    "quote": "I found him in the prison of Shador, on the Sea of Omean, in the"
+   },
+   {
+    "text": "Shador is an island in Omean used as a prison.",
+    "book": "pg72",
+    "line": 5947,
+    "quote": "Shador. Island in Omean used as a prison."
+   }
+  ]
+ },
+ {
+  "id": "silian",
+  "type": "creature",
+  "name": "Silian",
+  "names": [
+   "Silian"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Silian are slimy reptiles that inhabit the Sea of Korus.",
+    "book": "pg72",
+    "line": 5949,
+    "quote": "Silian. Slimy reptiles inhabiting the Sea of Korus."
+   }
+  ]
+ },
+ {
+  "id": "sith",
+  "type": "creature",
+  "name": "Sith",
+  "names": [
+   "Sith"
+  ],
+  "books": [
+   "pg68",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "The sith is almost extinct, and its spear point is smeared with its poison.",
+    "book": "pg68",
+    "line": 2215,
+    "quote": "since the sith is almost extinct."
+   },
+   {
+    "text": "The sith is a hornet-like monster with a poisoned sting and many facets to its eyes.",
+    "book": "pg72",
+    "line": 5951,
+    "quote": "Sith. Hornet-like monster. Bald-faced and about the size of a Hereford"
+   }
+  ]
+ },
+ {
+  "id": "skeel",
+  "type": "plant",
+  "name": "Skeel",
+  "names": [
+   "Skeel"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Skeel is a Martian hardwood.",
+    "book": "pg72",
+    "line": 5957,
+    "quote": "Skeel. A Martian hardwood."
+   }
+  ]
+ },
+ {
+  "id": "sofad",
+  "type": "unit",
+  "name": "Sofad",
+  "names": [
+   "Sofad",
+   "Safad"
+  ],
+  "books": [
+   "pg72",
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "A sofad is about 1.17 Earth inches.",
+    "book": "pg72",
+    "line": 2380,
+    "quote": "A sofad about 1.17 Earth inches."
+   },
+   {
+    "text": "A safad is a Martian inch.",
+    "book": "pg72",
+    "line": 5935,
+    "quote": "Safad. A Martian inch."
+   },
+   {
+    "text": "A sofad is a unit of diameter, with towers about forty sofads in diameter.",
+    "book": "pg1153",
+    "line": 1101,
+    "quote": "The towers were about forty sofads in diameter"
+   }
+  ]
+ },
+ {
+  "id": "sola",
+  "type": "person",
+  "name": "Sola",
+  "names": [
+   "Sola"
+  ],
+  "books": [
+   "pg62",
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "Sola is a young green Martian woman of Tars Tarkas's retinue who cares for Carter and tends Dejah Thoris.",
+    "book": "pg62",
+    "line": 1117,
+    "quote": "learned, was Sola, and she belonged to the retinue of Tars Tarkas."
+   },
+   {
+    "text": "Sola tells Carter that her mother was a Tharkian woman whom Tal Hajus had punished.",
+    "book": "pg62",
+    "line": 3683,
+    "quote": "She knew, what I did not, that never again after that night would she"
+   },
+   {
+    "text": "Sola is the green woman and daughter of Tars Tarkas who accompanied Dejah Thoris on the pilgrimage.",
+    "book": "pg64",
+    "line": 6805,
+    "quote": "gone a dozen of her household guard and body servants, including Sola"
+   },
+   {
+    "text": "Sola rides to the palace to report that the black pirates have taken Dejah Thoris.",
+    "book": "pg64",
+    "line": 7332,
+    "quote": "the figure on the thoat was Sola."
+   }
+  ]
+ },
+ {
+  "id": "sompus",
+  "type": "plant",
+  "name": "Sompus",
+  "names": [
+   "Sompus"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Sompus is a kind of tree.",
+    "book": "pg72",
+    "line": 5963,
+    "quote": "Sompus. A kind of tree."
+   }
+  ]
+ },
+ {
+  "id": "sorak",
+  "type": "creature",
+  "name": "Sorak",
+  "names": [
+   "Sorak"
+  ],
+  "books": [
+   "pg62",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "A sorak is a small pet animal, about the size of a hand, kept by red Martian women.",
+    "book": "pg62",
+    "line": 3274,
+    "quote": "A little animal about as big as my hand, which the red Martian women"
+   },
+   {
+    "text": "The sorak is a little pet animal among the red Martian women, about the size of a cat.",
+    "book": "pg72",
+    "line": 5965,
+    "quote": "Sorak. A little pet animal among the red Martian women, about the size"
+   }
+  ]
+ },
+ {
+  "id": "sorapus",
+  "type": "plant",
+  "name": "Sorapus",
+  "names": [
+   "Sorapus"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Sorapus is a Martian hardwood.",
+    "book": "pg72",
+    "line": 5968,
+    "quote": "Sorapus. A Martian hardwood."
+   }
+  ]
+ },
+ {
+  "id": "south-pole",
+  "type": "region",
+  "name": "South pole",
+  "names": [
+   "South pole",
+   "Pole of Mars"
+  ],
+  "books": [
+   "pg64",
+   "pg68"
+  ],
+  "facts": [
+   {
+    "text": "It is summer at the south pole, the ice cap is melting, and clouds shut out the light of heaven.",
+    "book": "pg64",
+    "line": 5771,
+    "quote": "It was summer at the south pole."
+   },
+   {
+    "text": "Cold air from the frozen region of the pole filters into the narrator's surroundings.",
+    "book": "pg68",
+    "line": 143,
+    "quote": "filtered in from the frozen region of the pole."
+   },
+   {
+    "text": "Travellers cross from the south pole to the north.",
+    "book": "pg68",
+    "line": 5795,
+    "quote": "passed for her dear sake from the south pole to the north."
+   }
+  ]
+ },
+ {
+  "id": "submarine",
+  "type": "technology",
+  "name": "Submarine",
+  "names": [
+   "Submarine"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "Carter takes the submarine in its pool on the island and places a guard on it.",
+    "book": "pg64",
+    "line": 8513,
+    "quote": "I found the submarine in its pool"
+   }
+  ]
+ },
+ {
+  "id": "tal",
+  "type": "unit",
+  "name": "Tal",
+  "names": [
+   "Tal"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "A tal is a Martian second.",
+    "book": "pg72",
+    "line": 5972,
+    "quote": "Tal. A Martian second."
+   }
+  ]
+ },
+ {
+  "id": "tal-hajus",
+  "type": "person",
+  "name": "Tal Hajus",
+  "names": [
+   "Tal Hajus"
+  ],
+  "books": [
+   "pg62"
+  ],
+  "facts": [
+   {
+    "text": "Tal Hajus is the cruel Jeddak of Thark who holds Dejah Thoris and plans her torture.",
+    "book": "pg62",
+    "line": 3797,
+    "quote": "Tal Hajus, Jeddak of Thark."
+   },
+   {
+    "text": "Carter knocks Tal Hajus unconscious with a single blow when he tries to seize Dejah Thoris.",
+    "book": "pg62",
+    "line": 4207,
+    "quote": "swung my good right fist full upon the point of his"
+   },
+   {
+    "text": "Tal Hajus is killed by Tars Tarkas in a challenge before the Thark council.",
+    "book": "pg62",
+    "line": 6267,
+    "quote": "The combat was soon over, and, with his foot upon the neck of the dead"
+   }
+  ]
+ },
+ {
+  "id": "talu",
+  "type": "person",
+  "name": "Talu",
+  "names": [
+   "Talu"
+  ],
+  "books": [
+   "pg68",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Talu is the nephew of Salensus Oll and rules the principality of Marentina in revolt.",
+    "book": "pg68",
+    "line": 3569,
+    "quote": "for I am at war with my"
+   },
+   {
+    "text": "Talu gives the narrator directions to Kadabra.",
+    "book": "pg68",
+    "line": 3685,
+    "quote": "Talu gave us careful directions for the journey to Kadabra, the capital"
+   },
+   {
+    "text": "Talu is a rebel prince of Marentina.",
+    "book": "pg72",
+    "line": 5976,
+    "quote": "Talu. Rebel Prince of Marentina."
+   }
+  ]
+ },
+ {
+  "id": "tan-hadron",
+  "type": "person",
+  "name": "Tan Hadron of Hastor",
+  "names": [
+   "Tan Hadron of Hastor"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Hadron is the Fighting Man of Mars, narrating his own story to Paxton.",
+    "book": "pg70691",
+    "line": 354,
+    "quote": "This is the story of Hadron of Hastor, Fighting Man of Mars,"
+   },
+   {
+    "text": "Hadron's father is Had Urtur, Odwar of the 1st Umak of the troops of Hastor.",
+    "book": "pg70691",
+    "line": 357,
+    "quote": "my father is _Had Urtur_, Odwar of the 1st"
+   },
+   {
+    "text": "Hadron is a padwar in the navy of Helium.",
+    "book": "pg70691",
+    "line": 2940,
+    "quote": "I am Hadron of Hastor, padwar in the navy of Helium,"
+   }
+  ]
+ },
+ {
+  "id": "tara",
+  "type": "person",
+  "name": "Tara of Helium",
+  "names": [
+   "Tara of Helium"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Tara of Helium is a princess of Helium and the daughter of Dejah Thoris.",
+    "book": "pg1153",
+    "line": 143,
+    "quote": "Only Dejah Thoris, her mother, could be more beautiful than Tara"
+   },
+   {
+    "text": "Tara flies out of Helium alone at night in her flier, heading northwest.",
+    "book": "pg1153",
+    "line": 620,
+    "quote": "Why she should choose that direction she did not pause"
+   }
+  ]
+ },
+ {
+  "id": "tardos-mors",
+  "type": "person",
+  "name": "Tardos Mors",
+  "names": [
+   "Tardos Mors"
+  ],
+  "books": [
+   "pg62",
+   "pg64",
+   "pg68",
+   "pg72",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Tardos Mors is the grandfather of Dejah Thoris, as Tal Hajus says when he threatens her.",
+    "book": "pg62",
+    "line": 4196,
+    "quote": "to Tardos Mors, Jeddak of Helium, your grandfather"
+   },
+   {
+    "text": "Tardos Mors is the Jeddak of Helium and the grandfather of Dejah Thoris.",
+    "book": "pg62",
+    "line": 6795,
+    "quote": "I did not need to be told that he was Tardos Mors, Jeddak of"
+   },
+   {
+    "text": "Tardos Mors is Jeddak of Helium and grandfather of Dejah Thoris.",
+    "book": "pg64",
+    "line": 6754,
+    "quote": "and I was a Prince of the House of Tardos"
+   },
+   {
+    "text": "Tardos Mors leaves Helium with an expedition to search the northern hemisphere for Dejah Thoris and his son.",
+    "book": "pg64",
+    "line": 6789,
+    "quote": "Mors Kajak, her father, and Tardos Mors, her"
+   },
+   {
+    "text": "Tardos Mors is the Jeddak of Helium and grandfather of Dejah Thoris.",
+    "book": "pg68",
+    "line": 137,
+    "quote": "Tardos Mors, grandfather of"
+   },
+   {
+    "text": "Tardos Mors has been absent for a long time.",
+    "book": "pg68",
+    "line": 3865,
+    "quote": "the long absence of Tardos Mors"
+   },
+   {
+    "text": "Tardos Mors is the grandfather of Dejah Thoris and Jeddak of Helium.",
+    "book": "pg72",
+    "line": 5980,
+    "quote": "Tardos Mors. Grandfather of Dejah Thoris and Jeddak of Helium."
+   },
+   {
+    "text": "Tardos Mors is the Jeddak of Helium.",
+    "book": "pg70691",
+    "line": 368,
+    "quote": "of Tardos Mors, Jeddak of Helium, that I might be nearer the great John"
+   }
+  ]
+ },
+ {
+  "id": "tars-tarkas",
+  "type": "person",
+  "name": "Tars Tarkas",
+  "names": [
+   "Tars Tarkas"
+  ],
+  "books": [
+   "pg62",
+   "pg64",
+   "pg68",
+   "pg72",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Tars Tarkas is a vice-chieftain of the Tharks who captures Carter on the sea bottom.",
+    "book": "pg62",
+    "line": 1037,
+    "quote": "My captor, whose name was Tars Tarkas, was virtually the vice-chieftain"
+   },
+   {
+    "text": "He is the father of Sola, a fact he is told by Sola in the Thark camp.",
+    "book": "pg62",
+    "line": 3737,
+    "quote": "My father’s name is Tars Tarkas."
+   },
+   {
+    "text": "He becomes Jeddak of Thark after defeating Tal Hajus in single combat.",
+    "book": "pg62",
+    "line": 6268,
+    "quote": "monster, Tars Tarkas became jeddak among the Tharks."
+   },
+   {
+    "text": "Tars Tarkas is Jeddak of the Tharks and Carter's closest friend among the green men.",
+    "book": "pg64",
+    "line": 6459,
+    "quote": "better friend than Tars Tarkas, Jeddak of the Tharks."
+   },
+   {
+    "text": "The council of Thark sends fifty chieftains to speak with Tars Tarkas about his return from Dor.",
+    "book": "pg64",
+    "line": 8042,
+    "quote": "They sent a council of fifty chieftains to talk with me here,"
+   },
+   {
+    "text": "Tars Tarkas gathers 250,000 fighting men from many green hordes for the expedition.",
+    "book": "pg64",
+    "line": 8049,
+    "quote": "Two hundred and fifty thousand fighting men, gathered from the"
+   },
+   {
+    "text": "Tars Tarkas is Jeddak of Thark and the fiercest of the green men.",
+    "book": "pg68",
+    "line": 121,
+    "quote": "Tars Tarkas, Jeddak of Thark, fiercest of them all"
+   },
+   {
+    "text": "Tars Tarkas is a green man and chieftain of the Tharks.",
+    "book": "pg72",
+    "line": 5984,
+    "quote": "Tars Tarkas. A green man, chieftain of the Tharks."
+   },
+   {
+    "text": "Tars Tarkas is a green man of Thark who, with John Carter, exposed the myth of Issus.",
+    "book": "pg70691",
+    "line": 3753,
+    "quote": "John Carter and Tars Tarkas snatched"
+   }
+  ]
+ },
+ {
+  "id": "tasor",
+  "type": "person",
+  "name": "Tasor",
+  "names": [
+   "Tasor"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Tasor is a Gatholian noble who is known as A-Sor in Manator; his real name is Tasor.",
+    "book": "pg1153",
+    "line": 7311,
+    "quote": "though I am here known as A-Sor, my real name is Tasor."
+   }
+  ]
+ },
+ {
+  "id": "tavia",
+  "type": "person",
+  "name": "Tavia",
+  "names": [
+   "Tavia"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Tavia was stolen as a child from Tjanath and escaped from the palace of Tul Axtar in a one-man flier.",
+    "book": "pg70691",
+    "line": 2103,
+    "quote": "I was stolen when I was very young from a city called"
+   },
+   {
+    "text": "Tavia is a woman of Tjanath who fights as a boy and cut her hair.",
+    "book": "pg70691",
+    "line": 2117,
+    "quote": "I cut off my long hair and painted my"
+   }
+  ]
+ },
+ {
+  "id": "temple-of-issus",
+  "type": "place",
+  "name": "Temple of Issus",
+  "names": [
+   "Temple of Issus"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "Carter says he was reported to have spoken blasphemy in the presence of men of Helium about the Temple of Issus.",
+    "book": "pg64",
+    "line": 7087,
+    "quote": "even from the Temple of Issus itself."
+   },
+   {
+    "text": "Black warriors set fire to the Temple of Issus during the assault.",
+    "book": "pg64",
+    "line": 9195,
+    "quote": "The blacks have fired the temple,"
+   }
+  ]
+ },
+ {
+  "id": "temple-of-reward",
+  "type": "place",
+  "name": "Temple of Reward",
+  "names": [
+   "Temple of Reward"
+  ],
+  "books": [
+   "pg64",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Martian justice is meted to benefactor and malefactor at the Temple of Reward.",
+    "book": "pg64",
+    "line": 6983,
+    "quote": "within the Temple of Reward. It is here that Martian justice is meted"
+   },
+   {
+    "text": "The Temple of Reward is in Helium.",
+    "book": "pg72",
+    "line": 5986,
+    "quote": "Temple of Reward. In Helium."
+   }
+  ]
+ },
+ {
+  "id": "temple-of-the-sun",
+  "type": "place",
+  "name": "Temple of the Sun",
+  "names": [
+   "Temple of the Sun"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "The Temple of the Sun is a little temple far within the inner court of the Temple of Issus.",
+    "book": "pg64",
+    "line": 8596,
+    "quote": "far within the inner court of the Temple of Issus, a little temple that"
+   },
+   {
+    "text": "The Temple of the Sun holds 687 circular chambers, one below another.",
+    "book": "pg64",
+    "line": 8599,
+    "quote": "main body of the temple consisting in six hundred and eighty-seven"
+   },
+   {
+    "text": "The Temple of the Sun revolves once each Martian year, so each chamber opens to its corridor only once a year.",
+    "book": "pg64",
+    "line": 8603,
+    "quote": "As the entire Temple of the Sun revolves once with each revolution of"
+   }
+  ]
+ },
+ {
+  "id": "than-kosis",
+  "type": "person",
+  "name": "Than Kosis",
+  "names": [
+   "Than Kosis"
+  ],
+  "books": [
+   "pg62"
+  ],
+  "facts": [
+   {
+    "text": "Than Kosis is the Jeddak of Zodanga, the enemy of Helium.",
+    "book": "pg62",
+    "line": 5245,
+    "quote": "His father, Than Kosis, Jeddak of Zodanga, has"
+   },
+   {
+    "text": "Than Kosis is killed by Carter during the battle in the palace of Zodanga.",
+    "book": "pg62",
+    "line": 6471,
+    "quote": "new jeddak tore himself free from Dejah"
+   }
+  ]
+ },
+ {
+  "id": "thark",
+  "type": "city",
+  "name": "Thark",
+  "names": [
+   "Thark"
+  ],
+  "books": [
+   "pg62",
+   "pg64",
+   "pg72",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Thark is an ancient deserted city that is the headquarters of the Thark hordes.",
+    "book": "pg62",
+    "line": 3793,
+    "quote": "city of Thark, from whose long-forgotten people this horde of green men"
+   },
+   {
+    "text": "The Tharks number some thirty thousand souls divided into twenty-five communities.",
+    "book": "pg62",
+    "line": 3794,
+    "quote": "The hordes of Thark number some thirty"
+   },
+   {
+    "text": "The transports for the green warriors of Tars Tarkas lie at Thark.",
+    "book": "pg64",
+    "line": 8033,
+    "quote": "At Thark lie the transports for the green warriors of Tars Tarkas"
+   },
+   {
+    "text": "Two hundred and fifty thousand warriors fill the great city of Thark.",
+    "book": "pg64",
+    "line": 8052,
+    "quote": "fill the great city of Thark to-night."
+   },
+   {
+    "text": "Thark is a city and the name of a green Martian horde.",
+    "book": "pg72",
+    "line": 5994,
+    "quote": "Thark. City and name of a green Martian horde."
+   },
+   {
+    "text": "Hadron once hunted creatures in Thark as a guest of the green men there.",
+    "book": "pg70691",
+    "line": 1518,
+    "quote": "I had hunted these creatures in Thark as a guest of the great green"
+   },
+   {
+    "text": "Hadron visited Tars Tarkas of Thark.",
+    "book": "pg70691",
+    "line": 1885,
+    "quote": "while I was visiting Tars Tarkas of Thark"
+   }
+  ]
+ },
+ {
+  "id": "thoat",
+  "type": "creature",
+  "name": "Thoat",
+  "names": [
+   "Thoat"
+  ],
+  "books": [
+   "pg62",
+   "pg64",
+   "pg68",
+   "pg72",
+   "pg1153",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Thoats are dangerous riding beasts of the green men that can be made tractable by training.",
+    "book": "pg62",
+    "line": 2846,
+    "quote": "These creatures, which are known as thoats, are as dangerous and"
+   },
+   {
+    "text": "The thoat stands about ten feet at the shoulder and is ridden as a war steed.",
+    "book": "pg64",
+    "line": 6490,
+    "quote": "The thoat stands a good ten feet at"
+   },
+   {
+    "text": "Thoats are guided by telepathic means alone, without rein or bridle.",
+    "book": "pg64",
+    "line": 6498,
+    "quote": "As the thoats are guided by telepathic means alone"
+   },
+   {
+    "text": "A rider sits on a splendid thoat, one of the smaller species of that mount.",
+    "book": "pg68",
+    "line": 2127,
+    "quote": "He was mounted on a splendid thoat, one of the smaller species used by"
+   },
+   {
+    "text": "A thoat is a green Martian horse about ten feet high at the shoulder.",
+    "book": "pg72",
+    "line": 5996,
+    "quote": "Thoat. A green Martian horse. Ten feet high at the shoulder, with four"
+   },
+   {
+    "text": "Thoats are herded on the grazing land of Gathol.",
+    "book": "pg1153",
+    "line": 395,
+    "quote": "fine grazing land where run our great herds of"
+   },
+   {
+    "text": "A thoat is a mounted piece in jetan, moving one or two spaces.",
+    "book": "pg1153",
+    "line": 9183,
+    "quote": "Thoat: Mounted warrior 2 feathers; 2 spaces, one straight and one"
+   },
+   {
+    "text": "Green men keep a score of great thoats penned in a royal garden of a ruined city.",
+    "book": "pg70691",
+    "line": 1244,
+    "quote": "a score of great thoats penned in what once may have been the royal"
+   }
+  ]
+ },
+ {
+  "id": "thor-ban",
+  "type": "person",
+  "name": "Thor Ban",
+  "names": [
+   "Thor Ban"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Thor Ban is a jed among the green men of Torquas.",
+    "book": "pg72",
+    "line": 6005,
+    "quote": "Thor Ban. Jed among the green men of Torquas."
+   }
+  ]
+ },
+ {
+  "id": "throne-of-righteousness",
+  "type": "place",
+  "name": "Throne of Righteousness",
+  "names": [
+   "Throne of Righteousness"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "The platform in the temple hall is called the Throne of Righteousness.",
+    "book": "pg64",
+    "line": 7066,
+    "quote": "the platform, or Throne of Righteousness, the silence of death"
+   }
+  ]
+ },
+ {
+  "id": "throxeus",
+  "type": "water",
+  "name": "Throxus",
+  "names": [
+   "Throxeus",
+   "Throxus"
+  ],
+  "books": [
+   "pg72",
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Throxus is the mightiest of the five oceans.",
+    "book": "pg72",
+    "line": 6011,
+    "quote": "Throxus. Mightiest of the five oceans."
+   },
+   {
+    "text": "Throxeus is the mightiest of the five oceans of old Barsoom.",
+    "book": "pg1153",
+    "line": 364,
+    "quote": "an island in Throxeus, mightiest of the five oceans of old Barsoom."
+   }
+  ]
+ },
+ {
+  "id": "thurds",
+  "type": "people",
+  "name": "Thurds",
+  "names": [
+   "Thurds"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "The Thurds are a green horde hostile to Torquas.",
+    "book": "pg72",
+    "line": 6013,
+    "quote": "Thurds. A green horde inimical to Torquas."
+   }
+  ]
+ },
+ {
+  "id": "thuria",
+  "type": "concept",
+  "name": "Thuria (nearer moon)",
+  "names": [
+   "Thuria (nearer moon)"
+  ],
+  "books": [
+   "pg1153",
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "Thuria circles the planet twice in the time it takes Cluros to make one circuit.",
+    "book": "pg1153",
+    "line": 1218,
+    "quote": "circled the planet twice"
+   },
+   {
+    "text": "Thuria is described as the swift racer of the night, moving faster across the sky than Cluros.",
+    "book": "pg1153",
+    "line": 1363,
+    "quote": "As Thuria, swift racer of the night, shot again into the sky"
+   },
+   {
+    "text": "Thuria is described as the narrator's elusive mistress who flees through the heavens.",
+    "book": "pg69703",
+    "line": 1977,
+    "quote": "Thuria, his elusive mistress, fled through the heavens."
+   },
+   {
+    "text": "Thuria is named the nearer moon and shot above the horizon during the night.",
+    "book": "pg69703",
+    "line": 3153,
+    "quote": "Thuria, the nearer moon, shot suddenly above"
+   }
+  ]
+ },
+ {
+  "id": "thurid",
+  "type": "person",
+  "name": "Thurid",
+  "names": [
+   "Thurid"
+  ],
+  "books": [
+   "pg68",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Thurid is a black dator of the First Born who pursues the narrator's party.",
+    "book": "pg68",
+    "line": 180,
+    "quote": "the black dator of the First Born, Thurid,"
+   },
+   {
+    "text": "Thurid is a black dator.",
+    "book": "pg72",
+    "line": 6017,
+    "quote": "Thurid. A black dator."
+   }
+  ]
+ },
+ {
+  "id": "thuvan-dihn",
+  "type": "person",
+  "name": "Thuvan Dihn",
+  "names": [
+   "Thuvan Dihn"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Thuvan Dihn is Jeddak of Ptarth.",
+    "book": "pg72",
+    "line": 6019,
+    "quote": "Thuvan Dihn. Jeddak of Ptarth."
+   }
+  ]
+ },
+ {
+  "id": "thuvia",
+  "type": "person",
+  "name": "Thuvia",
+  "names": [
+   "Thuvia",
+   "Thuvia of Ptarth"
+  ],
+  "books": [
+   "pg64",
+   "pg68",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Thuvia tells Carter that she had mourned him as dead.",
+    "book": "pg64",
+    "line": 5945,
+    "quote": "you whom I had mourned as dead."
+   },
+   {
+    "text": "Thuvia is the Princess of Ptarth, daughter of the Jeddak of Ptarth.",
+    "book": "pg64",
+    "line": 7400,
+    "quote": "her father, the Jeddak of Ptarth."
+   },
+   {
+    "text": "Thuvia of Ptarth, a red girl, leaps forward to prevent an act of violence.",
+    "book": "pg68",
+    "line": 91,
+    "quote": "the red girl, Thuvia of Ptarth, leap forward to prevent the"
+   },
+   {
+    "text": "Thuvan Dihn and Thuvia of Ptarth were not found in the Okarian court at the time.",
+    "book": "pg68",
+    "line": 6307,
+    "quote": "Thuvan Dihn and Thuvia of Ptarth were not to be found"
+   },
+   {
+    "text": "Thuvia is the Princess of Ptarth.",
+    "book": "pg72",
+    "line": 6021,
+    "quote": "Thuvia. Princess of Ptarth."
+   }
+  ]
+ },
+ {
+  "id": "tjanath",
+  "type": "city",
+  "name": "Tjanath",
+  "names": [
+   "Tjanath"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Tjanath is reached from Jahar by travelling south-west.",
+    "book": "pg70691",
+    "line": 2275,
+    "quote": "Beyond Jahar, to the southwest, lies Tjanath, the city of my birth."
+   },
+   {
+    "text": "Tjanath is the birthplace of Tavia, who was stolen from it as a child.",
+    "book": "pg70691",
+    "line": 2536,
+    "quote": "As a little child I was stolen from Tjanath,"
+   },
+   {
+    "text": "Tjanath has pits used as dungeons for prisoners.",
+    "book": "pg70691",
+    "line": 2622,
+    "quote": "The pits of Tjanath, to which I was immediately conducted, are gloomy,"
+   },
+   {
+    "text": "Haj Osis is the Jed of Tjanath and sentences Hadron to death.",
+    "book": "pg70691",
+    "line": 2933,
+    "quote": "of Haj Osis, Jed of Tjanath."
+   }
+  ]
+ },
+ {
+  "id": "toonol",
+  "type": "city",
+  "name": "Toonol",
+  "names": [
+   "Toonol"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "Toonol is a city whose towers, domes and minarets are seen from Ras Thavas's island across the marshes.",
+    "book": "pg69703",
+    "line": 2404,
+    "quote": "This, I knew, must be Toonol and all about us the Great Toonolian"
+   },
+   {
+    "text": "Toonol lies at the east end of the Toonolian Marshes, and Phundahl lies at their western end.",
+    "book": "pg69703",
+    "line": 2409,
+    "quote": "Phundahl at their western end and Toonol at the east;"
+   },
+   {
+    "text": "Ras Thavas says he has many enemies in Toonol who might creep upon him by night from the city.",
+    "book": "pg69703",
+    "line": 2426,
+    "quote": "creep upon me by night from the city of Toonol,"
+   },
+   {
+    "text": "Toonol is ruled by Vobis Kan, Jeddak of Toonol.",
+    "book": "pg69703",
+    "line": 2516,
+    "quote": "Vobis Kan, Jeddak of Toonol"
+   },
+   {
+    "text": "Toonol is not a flying nation and has far fewer fleets than Helium or Ptarth.",
+    "book": "pg69703",
+    "line": 2963,
+    "quote": "no sense a flying nation, supporting no such enormous fleets of merchant"
+   },
+   {
+    "text": "The people of Toonol are described as denying deity while worshipping science.",
+    "book": "pg69703",
+    "line": 3422,
+    "quote": "They denied deity, and"
+   }
+  ]
+ },
+ {
+  "id": "toonolian-marshes",
+  "type": "region",
+  "name": "Toonolian Marshes",
+  "names": [
+   "Toonolian Marshes"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "The Great Toonolian Marshes extend nearly eighteen hundred Earth miles east and west.",
+    "book": "pg69703",
+    "line": 2405,
+    "quote": "Marshes which extend nearly eighteen hundred Earth miles east and west"
+   },
+   {
+    "text": "The marshes are in places about three hundred miles wide and afford no landing places for fliers.",
+    "book": "pg69703",
+    "line": 2406,
+    "quote": "and in some places have a width of three hundred miles."
+   },
+   {
+    "text": "The marshes are commanded by Phundahl at the west and Toonol at the east.",
+    "book": "pg69703",
+    "line": 2409,
+    "quote": "Phundahl at their western end and Toonol at the east;"
+   }
+  ]
+ },
+ {
+  "id": "tor-hatan",
+  "type": "person",
+  "name": "Tor Hatan",
+  "names": [
+   "Tor Hatan"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Tor Hatan is Odwar and a powerful man whose influence reaches far in Hastor.",
+    "book": "pg70691",
+    "line": 386,
+    "quote": "Tor Hatan is a powerful man, whose influence reaches even"
+   }
+  ]
+ },
+ {
+  "id": "torn-rock-chasm-country",
+  "type": "region",
+  "name": "Country of torn rocks and chasms",
+  "names": [
+   "Country of torn rocks and chasms"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "A country of torn rocks and yawning chasms lies between Manator and Gathol, with treacherous currents and few safe landings.",
+    "book": "pg1153",
+    "line": 5516,
+    "quote": "country of torn rocks and yawning chasms."
+   },
+   {
+    "text": "Air ships avoid this country because of treacherous currents rising from deep chasms.",
+    "book": "pg1153",
+    "line": 5519,
+    "quote": "the ships of the air avoided it because of the treacherous currents"
+   }
+  ]
+ },
+ {
+  "id": "torquas",
+  "type": "city",
+  "name": "Torquas",
+  "names": [
+   "Torquas"
+  ],
+  "books": [
+   "pg72",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Torquas holds a fastness in mountains reached through low foothills.",
+    "book": "pg72",
+    "line": 1418,
+    "quote": "the mountains of Torquas."
+   },
+   {
+    "text": "Torquas is a green horde that has conquered most of Barsoom except the valley of Lothar.",
+    "book": "pg72",
+    "line": 2203,
+    "quote": "beside the hideous green hordes of Torquas."
+   },
+   {
+    "text": "From the boundary of Torquas to the city of Aaanthor is about two hundred haads.",
+    "book": "pg72",
+    "line": 3688,
+    "quote": "From the boundary of Torquas to the city of Aaanthor is a distance of"
+   },
+   {
+    "text": "Torquas was one of the most magnificent and powerful cities of ancient Barsoom and is now deserted.",
+    "book": "pg70691",
+    "line": 1208,
+    "quote": "The city of Torquas, from which they derive their name, was one of"
+   },
+   {
+    "text": "The deserted city of Torquas is inhabited by roaming tribes of green men.",
+    "book": "pg70691",
+    "line": 1210,
+    "quote": "deserted for ages by all but roaming tribes of green men, it is"
+   },
+   {
+    "text": "Torquas lay directly on the route from Helium toward Jahar.",
+    "book": "pg70691",
+    "line": 1211,
+    "quote": "as it lay directly in the path of my"
+   }
+  ]
+ },
+ {
+  "id": "towers-of-jetan",
+  "type": "place",
+  "name": "The Towers of Jetan",
+  "names": [
+   "The Towers of Jetan"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "The Towers of Jetan in Manator hold prisoners.",
+    "book": "pg1153",
+    "line": 4570,
+    "quote": "prisoner in The Towers of Jetan in the city of Manator"
+   }
+  ]
+ },
+ {
+  "id": "tul-axtar",
+  "type": "person",
+  "name": "Tul Axtar",
+  "names": [
+   "Tul Axtar"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Tul Axtar is the Jeddak of Jahar whose navy is painted blue.",
+    "book": "pg70691",
+    "line": 2099,
+    "quote": "who could be richer than Tul Axtar, Jeddak of Jahar?"
+   },
+   {
+    "text": "Tul Axtar is threatened with death if any ship of Helium is destroyed.",
+    "book": "pg70691",
+    "line": 7401,
+    "quote": "Tul Axtar dies."
+   }
+  ]
+ },
+ {
+  "id": "tur",
+  "type": "concept",
+  "name": "Tur (religion)",
+  "names": [
+   "Tur (religion)"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "A temple of Tur is described as the god worshipped by the people.",
+    "book": "pg69703",
+    "line": 3718,
+    "quote": "a temple of Tur, the god worshipped by the"
+   },
+   {
+    "text": "The followers of Tur say there is but one god, and he is Tur.",
+    "book": "pg69703",
+    "line": 3783,
+    "quote": "There is but one god,” replied Dar Tarus solemnly, “and he is Tur!"
+   },
+   {
+    "text": "The religion of Tur holds that Tur made Barsoom and created man and animals.",
+    "book": "pg69703",
+    "line": 3857,
+    "quote": "Tur’s home is upon the sun."
+   }
+  ]
+ },
+ {
+  "id": "turan",
+  "type": "person",
+  "name": "Turan",
+  "names": [
+   "Turan"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Turan is a name used by Gahan in Manator; the text says he moved north past the gateway while planning an escape.",
+    "book": "pg1153",
+    "line": 3877,
+    "quote": "Silently he moved north past the gateway which was closed by a massive"
+   },
+   {
+    "text": "Turan is the name Gahan takes as a panthan of Manator.",
+    "book": "pg1153",
+    "line": 6778,
+    "quote": "Once as jed of Gathol and again as Turan the panthan."
+   }
+  ]
+ },
+ {
+  "id": "turgan",
+  "type": "concept",
+  "name": "Turgan (sacred book)",
+  "names": [
+   "Turgan (sacred book)"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "Turgan is the book written by Tur himself and used as the proof of the religion.",
+    "book": "pg69703",
+    "line": 3854,
+    "quote": "pages of Turgan, the"
+   }
+  ]
+ },
+ {
+  "id": "turjun",
+  "type": "person",
+  "name": "Turjun",
+  "names": [
+   "Turjun"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Turjun is Carthoris's alias.",
+    "book": "pg72",
+    "line": 6029,
+    "quote": "Turjun. Carthoris’ alias."
+   }
+  ]
+ },
+ {
+  "id": "u-gor",
+  "type": "region",
+  "name": "U-Gor",
+  "names": [
+   "U-Gor"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "U-Gor is one of the outlying provinces of Jahar.",
+    "book": "pg70691",
+    "line": 7653,
+    "quote": "This is one of the outlying provinces of Jahar."
+   },
+   {
+    "text": "It was once a rich farming country, until its people grew too many for the land to feed.",
+    "book": "pg70691",
+    "line": 7654,
+    "quote": "Once it was a rich and thriving agricultural country"
+   },
+   {
+    "text": "Cannibalism took hold there, beginning with the officials Tul Axtar sent to enforce his decrees.",
+    "book": "pg70691",
+    "line": 7657,
+    "quote": "Then cannibalism started."
+   },
+   {
+    "text": "Tavia places it about a thousand haads south-east of Jahar and about two thousand haads south-west of Xanator.",
+    "book": "pg70691",
+    "line": 7670,
+    "quote": "it lay southeast of Jahar, about"
+   }
+  ]
+ },
+ {
+  "id": "u-thor",
+  "type": "person",
+  "name": "U-Thor",
+  "names": [
+   "U-Thor"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "U-Thor is the Great Jed of Manatos, loved by the people of Manator.",
+    "book": "pg1153",
+    "line": 5348,
+    "quote": "It is U-Thor, Jed of"
+   },
+   {
+    "text": "U-Thor speaks in the council that names A-Kor the new jeddak of Manator.",
+    "book": "pg1153",
+    "line": 9018,
+    "quote": "Let A-Kor rule until"
+   }
+  ]
+ },
+ {
+  "id": "ulysses-paxton",
+  "type": "person",
+  "name": "Ulysses Paxton",
+  "names": [
+   "Ulysses Paxton"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Paxton was a former captain who was transported from a battlefield in France to Mars.",
+    "book": "pg70691",
+    "line": 184,
+    "quote": "miraculously transported from a battlefield in"
+   },
+   {
+    "text": "Paxton became the right hand of Ras Thavas and husband of Valla Dia.",
+    "book": "pg70691",
+    "line": 186,
+    "quote": "man of Ras Thavas, the master mind of Mars, and later the husband of"
+   }
+  ]
+ },
+ {
+  "id": "utan",
+  "type": "unit",
+  "name": "Utan",
+  "names": [
+   "Utan"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "A utan is a company of one hundred men in the military.",
+    "book": "pg72",
+    "line": 6031,
+    "quote": "Utan. A company of one hundred men (military)."
+   }
+  ]
+ },
+ {
+  "id": "vad-varo",
+  "type": "person",
+  "name": "Vad Varo",
+  "names": [
+   "Vad Varo"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "The narrator from Earth is called Vad Varo by Ras Thavas, a name the narrator says Ras Thavas gave him.",
+    "book": "pg69703",
+    "line": 1125,
+    "quote": "Ras Thavas calls me Vad Varo,"
+   },
+   {
+    "text": "The narrator says he is from Earth, which the Barsoomians call Jasoom.",
+    "book": "pg69703",
+    "line": 1135,
+    "quote": "from Earth, the planet you sometimes call"
+   }
+  ]
+ },
+ {
+  "id": "valla-dia",
+  "type": "person",
+  "name": "Valla Dia",
+  "names": [
+   "Valla Dia"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "Valla Dia calls Duhor her home and the country of her ancestors.",
+    "book": "pg69703",
+    "line": 1572,
+    "quote": "Duhor is my home, the country of my ancestors."
+   },
+   {
+    "text": "Valla Dia is a woman of Duhor whom the narrator loves.",
+    "book": "pg69703",
+    "line": 1651,
+    "quote": "you, Valla Dia."
+   }
+  ]
+ },
+ {
+  "id": "valley-dor",
+  "type": "region",
+  "name": "Valley Dor",
+  "names": [
+   "Valley Dor"
+  ],
+  "books": [
+   "pg64",
+   "pg68",
+   "pg72",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Dejah Thoris is said to have gone on the pilgrimage that leads to the precincts of the Valley Dor.",
+    "book": "pg64",
+    "line": 6787,
+    "quote": "within the precincts of the Valley Dor."
+   },
+   {
+    "text": "Carter says he has come back from the Valley Dor and the Land of the First Born.",
+    "book": "pg64",
+    "line": 6863,
+    "quote": "I have just come from the Valley Dor and the Land of the First Born,"
+   },
+   {
+    "text": "The Valley Dor holds a natural forest beside the Lost Sea of Korus.",
+    "book": "pg68",
+    "line": 1912,
+    "quote": "outside of the forest in the Valley Dor beside the Lost Sea"
+   },
+   {
+    "text": "Dor is the Valley of Heaven.",
+    "book": "pg72",
+    "line": 5782,
+    "quote": "Dor. Valley of Heaven."
+   },
+   {
+    "text": "The Otz Mountains surround the Valley Dor and the Lost Sea of Korus.",
+    "book": "pg72",
+    "line": 5892,
+    "quote": "Otz Mountains. Surrounding the Valley Dor and the Lost Sea"
+   },
+   {
+    "text": "The valley Dor contains the lost sea of Korus.",
+    "book": "pg70691",
+    "line": 3746,
+    "quote": "of Korus in the valley Dor,"
+   },
+   {
+    "text": "John Carter and Tars Tarkas exposed the myth of Issus in the valley Dor.",
+    "book": "pg70691",
+    "line": 3754,
+    "quote": "the veil of secrecy from the valley Dor"
+   }
+  ]
+ },
+ {
+  "id": "valley-hohr",
+  "type": "region",
+  "name": "Valley of Hohr",
+  "names": [
+   "Valley of Hohr"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "The valley of Hohr is a small hollow ringed by cliffs, reached through a river cavern.",
+    "book": "pg70691",
+    "line": 4010,
+    "quote": "hemmed in, as far as we could see, by mighty"
+   },
+   {
+    "text": "The valley of Hohr lies in a remote and desolate corner of Barsoom.",
+    "book": "pg70691",
+    "line": 5029,
+    "quote": "in this remote and desolate corner of Barsoom the valley of"
+   }
+  ]
+ },
+ {
+  "id": "vanator",
+  "type": "technology",
+  "name": "Vanator (cruiser)",
+  "names": [
+   "Vanator (cruiser)"
+  ],
+  "books": [
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "The cruiser Vanator is a Gathol ship that was blown about in a storm.",
+    "book": "pg1153",
+    "line": 946,
+    "quote": "the cruiser Vanator tore at her stout moorings."
+   }
+  ]
+ },
+ {
+  "id": "vas-kor",
+  "type": "person",
+  "name": "Vas Kor",
+  "names": [
+   "Vas Kor"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Vas Kor is a Dusarian noble.",
+    "book": "pg72",
+    "line": 6033,
+    "quote": "Vas Kor. A Dusarian noble."
+   }
+  ]
+ },
+ {
+  "id": "vobis-kan",
+  "type": "person",
+  "name": "Vobis Kan",
+  "names": [
+   "Vobis Kan"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "Vobis Kan is Jeddak of Toonol and an enemy of Gor Hajus.",
+    "book": "pg69703",
+    "line": 2516,
+    "quote": "Vobis Kan, Jeddak of Toonol"
+   }
+  ]
+ },
+ {
+  "id": "voluntary-pilgrimage",
+  "type": "concept",
+  "name": "Voluntary pilgrimage",
+  "names": [
+   "Voluntary pilgrimage"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "Those who go on the voluntary pilgrimage to Dor never return.",
+    "book": "pg64",
+    "line": 6808,
+    "quote": "voluntary pilgrimage from which none returns."
+   }
+  ]
+ },
+ {
+  "id": "vosar",
+  "type": "technology",
+  "name": "Vosar (patrol ship)",
+  "names": [
+   "Vosar (patrol ship)"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "The Vosar is a patrol ship of Vobis Kan that searched the narrator's flier.",
+    "book": "pg69703",
+    "line": 2690,
+    "quote": "The Vosar, Tower of Thavas for Toonol."
+   }
+  ]
+ },
+ {
+  "id": "warhoon",
+  "type": "city",
+  "name": "Warhoon",
+  "names": [
+   "Warhoon",
+   "Warhoons of the South"
+  ],
+  "books": [
+   "pg62",
+   "pg64",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "The Warhoons are a green horde, more ferocious than the Tharks, whose city lies beyond the hills south of Thark.",
+    "book": "pg62",
+    "line": 4515,
+    "quote": "smaller horde than the Tharks but much more ferocious."
+   },
+   {
+    "text": "The city of Warhoon is where Carter is chained in a dungeon after reaching it on foot.",
+    "book": "pg62",
+    "line": 4519,
+    "quote": "We reached the city of Warhoon after some three days march and I was"
+   },
+   {
+    "text": "Tars Tarkas says the green men who captured him are the Warhoon of the South.",
+    "book": "pg64",
+    "line": 6009,
+    "quote": "Warhoon of the South. When they have seen my metal it will be to the"
+   },
+   {
+    "text": "The Warhoons are a community of green men and enemies of Thark.",
+    "book": "pg72",
+    "line": 6035,
+    "quote": "Warhoon. A community of green men; enemy of Thark."
+   }
+  ]
+ },
+ {
+  "id": "woola",
+  "type": "creature",
+  "name": "Woola",
+  "names": [
+   "Woola"
+  ],
+  "books": [
+   "pg62",
+   "pg68",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Woola is a fierce Martian hound that becomes Carter's devoted companion after Carter spares him.",
+    "book": "pg62",
+    "line": 1820,
+    "quote": "in his now accustomed place, followed Woola, the"
+   },
+   {
+    "text": "Woola follows Carter and Dejah Thoris across the trackless waste after they flee Thark, and lies close beside Carter in the dark.",
+    "book": "pg62",
+    "line": 4271,
+    "quote": "I was awakened early in the morning by some huge body pressing close to"
+   },
+   {
+    "text": "Woola is the calot who travels with the narrator and searches with him.",
+    "book": "pg68",
+    "line": 2248,
+    "quote": "Woola and I spied through the mighty forest"
+   },
+   {
+    "text": "Woola is a Barsoomian calot.",
+    "book": "pg72",
+    "line": 6037,
+    "quote": "Woola. A Barsoomian calot."
+   }
+  ]
+ },
+ {
+  "id": "xanator",
+  "type": "city",
+  "name": "Xanator",
+  "names": [
+   "Xanator"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "south-west of torquas, 2000 haads",
+    "book": "pg70691",
+    "line": 1321,
+    "quote": "I had covered something in the neighborhood of two thousand haads"
+   },
+   {
+    "text": "Hadron recognised the place as Xanator.",
+    "book": "pg70691",
+    "line": 2154,
+    "quote": "This is Xanator?"
+   },
+   {
+    "text": "Xanator is a dead city where Hadron and Tavia were held, and where Tavia was captured.",
+    "book": "pg70691",
+    "line": 2539,
+    "quote": "Near the dead city of Xanator I landed and was captured"
+   }
+  ]
+ },
+ {
+  "id": "xat",
+  "type": "unit",
+  "name": "Xat",
+  "names": [
+   "Xat"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "A xat is a Martian minute.",
+    "book": "pg72",
+    "line": 6039,
+    "quote": "Xat. A Martian minute."
+   }
+  ]
+ },
+ {
+  "id": "xavarian",
+  "type": "technology",
+  "name": "Xavarian",
+  "names": [
+   "Xavarian"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "The Xavarian is a Helium warship.",
+    "book": "pg72",
+    "line": 6041,
+    "quote": "Xavarian. A Helium warship."
+   }
+  ]
+ },
+ {
+  "id": "xaxa",
+  "type": "person",
+  "name": "Xaxa",
+  "names": [
+   "Xaxa"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "In the brain-exchange scheme discussed in the laboratory, the text states that Xaxa has the body.",
+    "book": "pg69703",
+    "line": 1758,
+    "quote": "Xaxa has the body."
+   },
+   {
+    "text": "Xaxa is the Jeddara of Phundahl, whose palace is named in the text.",
+    "book": "pg69703",
+    "line": 4029,
+    "quote": "palace of Xaxa, Jeddara of Phundahl"
+   }
+  ]
+ },
+ {
+  "id": "xodar",
+  "type": "person",
+  "name": "Xodar",
+  "names": [
+   "Xodar"
+  ],
+  "books": [
+   "pg64",
+   "pg68"
+  ],
+  "facts": [
+   {
+    "text": "Xodar is described as a fiend for subtle craftiness who devised the plan to get information from Parthak.",
+    "book": "pg64",
+    "line": 7971,
+    "quote": "Xodar, who is a fiend for subtle craftiness"
+   },
+   {
+    "text": "Carter sends Xodar to another battleship to lead the transports toward the Temple of Issus.",
+    "book": "pg64",
+    "line": 8447,
+    "quote": "I now transferred Xodar to another battleship"
+   },
+   {
+    "text": "Xodar becomes the ruler of the First Born.",
+    "book": "pg68",
+    "line": 187,
+    "quote": "had sworn fealty to Xodar, his new ruler"
+   }
+  ]
+ },
+ {
+  "id": "yamdor",
+  "type": "person",
+  "name": "Yamdor",
+  "names": [
+   "Yamdor"
+  ],
+  "books": [
+   "pg69703"
+  ],
+  "facts": [
+   {
+    "text": "Yamdor is a huge slave and body servant of Ras Thavas.",
+    "book": "pg69703",
+    "line": 1830,
+    "quote": "personal slave and body servant, Yamdor, a huge fellow whose loyalty he"
+   }
+  ]
+ },
+ {
+  "id": "yellow-men",
+  "type": "people",
+  "name": "Yellow men of the north polar region",
+  "names": [
+   "Yellow men of the north polar region"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "The north polar regions are dominated by a race of yellow men.",
+    "book": "pg70691",
+    "line": 247,
+    "quote": "while the north polar regions are dominated by"
+   }
+  ]
+ },
+ {
+  "id": "yersted",
+  "type": "person",
+  "name": "Yersted",
+  "names": [
+   "Yersted"
+  ],
+  "books": [
+   "pg64"
+  ],
+  "facts": [
+   {
+    "text": "Yersted is commander of the submarine and a prisoner of Carter's forces in Omean.",
+    "book": "pg64",
+    "line": 8517,
+    "quote": "Among the prisoners was Yersted, commander of the submarine."
+   }
+  ]
+ },
+ {
+  "id": "yo-seno",
+  "type": "person",
+  "name": "Yo Seno",
+  "names": [
+   "Yo Seno"
+  ],
+  "books": [
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "Yo Seno is the keeper of the keys in Jahar's palace.",
+    "book": "pg70691",
+    "line": 3321,
+    "quote": "The office of Yo Seno, the keeper of the keys, was upon the fourth"
+   }
+  ]
+ },
+ {
+  "id": "zat-arras",
+  "type": "person",
+  "name": "Zat Arras",
+  "names": [
+   "Zat Arras"
+  ],
+  "books": [
+   "pg64",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Zat Arras is Jed of Zodanga, appointed by Tardos Mors.",
+    "book": "pg64",
+    "line": 6799,
+    "quote": "for he is still Jed of Zodanga, to"
+   },
+   {
+    "text": "Zat Arras dies by leaping from his flagship into the sea below during the air battle.",
+    "book": "pg64",
+    "line": 8427,
+    "quote": "And thus came Zat Arras, Jed of Zodanga, to his end."
+   },
+   {
+    "text": "Zat Arras is Jed of Zodanga.",
+    "book": "pg72",
+    "line": 6049,
+    "quote": "Zat Arras. Jed of Zodanga."
+   }
+  ]
+ },
+ {
+  "id": "zithad",
+  "type": "person",
+  "name": "Zithad",
+  "names": [
+   "Zithad"
+  ],
+  "books": [
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Zithad is the dator of the guards of Issus.",
+    "book": "pg72",
+    "line": 6051,
+    "quote": "Zithad. Dator of the guards of Issus."
+   }
+  ]
+ },
+ {
+  "id": "zitidar",
+  "type": "creature",
+  "name": "Zitidar",
+  "names": [
+   "Zitidar",
+   "Zitidars"
+  ],
+  "books": [
+   "pg62",
+   "pg72",
+   "pg1153"
+  ],
+  "facts": [
+   {
+    "text": "Zitidars are heavy draught animals, bred like mastodons, that haul the caravan's loads.",
+    "book": "pg62",
+    "line": 3514,
+    "quote": "or heavy draught animals, known as zitidars"
+   },
+   {
+    "text": "Zitidars are mastodonian draught animals.",
+    "book": "pg72",
+    "line": 6053,
+    "quote": "Zitidars. Mastodonian draught animals."
+   },
+   {
+    "text": "Zitidars are herded on the grazing land of Gathol with thoats.",
+    "book": "pg1153",
+    "line": 396,
+    "quote": "thoats and zitidars."
+   }
+  ]
+ },
+ {
+  "id": "zodanga",
+  "type": "city",
+  "name": "Zodanga",
+  "names": [
+   "Zodanga"
+  ],
+  "books": [
+   "pg62",
+   "pg64",
+   "pg72"
+  ],
+  "facts": [
+   {
+    "text": "Zodanga is the capital of Helium's hereditary enemies and is walled and well defended.",
+    "book": "pg62",
+    "line": 4614,
+    "quote": "while passing near the city of Zodanga, the capital of"
+   },
+   {
+    "text": "Zodanga lies northeast of Helium, since Helium is said to lie southwest of it.",
+    "book": "pg62",
+    "line": 6070,
+    "quote": "Helium lies a thousand miles southwest of Zodanga,"
+   },
+   {
+    "text": "The walls of Zodanga are seventy-five feet high and fifty feet thick.",
+    "book": "pg62",
+    "line": 6335,
+    "quote": "The walls of Zodanga are seventy-five feet in height and fifty feet"
+   },
+   {
+    "text": "Carter is described as the man to whom Zodanga owed her defeat by the green hordes.",
+    "book": "pg64",
+    "line": 7057,
+    "quote": "it was I to whom Zodanga owed her defeat at the hands of the green"
+   },
+   {
+    "text": "Zodanga is a Martian city of red men at war with Helium.",
+    "book": "pg72",
+    "line": 6055,
+    "quote": "Zodanga. Martian city of red men at war with Helium."
+   }
+  ]
+ },
+ {
+  "id": "zode",
+  "type": "unit",
+  "name": "Zode",
+  "names": [
+   "Zode"
+  ],
+  "books": [
+   "pg72",
+   "pg1153",
+   "pg70691"
+  ],
+  "facts": [
+   {
+    "text": "A zode is a Martian hour.",
+    "book": "pg72",
+    "line": 6057,
+    "quote": "Zode. A Martian hour."
+   },
+   {
+    "text": "A zode is a unit of time, equal to about one-tenth of an Earth day.",
+    "book": "pg1153",
+    "line": 736,
+    "quote": "Greater Helium during the last ten zodes, (the equivalent of an Earth"
+   },
+   {
+    "text": "Cluros sets eight zodes after rising, a little over nineteen and a half Earth hours.",
+    "book": "pg1153",
+    "line": 1216,
+    "quote": "a trifle over nineteen and a half Earth"
+   },
+   {
+    "text": "A zode is 2.462 earth hours.",
+    "book": "pg70691",
+    "line": 1160,
+    "quote": "a haad being 1949.0592 earth feet and a zode 2.462 earth hours"
+   }
+  ]
+ }
+]

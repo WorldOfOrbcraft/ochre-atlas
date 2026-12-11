@@ -1,0 +1,11 @@
+{
+ "note": "Items added by the lead after review, in the extraction format; scripts/merge-extract.ts checks each quote against its line like the rest.",
+ "items": [
+  { "book": "pg70691", "id": "u-gor", "kind": "region", "name": "U-Gor", "facts": [
+   { "text": "U-Gor is one of the outlying provinces of Jahar.", "line": 7653, "quote": "This is one of the outlying provinces of Jahar." },
+   { "text": "It was once a rich farming country, until its people grew too many for the land to feed.", "line": 7654, "quote": "Once it was a rich and thriving agricultural country" },
+   { "text": "Cannibalism took hold there, beginning with the officials Tul Axtar sent to enforce his decrees.", "line": 7657, "quote": "Then cannibalism started." },
+   { "text": "Tavia places it about a thousand haads south-east of Jahar and about two thousand haads south-west of Xanator.", "line": 7670, "quote": "it lay southeast of Jahar, about" }
+  ] }
+ ]
+}

@@ -1,0 +1,444 @@
+{
+ "note": "Positions of the novels' places in the Barsoomian frame: latitude (the novels' equator and poles are the real ones) and karads east of the meridian of Horz. 'fixed' are stated (or the centre of a stated area); 'constraints' are what the texts say of distances and bearings, each with book and line of the Project Gutenberg text. scripts/place.ts finds positions that break them least, reports what is left over, and fits the meridian of Horz to MOLA by 'terrain'. Distances in degrees of arc: 100 haads = 1 karad = 1°; Earth miles × 1.609344 / 59.157 km.",
+ "fixed": {
+  "gathol": {
+   "lat": 5,
+   "lonHorz": -15,
+   "basis": "derived",
+   "ref": "pg1153:393",
+   "why": "centre of the country stated as from the equator north ten karads and from ten to twenty karads west of Horz"
+  },
+  "dusar": {
+   "lat": 15,
+   "lonHorz": 20,
+   "basis": "stated",
+   "ref": "pg72:4556"
+  },
+  "aaanthor": {
+   "lat": -50,
+   "lonHorz": 40,
+   "basis": "stated",
+   "ref": "pg72:4554"
+  },
+  "lost-sea-of-korus": {
+   "lat": -90,
+   "lonHorz": 0,
+   "basis": "stated",
+   "ref": "pg64:3513",
+   "why": "the exact centre of the Valley Dor, in the depression at the south pole"
+  },
+  "fmom-compass": {
+   "lat": -30,
+   "lonHorz": 35,
+   "basis": "stated",
+   "ref": "pg70691:1180",
+   "aux": true,
+   "why": "where Hadron set his destination compass, believing Jahar lay south-west of it"
+  }
+ },
+ "priors": {
+  "horz": {
+   "lat": -20,
+   "sigma": 25,
+   "why": "the latitude of Horz is not stated; the meridian through it is"
+  },
+  "kadabra": {
+   "lat": 86,
+   "sigma": 3,
+   "why": "in a low depression near the north pole (pg68:3718)"
+  },
+  "kaol": {
+   "lat": 0,
+   "sigma": 3,
+   "why": "lies along the equator (pg68:1916)"
+  },
+  "toonol": {
+   "lat": 20,
+   "sigma": 40
+  },
+  "amhor": {
+   "lat": 20,
+   "sigma": 40
+  }
+ },
+ "constraints": [
+  {
+   "a": "thark",
+   "latMin": -80,
+   "latMax": -40,
+   "sd": 3,
+   "ref": "pg62:1615",
+   "kind": "range"
+  },
+  {
+   "a": "horz",
+   "lonHorz": 0,
+   "sd": 0.5,
+   "ref": "pg72:4554",
+   "kind": "meridian"
+  },
+  {
+   "a": "manator",
+   "b": "gathol",
+   "deg": 21,
+   "sd": 1.5,
+   "ref": "pg1153:5513"
+  },
+  {
+   "a": "manator",
+   "b": "gathol",
+   "bearing": 90,
+   "sd": 15,
+   "ref": "pg1153:5509"
+  },
+  {
+   "a": "bantoom",
+   "b": "gathol",
+   "bearing": 45,
+   "sd": 30,
+   "ref": "pg1153:2800"
+  },
+  {
+   "a": "bantoom",
+   "b": "manator",
+   "deg": 8,
+   "sd": 5,
+   "ref": "pg1153:3552",
+   "weak": true
+  },
+  {
+   "a": "helium",
+   "b": "zodanga",
+   "deg": 27.2,
+   "sd": 4,
+   "ref": "pg62:6070"
+  },
+  {
+   "a": "helium",
+   "b": "zodanga",
+   "bearing": 45,
+   "sd": 25,
+   "ref": "pg62:6070"
+  },
+  {
+   "a": "helium",
+   "b": "lesser-helium",
+   "deg": 2.0,
+   "sd": 0.3,
+   "ref": "pg62:6076",
+   "weak": true
+  },
+  {
+   "a": "thark",
+   "b": "helium",
+   "deg": 15,
+   "sd": 4,
+   "ref": "pg62:3934"
+  },
+  {
+   "a": "thark",
+   "b": "helium",
+   "bearing": 180,
+   "sd": 50,
+   "ref": "pg62:3934"
+  },
+  {
+   "a": "helium",
+   "b": "ptarth",
+   "deg": 95,
+   "sd": 8,
+   "ref": "pg72:2198"
+  },
+  {
+   "a": "helium",
+   "b": "ptarth",
+   "bearing": 45,
+   "sd": 25,
+   "ref": "pg72:2198"
+  },
+  {
+   "a": "lothar",
+   "b": "helium",
+   "deg": 82,
+   "sd": 8,
+   "ref": "pg72:2197"
+  },
+  {
+   "a": "lothar",
+   "b": "helium",
+   "bearing": 45,
+   "sd": 25,
+   "ref": "pg72:2194"
+  },
+  {
+   "a": "aaanthor",
+   "b": "lothar",
+   "deg": 7,
+   "sd": 5,
+   "ref": "pg72:1377",
+   "weak": true
+  },
+  {
+   "a": "aaanthor",
+   "b": "lothar",
+   "bearing": 315,
+   "sd": 40,
+   "ref": "pg72:1377"
+  },
+  {
+   "a": "helium",
+   "b": "torquas",
+   "deg": 70,
+   "sd": 10,
+   "ref": "pg70691:1285"
+  },
+  {
+   "a": "helium",
+   "b": "torquas",
+   "bearing": 225,
+   "sd": 35,
+   "ref": "pg70691:1283"
+  },
+  {
+   "a": "torquas",
+   "b": "xanator",
+   "deg": 20,
+   "sd": 5,
+   "ref": "pg70691:1321"
+  },
+  {
+   "a": "torquas",
+   "b": "xanator",
+   "bearing": 225,
+   "sd": 40,
+   "ref": "pg70691:1283"
+  },
+  {
+   "a": "helium",
+   "b": "jahar",
+   "deg": 132,
+   "sd": 15,
+   "ref": "pg70691:1287"
+  },
+  {
+   "a": "helium",
+   "b": "jahar",
+   "bearing": 225,
+   "sd": 35,
+   "ref": "pg70691:1085"
+  },
+  {
+   "a": "fmom-compass",
+   "b": "jahar",
+   "bearing": 225,
+   "sd": 45,
+   "ref": "pg70691:1181"
+  },
+  {
+   "a": "jahar",
+   "b": "tjanath",
+   "bearing": 225,
+   "sd": 35,
+   "ref": "pg70691:2275"
+  },
+  {
+   "a": "xanator",
+   "b": "tjanath",
+   "deg": 60,
+   "sd": 12,
+   "ref": "pg70691:2290"
+  },
+  {
+   "a": "phor-tak",
+   "b": "jahar",
+   "deg": 25,
+   "sd": 4,
+   "ref": "pg70691:5694"
+  },
+  {
+   "a": "phor-tak",
+   "b": "jahar",
+   "bearing": 90,
+   "sd": 25,
+   "ref": "pg70691:5694"
+  },
+  {
+   "a": "phor-tak",
+   "b": "tjanath",
+   "deg": 15,
+   "sd": 3,
+   "ref": "pg70691:5695"
+  },
+  {
+   "a": "phor-tak",
+   "b": "tjanath",
+   "bearing": 225,
+   "sd": 30,
+   "ref": "pg70691:5695"
+  },
+  {
+   "a": "jahar",
+   "b": "u-gor",
+   "deg": 10,
+   "sd": 3,
+   "ref": "pg70691:7670"
+  },
+  {
+   "a": "jahar",
+   "b": "u-gor",
+   "bearing": 135,
+   "sd": 30,
+   "ref": "pg70691:7670"
+  },
+  {
+   "a": "xanator",
+   "b": "u-gor",
+   "deg": 20,
+   "sd": 4,
+   "ref": "pg70691:7671"
+  },
+  {
+   "a": "xanator",
+   "b": "u-gor",
+   "bearing": 225,
+   "sd": 30,
+   "ref": "pg70691:7671"
+  },
+  {
+   "a": "u-gor",
+   "b": "gathol",
+   "deg": 70,
+   "sd": 8,
+   "ref": "pg70691:7676"
+  },
+  {
+   "a": "u-gor",
+   "b": "gathol",
+   "bearing": 0,
+   "sd": 20,
+   "ref": "pg70691:7676"
+  },
+  {
+   "a": "helium",
+   "b": "kaol",
+   "lonDiff": 170,
+   "sd": 20,
+   "ref": "pg68:1916"
+  },
+  {
+   "a": "phundahl",
+   "b": "toonol",
+   "deg": 49,
+   "sd": 6,
+   "ref": "pg69703:2405"
+  },
+  {
+   "a": "phundahl",
+   "b": "toonol",
+   "bearing": 90,
+   "sd": 15,
+   "ref": "pg69703:2409"
+  },
+  {
+   "a": "duhor",
+   "b": "toonol",
+   "deg": 78,
+   "sd": 6,
+   "ref": "pg69703:1641"
+  },
+  {
+   "a": "duhor",
+   "b": "amhor",
+   "deg": 50,
+   "sd": 5,
+   "ref": "pg69703:1621"
+  },
+  {
+   "a": "phundahl",
+   "b": "ptarth",
+   "bearing": 255,
+   "sd": 20,
+   "ref": "pg69703:2205"
+  },
+  {
+   "a": "ptarth",
+   "b": "duhor",
+   "bearing": 345,
+   "sd": 20,
+   "ref": "pg69703:2206"
+  },
+  {
+   "a": "ptarth",
+   "b": "duhor",
+   "equalTo": [
+    "ptarth",
+    "phundahl"
+   ],
+   "sd": 5,
+   "ref": "pg69703:2206"
+  },
+  {
+   "a": "helium",
+   "b": "hastor",
+   "deg": 20,
+   "sd": 10,
+   "ref": "pg64:7562",
+   "weak": true
+  },
+  {
+   "a": "helium",
+   "b": "hastor",
+   "bearing": 225,
+   "sd": 30,
+   "ref": "pg64:7562"
+  },
+  {
+   "a": "thark",
+   "b": "warhoon",
+   "deg": 10,
+   "sd": 6,
+   "ref": "pg62:6009",
+   "weak": true
+  },
+  {
+   "a": "thark",
+   "b": "korad",
+   "deg": 4,
+   "sd": 3,
+   "ref": "pg62:2605",
+   "weak": true
+  }
+ ],
+ "terrain": [
+  {
+   "place": "gathol",
+   "want": "high",
+   "ref": "pg1153:385",
+   "why": "a mountain city"
+  },
+  {
+   "place": "kaol",
+   "want": "low",
+   "ref": "pg68:1918",
+   "why": "a sunken area of extreme tropical heat"
+  },
+  {
+   "place": "toonol",
+   "want": "low",
+   "ref": "pg69703:2402",
+   "why": "the Toonolian Marshes"
+  },
+  {
+   "place": "phundahl",
+   "want": "low",
+   "ref": "pg69703:2409",
+   "why": "the Toonolian Marshes"
+  },
+  {
+   "place": "kadabra",
+   "want": "low",
+   "ref": "pg68:3718",
+   "why": "a low depression near the pole"
+  }
+ ]
+}

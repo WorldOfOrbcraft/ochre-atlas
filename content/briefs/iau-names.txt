@@ -1,0 +1,118 @@
+iau-terra-cimmeria	Terra Cimmeria	terra
+iau-noachis-terra	Noachis Terra	terra
+iau-arabia-terra	Arabia Terra	terra
+iau-terra-sabaea	Terra Sabaea	terra
+iau-aonia-terra	Aonia Terra	terra
+iau-valles-marineris	Valles Marineris	vallis
+iau-terra-sirenum	Terra Sirenum	terra
+iau-utopia-planitia	Utopia Planitia	planitia
+iau-acidalia-planitia	Acidalia Planitia	planitia
+iau-promethei-terra	Promethei Terra	terra
+iau-elysium-planitia	Elysium Planitia	planitia
+iau-amazonis-planitia	Amazonis Planitia	planitia
+iau-margaritifer-terra	Margaritifer Terra	terra
+iau-sirenum-fossae	Sirenum Fossae	fossa
+iau-tyrrhena-terra	Tyrrhena Terra	terra
+iau-tantalus-fossae	Tantalus Fossae	fossa
+iau-hellas-planitia	Hellas Planitia	planitia
+iau-arcadia-planitia	Arcadia Planitia	planitia
+iau-tempe-fossae	Tempe Fossae	fossa
+iau-icaria-fossae	Icaria Fossae	fossa
+iau-alba-fossae	Alba Fossae	fossa
+iau-tharsis-montes	Tharsis Montes	mons
+iau-claritas-fossae	Claritas Fossae	fossa
+iau-vastitas-borealis	Vastitas Borealis	vastitas
+iau-tempe-terra	Tempe Terra	terra
+iau-daedalia-planum	Daedalia Planum	planum
+iau-mareotis-fossae	Mareotis Fossae	fossa
+iau-xanthe-terra	Xanthe Terra	terra
+iau-lunae-planum	Lunae Planum	planum
+iau-solis-planum	Solis Planum	planum
+iau-ares-vallis	Ares Vallis	vallis
+iau-tiu-valles	Tiu Valles	vallis
+iau-nepenthes-planum	Nepenthes Planum	planum
+iau-hesperia-planum	Hesperia Planum	planum
+iau-memnonia-fossae	Memnonia Fossae	fossa
+iau-kasei-valles	Kasei Valles	vallis
+iau-chryse-planitia	Chryse Planitia	planitia
+iau-maja-valles	Maja Valles	vallis
+iau-capri-chasma	Capri Chasma	chaos
+iau-planum-australe	Planum Australe	planum
+iau-argentea-planum	Argentea Planum	planum
+iau-phlegra-montes	Phlegra Montes	mons
+iau-eos-chasma	Eos Chasma	chaos
+iau-isidis-planitia	Isidis Planitia	planitia
+iau-syrtis-major-planum	Syrtis Major Planum	planum
+iau-marikh-vallis	Marikh Vallis	vallis
+iau-nereidum-montes	Nereidum Montes	mons
+iau-tartarus-montes	Tartarus Montes	mons
+iau-eridania-planitia	Eridania Planitia	planitia
+iau-meridiani-planum	Meridiani Planum	planum
+iau-reull-vallis	Reull Vallis	vallis
+iau-libya-montes	Libya Montes	mons
+iau-sisyphi-planum	Sisyphi Planum	planum
+iau-shalbatana-vallis	Shalbatana Vallis	vallis
+iau-parva-planum	Parva Planum	planum
+iau-mamers-valles	Mamers Valles	vallis
+iau-simud-valles	Simud Valles	vallis
+iau-hrad-vallis	Hrad Vallis	vallis
+iau-coprates-chasma	Coprates Chasma	chaos
+iau-amenthes-planum	Amenthes Planum	planum
+iau-charitum-montes	Charitum Montes	mons
+iau-ma-adim-vallis	Ma'adim Vallis	vallis
+iau-sinai-planum	Sinai Planum	planum
+iau-lucus-planum	Lucus Planum	planum
+iau-mangala-valles	Mangala Valles	vallis
+iau-argyre-planitia	Argyre Planitia	planitia
+iau-malea-planum	Malea Planum	planum
+iau-aeolis-planum	Aeolis Planum	planum
+iau-ius-chasma	Ius Chasma	chaos
+iau-promethei-planum	Promethei Planum	planum
+iau-erebus-montes	Erebus Montes	mons
+iau-candor-chasma	Candor Chasma	chaos
+iau-olympia-planum	Olympia Planum	planum
+iau-tithonium-chasma	Tithonium Chasma	chaos
+iau-thaumasia-planum	Thaumasia Planum	planum
+iau-dao-vallis	Dao Vallis	vallis
+iau-loire-valles	Loire Valles	vallis
+iau-granicus-valles	Granicus Valles	vallis
+iau-syria-planum	Syria Planum	planum
+iau-bosporos-planum	Bosporos Planum	planum
+iau-aurorae-chaos	Aurorae Chaos	chasma
+iau-hellespontus-montes	Hellespontus Montes	mons
+iau-ogygis-planum	Ogygis Planum	planum
+iau-cerberus-tholi	Cerberus Tholi	tholus
+iau-chryse-chaos	Chryse Chaos	chasma
+iau-olympus-mons	Olympus Mons	mons
+iau-hellas-chaos	Hellas Chaos	chasma
+iau-alba-mons	Alba Mons	mons
+iau-phison-patera	Phison Patera	patera
+iau-xanthe-montes	Xanthe Montes	mons
+iau-arsia-mons	Arsia Mons	mons
+iau-huygens	Huygens	crater
+iau-schiaparelli	Schiaparelli	crater
+iau-greeley	Greeley	crater
+iau-ascraeus-mons	Ascraeus Mons	mons
+iau-hadriacus-mons	Hadriacus Mons	mons
+iau-australe-montes	Australe Montes	mons
+iau-cassini	Cassini	crater
+iau-antoniadi	Antoniadi	crater
+iau-elysium-mons	Elysium Mons	mons
+iau-scandia-tholi	Scandia Tholi	tholus
+iau-echus-montes	Echus Montes	mons
+iau-orcus-patera	Orcus Patera	patera
+iau-thyles-montes	Thyles Montes	mons
+iau-geryon-montes	Geryon Montes	mons
+iau-pavonis-mons	Pavonis Mons	mons
+iau-coprates-montes	Coprates Montes	mons
+iau-cimmeria-tholi	Cimmeria Tholi	tholus
+iau-lowell	Lowell	crater
+iau-sinai-tholus	Sinai Tholus	tholus
+iau-hecates-tholus	Hecates Tholus	tholus
+iau-flammarion	Flammarion	crater
+iau-biblis-tholus	Biblis Tholus	tholus
+iau-albor-tholus	Albor Tholus	tholus
+iau-gale	Gale	crater
+iau-burroughs	Burroughs	crater
+iau-wells	Wells	crater
+iau-jezero	Jezero	crater
