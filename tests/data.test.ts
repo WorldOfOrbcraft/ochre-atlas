@@ -86,8 +86,10 @@ describe('delivered index', () => {
   })
 })
 
-test('vercel.json is generated from the Orbcraft routes', () => {
-  const run = Bun.spawnSync([process.execPath, 'scripts/vercel-config.ts', '--check'])
+test('vercel.json is the one site.config.mjs generates (orbcraft-site vercel)', () => {
+  const site = require.resolve('@dajiaohuang/orbcraft/package.json').replace(/package\.json$/, 'scripts/site.mjs')
+  const run = Bun.spawnSync([process.execPath, site, 'vercel', '--check'], { stdout: 'pipe', stderr: 'pipe' })
+  expect(run.stderr.toString()).toBe('')
   expect(run.exitCode).toBe(0)
 })
 
