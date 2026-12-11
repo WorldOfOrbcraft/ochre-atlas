@@ -4,8 +4,10 @@
 // choice of that meridian.
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { fitZoom, matchZoom, normalizeCamera, registerProjection, visiblePointProjector, invertPoint, type Camera, type ProjectionId } from '@dajiaohuang/orbcraft'
-import { mountMapView, mapPath, prepareMapCanvas, placeMapLabels, type MapViewFrame } from '@dajiaohuang/orbcraft/view'
-import { drawRegions, pickRegion } from '@dajiaohuang/orbcraft/overlays'
+import { mapPath, prepareMapCanvas, placeMapLabels } from '@dajiaohuang/orbcraft/view'
+import { defaultGestures, doubleTapZoom, mapCameras, mountCameraView, tapPick, type CameraViewFrame } from '@dajiaohuang/orbcraft/view/interact'
+import { drawRegions } from '@dajiaohuang/orbcraft/overlays'
+import { pathPicker, pickFirst, pointPicker, type Picker } from '@dajiaohuang/orbcraft/overlays/pick'
 import { graticule } from '@dajiaohuang/orbcraft/guides'
 import type { Region, RegionLayer } from '@dajiaohuang/orbcraft/content'
 import { t, tr, useLang, type Lang } from '../i18n'
@@ -42,7 +44,9 @@ const REGION_FILL: Record<string, string> = {
   nation: 'rgba(240,190,80,0.20)', horde: 'rgba(130,200,110,0.20)', polar: 'rgba(170,210,255,0.22)', wild: 'rgba(200,120,200,0.16)', marsh: 'rgba(80,190,160,0.22)',
 }
 
-interface Drawn { id: string; x: number; y: number; r: number }
+interface Drawn { id: string; x: number; y: number; radius: number }
+/** Set once the map has drawn relief and places (smoke test, orbcraft-phone-perf --mark map-drawn). */
+let drawnMarked = false
 
 export default function MapPage({ focus }: { focus: string | null }) {
   const l = useLang()
@@ -59,13 +63,13 @@ export default function MapPage({ focus }: { focus: string | null }) {
 
   const state = useRef({ camera: { longitude: -60, latitude: 10, zoom: 0.6 } as Camera, projection, layers, index, relief, regions, selected, lang: l, hovered: null as string | null })
   Object.assign(state.current, { projection, layers, index, relief, regions, selected, lang: l })
-  const view = useRef<ReturnType<typeof mountMapView> | null>(null)
+  const view = useRef<ReturnType<typeof mountCameraView> | null>(null)
   const drawn = useRef<{ points: Drawn[]; regions: { region: Region; path: Path2D }[] }>({ points: [], regions: [] })
-  const lastFrame = useRef<MapViewFrame | null>(null)
+  const lastFrame = useRef<CameraViewFrame | null>(null)
   const reliefCache = useRef<{ key: string; bitmap: HTMLCanvasElement } | null>(null)
   const reliefFine = useRef<{ key: string; bitmap: HTMLCanvasElement } | null>(null)
   const reliefJob = useRef<AbortController | null>(null)
-  const view_ = useRef<ReturnType<typeof mountMapView> | null>(null)
+  const mapView = view // the relief's frame key below is also called view
 
   useEffect(() => {
     loadIndex().then(setIndex, e => setError(String(e)))
@@ -81,7 +85,7 @@ export default function MapPage({ focus }: { focus: string | null }) {
       const viewport = view.current?.measure().viewport
       const zoom = viewport ? fitZoom(state.current.projection, viewport, 24) + 1 : 1.5
       state.current.camera = normalizeCamera({ longitude: entry.point[0], latitude: entry.point[1], zoom: Math.max(state.current.camera.zoom, zoom) }, state.current.projection, LIMITS)
-      view.current?.setCamera(state.current.camera)
+      view.current?.controller.jumpTo(state.current.camera)
     }
     setSelected(focus)
   }, [index, focus])
@@ -89,17 +93,22 @@ export default function MapPage({ focus }: { focus: string | null }) {
   useEffect(() => {
     const el = host.current, cv = canvas.current
     if (!el || !cv) return
-    const v = mountMapView(el, {
-      getState: () => ({ camera: state.current.camera, projection: state.current.projection, zoomLimits: LIMITS, refineDelayMs: 140 }),
+    const surface: HTMLCanvasElement = cv
+    // Drag, pinch, wheel and keys (Home: the whole globe), a double tap zooms in, a tap picks; a drag flings.
+    const home = () => normalizeCamera({ ...state.current.camera, zoom: fitZoom(state.current.projection, v.measure().viewport, 24) }, state.current.projection, LIMITS)
+    const v = mountCameraView(el, {
+      model: mapCameras(state.current.projection), camera: state.current.camera, limits: LIMITS,
+      gestures: [...defaultGestures({ wheel: { settleMs: 140 }, keys: { home, settleMs: 140 } }), doubleTapZoom(), tapPick({ onPick, onHover })],
       render: frame => render(cv, frame),
       onCameraChange: camera => { state.current.camera = camera },
-      onPick: pixel => {
+    })
+    function onPick(pixel: [number, number]) {
         const id = pick(pixel)
         setSelected(id)
         const url = id ? `/?focus=${encodeURIComponent(id)}` : '/'
         history.replaceState(null, '', url + (location.search.includes('lang=') ? '' : ''))
-      },
-      onHover: pixel => {
+    }
+    function onHover(pixel: [number, number] | null) {
         if (!pixel) { setReadout(null); return }
         const p = lastFrame.current?.projection
         if (!p) return
@@ -107,16 +116,14 @@ export default function MapPage({ focus }: { focus: string | null }) {
         setReadout(ll ? [ll[0], ll[1]] : null)
         const id = pick(pixel)
         if (id !== state.current.hovered) { state.current.hovered = id; v.invalidate() }
-        cv.style.cursor = id ? 'pointer' : 'grab'
-      },
-    })
+        surface.style.cursor = id ? 'pointer' : 'grab'
+    }
     view.current = v
-    view_.current = v
     // Start with the whole globe in view, unless an entry asked for a closer look.
     if (!focus) {
       const { viewport } = v.measure()
       state.current.camera = normalizeCamera({ ...state.current.camera, zoom: fitZoom('orthographic', viewport, 24) }, 'orthographic', LIMITS)
-      v.setCamera(state.current.camera)
+      v.controller.jumpTo(state.current.camera)
     }
     return () => { v.dispose(); view.current = null }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -124,25 +131,17 @@ export default function MapPage({ focus }: { focus: string | null }) {
 
   useEffect(() => { view.current?.invalidate() }, [projection, layers, index, relief, regions, selected, l])
 
-  function pick([x, y]: [number, number]): string | null {
-    let best: Drawn | null = null, bestD = 14
-    for (const p of drawn.current.points) {
-      const d = Math.hypot(p.x - x, p.y - y) - p.r
-      if (d < bestD) { bestD = d; best = p }
-    }
-    if (best) return best.id
+  // Places first (within 14 CSS px of their dot), then the realm under the pixel.
+  function pick(pixel: [number, number]): string | null {
     const ctx = canvas.current?.getContext('2d')
-    if (ctx && state.current.layers.regions) {
-      const dpr = ctx.getTransform().a
-      ctx.save(); ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
-      const region = pickRegion(ctx, drawn.current.regions, [x, y])
-      ctx.restore()
-      if (region?.ref) return region.ref
-    }
-    return null
+    const pickers: Picker<Drawn | { region: Region; path: Path2D }>[] = [pointPicker(drawn.current.points)]
+    if (ctx) pickers.push(pathPicker(ctx, drawn.current.regions))
+    const hit = pickFirst(pickers, pixel, 14)
+    if (!hit) return null
+    return 'id' in hit.item ? hit.item.id : hit.item.region.ref ?? null
   }
 
-  function render(cv: HTMLCanvasElement, frame: MapViewFrame) {
+  function render(cv: HTMLCanvasElement, frame: CameraViewFrame) {
     const s = state.current
     lastFrame.current = frame
     const ctx = prepareMapCanvas(cv, frame)
@@ -179,7 +178,7 @@ export default function MapPage({ focus }: { focus: string | null }) {
             if (!rgba || job.signal.aborted) return
             reliefFine.current = { key: view, bitmap: toBitmap(reliefFine.current?.bitmap, rgba, fw, fh) }
             reliefJob.current = null
-            view_.current?.invalidate()
+            mapView.current?.invalidate()
           })
         }
       }
@@ -235,12 +234,12 @@ export default function MapPage({ focus }: { focus: string | null }) {
         if (e.basis === 'stated') { ctx.fillStyle = COLORS.city; ctx.fill() }
         else { ctx.fillStyle = 'rgba(20,10,8,0.6)'; ctx.fill(); if (e.basis === 'assumed') ctx.setLineDash([2, 2]); ctx.strokeStyle = COLORS.city; ctx.lineWidth = 1.6; ctx.stroke(); ctx.setLineDash([]) }
         if (on) { ctx.beginPath(); ctx.arc(x, y, r + 3, 0, Math.PI * 2); ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.2; ctx.stroke() }
-        points.push({ id: e.id, x, y, r })
+        points.push({ id: e.id, x, y, radius: r })
       } else {
         const r = on ? 4 : 2.5
         ctx.beginPath(); ctx.moveTo(x - r, y); ctx.lineTo(x + r, y); ctx.moveTo(x, y - r); ctx.lineTo(x, y + r)
         ctx.strokeStyle = COLORS.iau; ctx.lineWidth = 1.3; ctx.stroke()
-        points.push({ id: e.id, x, y, r })
+        points.push({ id: e.id, x, y, radius: r })
       }
       if (!minor || on) {
         const text = tr(e.name, s.lang)
@@ -257,6 +256,7 @@ export default function MapPage({ focus }: { focus: string | null }) {
       ctx.fillStyle = label.kind === 'city' ? COLORS.label : COLORS.iau
       ctx.fillText(label.text, label.x, label.y + 11)
     }
+    if (!drawnMarked && s.relief && s.index && (!s.layers.authored || !s.layers.regions || s.regions)) { drawnMarked = true; performance.mark('map-drawn') }
   }
 
   async function changeProjection(next: ProjectionId) {
@@ -267,7 +267,7 @@ export default function MapPage({ focus }: { focus: string | null }) {
     if (next === 'azimuthal-equidistant') camera = { longitude: c.longitude, latitude: c.latitude >= 0 ? 90 : -90, zoom: 0.2 }
     state.current.camera = normalizeCamera(camera, next, LIMITS)
     state.current.projection = next
-    view.current?.setCamera(state.current.camera)
+    view.current?.controller.setModel(mapCameras(next), state.current.camera, LIMITS)
     setProjection(next)
   }
 
