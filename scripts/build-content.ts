@@ -7,15 +7,37 @@
 // gzip) and public/data/ochre-atlas.pack.json (the whole atlas as an orbcraft.content/v1 pack, for download).
 // Every output is checked: the pack with validateContentPack and auditContentPack, the realms with the record codec's
 // round trip. --check builds in memory and fails when a committed output differs.
+// In the pack, how each place and realm was placed is an Orbcraft `Placement` (basis stated / derived / assumed, the
+// last two this site's bases, registered below) and each citation of a novel is a `ClaimLink.locator` of the kind
+// `gutenberg` (line of the Project Gutenberg plain text); the registry composes `modelProfile`, which checks both.
 import { existsSync, readFileSync, readdirSync, rmSync, writeFileSync, mkdirSync } from 'node:fs'
 import { gzipSync } from 'node:zlib'
 import {
-  CONTENT_PACK_FORMAT, auditContentPack, decodeRecordLayers, encodeRecordLayers, refineRegionLayer, validateContentPack,
-  type Claim, type ContentEntity, type ContentPack, type Region, type RegionLayer, type SourceRecord,
+  CONTENT_PACK_FORMAT, auditContentPack, coreProfile, createRegistry, decodeRecordLayers, encodeRecordLayers, refineRegionLayer,
+  validateContentPack, type CitationLocator, type Claim, type ContentEntity, type ContentPack, type ContentProfile, type Region,
+  type RegionLayer, type SourceRecord,
 } from '@dajiaohuang/orbcraft/content'
+import { modelProfile } from '@dajiaohuang/orbcraft/content/model'
+import { initialBearing, sphereDestination } from '@dajiaohuang/orbcraft/geodesy'
 import type { AtlasIndex, Basis, Canal, Entry, EntryFile, Fact, IndexEntry } from '../src/content/types'
 
 const check = process.argv.includes('--check')
+
+// This site's vocabulary on top of Orbcraft's: two placement bases and a locator for a line of a Gutenberg text.
+const ochreProfile: ContentProfile = {
+  id: 'ochre-atlas', label: { en: 'Ochre Atlas', zh: '赭色图集' },
+  placementBases: [
+    { id: 'derived', label: { en: 'Derived from the novels', zh: '由原著推得' }, nature: 'editorial', rank: 2 },
+    { id: 'assumed', label: { en: 'Assumed by this site', zh: '本站假定' }, nature: 'illustrative', rank: 3 },
+  ],
+  locatorKinds: [{
+    id: 'gutenberg', label: { en: 'Project Gutenberg plain text', zh: '古登堡计划纯文本' }, required: ['line'],
+    format: (l, lang) => (lang === 'zh' ? `第 ${l.extra?.line} 行` : `line ${l.extra?.line}`),
+  }],
+}
+// Open: the entity and relation types are the site's own (city, thoat, …); the model's fields are checked strictly.
+const registry = createRegistry([coreProfile, modelProfile, ochreProfile], { open: true })
+const line = (n: number | string): CitationLocator => ({ kind: 'gutenberg', extra: { line: String(n) }, checked: true })
 const read = <T>(path: string): T => JSON.parse(readFileSync(path, 'utf8')) as T
 type L = { en: string; zh?: string }
 
@@ -40,18 +62,13 @@ const wrap = (x: number) => ((((x + 180) % 360) + 360) % 360) - 180
 const toIau = (lat: number, lonHorz: number): [number, number] => [Math.round(wrap(lonHorz + H) * 1e4) / 1e4, Math.round(lat * 1e4) / 1e4]
 
 // --- geometry of the realms (illustrative) ----------------------------------------------------------------------
-const R = Math.PI / 180
-function destination([lon, lat]: [number, number], bearingDeg: number, deg: number): [number, number] {
-  const p1 = lat * R, l1 = lon * R, b = bearingDeg * R, d = deg * R
-  const p2 = Math.asin(Math.sin(p1) * Math.cos(d) + Math.cos(p1) * Math.sin(d) * Math.cos(b))
-  const l2 = l1 + Math.atan2(Math.sin(b) * Math.sin(d) * Math.cos(p1), Math.cos(d) - Math.sin(p1) * Math.sin(p2))
-  return [wrap(l2 / R), p2 / R]
+// Distances in degrees of arc: on the unit sphere in degrees, a distance of `deg` is `deg` along a great circle.
+const DEG = 180 / Math.PI
+const destination = (from: [number, number], bearingDeg: number, deg: number): [number, number] => {
+  const [lon, lat] = sphereDestination(from, bearingDeg, deg, DEG)
+  return [wrap(lon), lat]
 }
-function bearingOf([lon1, lat1]: [number, number], [lon2, lat2]: [number, number]) {
-  const y = Math.sin((lon2 - lon1) * R) * Math.cos(lat2 * R)
-  const x = Math.cos(lat1 * R) * Math.sin(lat2 * R) - Math.sin(lat1 * R) * Math.cos(lat2 * R) * Math.cos((lon2 - lon1) * R)
-  return Math.atan2(y, x) / R
-}
+const bearingOf = initialBearing
 function hash(s: string) { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h >>> 0 }
 /** A coarse irregular outline (12 vertices, radius 0.8–1.15 ×) round a centre; refinement adds the detail. */
 function blob(id: string, centre: [number, number], radius: number): [number, number][] {
@@ -98,6 +115,7 @@ const regions: Region[] = realms.realms.map(realm => {
     id: `realm-${realm.id}`, ref: realm.id, name: { en: written.get(realm.id)?.name.en ?? realm.id, zh: written.get(realm.id)?.name.zh },
     kind: 'land', geometry: { type: 'Polygon', coordinates: [close(ring)] },
     attributes: { kind: realm.kind, basis: realm.basis }, claims: [`claim-realm-${realm.id}`],
+    placement: { basis: realm.basis, claims: [`claim-realm-${realm.id}`] },
   }
 })
 const source: RegionLayer = { id: 'realms-source', title: { en: 'Realms of the novels (outline)', zh: '小说中的国度（轮廓）' }, regions, claims: ['claim-realms'] }
@@ -133,7 +151,7 @@ for (const e of entities) {
   const facts: Fact[] = e.facts.map((f, k) => {
     if (!bookIds.has(f.book)) throw Error(`${e.id}: unknown book ${f.book}`)
     const id = `claim-${e.id}-${k + 1}`
-    claims.push({ id, subject: `ochre:${e.type}:${e.id}`, statement: { en: f.text, zh: w.facts_zh?.[k] }, nature: 'editorial', confidence: 'high', links: [{ sourceId: f.book, relation: 'supports', pages: `line ${f.line}`, quote: f.quote }] })
+    claims.push({ id, subject: `ochre:${e.type}:${e.id}`, statement: { en: f.text, zh: w.facts_zh?.[k] }, nature: 'editorial', confidence: 'high', links: [{ sourceId: f.book, relation: 'supports', locator: line(f.line), quote: f.quote }] })
     return { text: { en: f.text, zh: w.facts_zh?.[k] }, nature: 'editorial', source: f.book, line: f.line, quote: f.quote }
   })
   const p = placed.places[e.id]
@@ -158,7 +176,8 @@ for (const e of entities) {
   })
   packEntities.push({
     id: e.id, ref: `ochre:${e.type}:${e.id}`, type: e.type, name: w.name, summary: w.summary, body: w.body,
-    attributes: { books: e.books.join(' '), ...(p ? { longitude: p.iau[0], latitude: p.iau[1], basis: p.basis } : {}) },
+    attributes: { books: e.books.join(' ') },
+    ...(p ? { places: [{ kind: 'place' as const, position: p.iau, placement: { basis: p.basis, note: placement!.derivation, claims: [`claim-place-${e.id}`] } }] } : {}),
     claims: [...facts.map((_, k) => `claim-${e.id}-${k + 1}`), ...(p ? [`claim-place-${e.id}`] : [])],
   })
 }
@@ -193,7 +212,7 @@ for (const b of books) {
   packEntities.push({ id: `book-${b.id}`, ref: `ochre:book:${b.id}`, type: 'book', name: { en: b.title, zh: b.zh }, summary, claims: [`claim-book-${b.id}`] })
 }
 claims.push({ id: 'claim-realms', subject: 'ochre:body:mars', statement: { en: 'Realm outlines are the site’s illustration; only Gathol’s extent is stated in the novels.', zh: '国度轮廓为本站示意；原著只明确给出加索尔的范围。' }, nature: 'illustrative', confidence: 'low', links: [{ sourceId: 'ochre-placement', relation: 'supports' }] })
-for (const r of realms.realms) claims.push({ id: `claim-realm-${r.id}`, subject: `ochre:${typeOf.get(r.id) ?? 'region'}:${r.id}`, statement: { en: `Outline of ${r.id}: ${r.basis}${r.why ? ` (${r.why})` : ''}.`, zh: `${written.get(r.id)?.name.zh ?? r.id} 的轮廓：${r.basis === 'stated' ? '原著给出' : r.basis === 'derived' ? '由原著推得' : '本站假定'}。` }, nature: 'illustrative', confidence: r.basis === 'stated' ? 'high' : 'low', links: r.ref ? [{ sourceId: r.ref.split(':')[0]!, relation: 'supports', pages: `line ${r.ref.split(':')[1]}` }] : [{ sourceId: 'ochre-placement', relation: 'supports' }] })
+for (const r of realms.realms) claims.push({ id: `claim-realm-${r.id}`, subject: `ochre:${typeOf.get(r.id) ?? 'region'}:${r.id}`, statement: { en: `Outline of ${r.id}: ${r.basis}${r.why ? ` (${r.why})` : ''}.`, zh: `${written.get(r.id)?.name.zh ?? r.id} 的轮廓：${r.basis === 'stated' ? '原著给出' : r.basis === 'derived' ? '由原著推得' : '本站假定'}。` }, nature: 'illustrative', confidence: r.basis === 'stated' ? 'high' : 'low', links: r.ref ? [{ sourceId: r.ref.split(':')[0]!, relation: 'supports', locator: line(r.ref.split(':')[1]!) }] : [{ sourceId: 'ochre-placement', relation: 'supports' }] })
 
 claims.push({ id: 'claim-site-links', subject: 'ochre:body:mars', statement: { en: 'Links between entries: one entry’s text mentions the other (site text written from the cited facts).', zh: '条目之间的链接：一个条目的正文提到另一个（本站依据所引事实撰写的文字）。' }, nature: 'editorial', confidence: 'medium', links: [{ sourceId: 'ochre-text', relation: 'supports' }] })
 // The planet itself: radius and relief (scientific).
@@ -217,9 +236,9 @@ const pack: ContentPack = {
   sources, claims, entities: packEntities, regionLayers: [layer],
   relations: Object.values(delivered).flatMap(d => d.related.filter(r => typeOf.has(r) && typeOf.has(d.id)).map(r => ({ id: `rel-${d.id}--${r}`, type: 'mentions', from: `ochre:${typeOf.get(d.id)}:${d.id}`, to: `ochre:${typeOf.get(r)}:${r}`, claims: ['claim-site-links'] }))),
 }
-const problems = validateContentPack(pack, { topology: false })
+const problems = validateContentPack(pack, { topology: false, registry })
 if (problems.length) { console.error(problems.slice(0, 20)); throw Error(`content pack: ${problems.length} problems`) }
-const audit = auditContentPack(pack)
+const audit = auditContentPack(pack, { registry })
 
 const atlas: AtlasIndex = { horzLon: H, entries: index, canals }
 const byId = new Map(index.map(e => [e.id, e]))
