@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 import { t, useLang } from '../i18n'
 import { BOOK_PG, BOOK_TITLES } from '../content/labels'
 
-const REPO = 'https://github.com/WorldOfOrbcraft/barsoom-atlas'
+const REPO = 'https://github.com/WorldOfOrbcraft/ochre-atlas'
 
 export default function AboutPage() {
   const l = useLang()

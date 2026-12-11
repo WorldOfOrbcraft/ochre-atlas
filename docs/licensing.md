@@ -3,9 +3,13 @@
 Checked 2026-12-11. Conclusion: **public repository allowed.** The site uses only novels first published in the US
 before 1931, which are in the US public domain by term, regardless of renewal. It uses public-domain NASA/USGS data
 and no images, logos, typefaces or designs from any publisher, film, comic or game. The site's name avoids the
-trademarks of Edgar Rice Burroughs, Inc. **Open point for the owner:** the repository name `barsoom-atlas` contains a
-mark the company has filed (see §2). It is not shown to readers, but a deployment URL should not use it
-(`ochre-atlas` is suggested).
+trademarks of Edgar Rice Burroughs, Inc.
+
+**Rename (2026-12-11).** The repository was originally called `barsoom-atlas`; because BARSOOM is a mark the company has
+filed (see §2), it was renamed to `ochre-atlas` (GitHub `WorldOfOrbcraft/ochre-atlas`) and every reference to the old name
+in the repository and in the generated content pack was replaced. The word "Barsoom" still appears inside entry text only
+as the novels' own name for Mars, quoted or paraphrased from the public-domain books; it is not used as a repository,
+site or deployment name.
 
 ## 1. Copyright: which novels
 
