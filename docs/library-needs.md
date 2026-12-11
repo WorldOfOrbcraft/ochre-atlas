@@ -49,3 +49,12 @@ Behaviour changes checked: `sphereLength` closing edge (unused), `featurePaths` 
 
 - Pixel comparison and phone measurements after the realm fix were stopped by the coordinator (machine load: headless
   pages crashed in both the old and the new build). The last full set is in docs/performance.md.
+
+## After the 0.20.0 upgrade (2026-12-12)
+
+Needs 1–3 above are met by 0.19/0.20: the `LabelProjection` cast is gone, `scripts/size.ts` is `orbcraft-site size`
+(`firstScreen` in site.config.mjs) and `scripts/perf.ts` is `orbcraft-phone-perf --site`. Graticule labels now use
+0.19's `convergence`/`limb` defaults (fewer candidates near the pole convergence and the limb; kept as more correct).
+Still open: 4 (a check for regions painted as their complement), 5 (joint placement of many points on a sphere),
+6 (meridian labels at the rim only on polar azimuthal views). The gzip `.bin` files stay (`readMaybeGzip` already
+reads them; `storeCompressed`/`fetchBytes` would only move the gzip step into the build).

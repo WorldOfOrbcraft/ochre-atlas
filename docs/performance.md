@@ -11,7 +11,7 @@ Measured 2026-12-11:
 | `/entries/helium` | 100 | 1.3 s | 1.6 s | 0 ms | 0 | 69 KB |
 | `/search` | 99 | 1.5 s | 1.6 s | 0 ms | 0 | 95 KB |
 
-First-screen JS (`bun scripts/size.ts`, index.html plus the map chunk, Brotli 11): about 91 KB of 160 KB.
+First-screen JS (`bun run size`, i.e. `orbcraft-site size`: index.html plus the map chunk, Brotli 11): about 91 KB of 160 KB.
 
 What it took:
 - The MOLA grid is decoded and hillshaded in a Worker (`src/map/relief.worker.ts`); the main thread gets transferred

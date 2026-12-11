@@ -9,7 +9,7 @@ import { defaultGestures, doubleTapZoom, mapCameras, mountCameraView, tapPick, t
 import { drawRegions } from '@dajiaohuang/orbcraft/overlays'
 import { pathPicker, pickFirst, pointPicker, type Picker } from '@dajiaohuang/orbcraft/overlays/pick'
 import { graticule } from '@dajiaohuang/orbcraft/guides'
-import { graticuleLabelRequests, layoutLabels, regionLabelAnchors, regionLabelCandidates, type GraticuleLabelData, type LabelProjection, type LabelRequest, type RegionLabelAnchor } from '@dajiaohuang/orbcraft/labels'
+import { graticuleLabelRequests, layoutLabels, regionLabelAnchors, regionLabelCandidates, type GraticuleLabelData, type LabelRequest, type RegionLabelAnchor } from '@dajiaohuang/orbcraft/labels'
 import type { Region, RegionLayer } from '@dajiaohuang/orbcraft/content'
 import { isSeamStep } from '@dajiaohuang/orbcraft/content/antimeridian'
 import { t, tr, useLang, type Lang } from '../i18n'
@@ -282,8 +282,6 @@ export default function MapPage({ focus }: { focus: string | null }) {
     // Selected and hovered first, then the order of rank.
     labels.sort((a, b) => Number(b.id === s.selected || b.id === s.hovered) - Number(a.id === s.selected || a.id === s.hovered))
     const requests: LabelRequest<MapLabel>[] = labels.map(placeRequest)
-    // A d3 projection is a LabelProjection; 0.17.0's type does not say so yet (orbcraft #116, next).
-    const labelProj = proj as unknown as LabelProjection
     if (s.layers.authored && s.layers.regions && s.regions) {
       const anchors = realmAnchors(s.regions)
       ctx.font = REALM_FONT
@@ -292,12 +290,12 @@ export default function MapPage({ focus }: { focus: string | null }) {
       for (const region of s.regions.regions) {
         const text = tr(region.name ?? { en: region.id }, s.lang), w = ctx.measureText(text).width + 4
         if (named.has(text)) continue
-        requests.push({ kind: 'region', width: w, height: 14, candidates: regionLabelCandidates(anchors.get(region.id) ?? [], labelProj, w, 14, { minSize: 24, overflow: 0.02 }), data: { realm: text } })
+        requests.push({ kind: 'region', width: w, height: 14, candidates: regionLabelCandidates(anchors.get(region.id) ?? [], proj, w, 14, { minSize: 24, overflow: 0.02 }), data: { realm: text } })
       }
     }
     if (s.layers.grid) {
       ctx.font = GRID_FONT
-      for (const r of graticuleLabelRequests(GRID, labelProj, { measure: text => [ctx.measureText(text).width + 4, 13], extent: [[0, 0], [width, height - 34]], kind: 'graticule' })) requests.push({ ...r, data: { grid: r.data! } })
+      for (const r of graticuleLabelRequests(GRID, proj, { measure: text => [ctx.measureText(text).width + 4, 13], extent: [[0, 0], [width, height - 34]], kind: 'graticule' })) requests.push({ ...r, data: { grid: r.data! } })
     }
     ctx.lineWidth = 3; ctx.strokeStyle = COLORS.halo; ctx.lineJoin = 'round'
     for (const label of layoutLabels(requests, { width, height, padding: 2, gap: 4, keepOut: [[0, height - 34, 420, height]], order: LABEL_ORDER })) {
