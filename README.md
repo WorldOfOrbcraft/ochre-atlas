@@ -13,15 +13,17 @@ Burroughs" are that company's trademarks and are used here only to describe the 
 - **Illustrative**: where the novels' places sit on the real planet, worked out from the novels' own coordinates
   (karads from the meridian of Horz), distances and bearings ([docs/data-provenance.md](docs/data-provenance.md)).
 
-Built on [Orbcraft](https://github.com/WorldOfOrbcraft/orbcraft) 0.15.9 (vendored tarball).
+Built on [Orbcraft](https://github.com/WorldOfOrbcraft/orbcraft) 0.17.0 (vendored tarball).
 
 ```sh
 bun install
 bun run dev             # local development
-bun run check           # typecheck, content checks, unit tests
-bun run build           # production build; bun scripts/size.ts for the first-screen budget
-bun scripts/smoke.ts    # focused interaction tests in Chrome against dist/
-bun scripts/lighthouse.ts / /entries/helium   # mobile Lighthouse, one browser at a time
+bun run check           # typecheck, content checks, unit tests, .vercelignore and licensing checks
+bun run build:vercel    # production build, Brotli-precompressed as deployed; bun run size for the first-screen budget
+bun run site:check      # orbcraft-site check: vercel.json against the build, .vercelignore, licensing
+bun run smoke           # orbcraft-site smoke: focused interaction tests in Chrome against dist/ (site.config.mjs)
+bun run perf            # phone measurement (Orbcraft ./perf, mobile preset) of dist/ served by vercel.json
+bun run vercel          # rewrite vercel.json from site.config.mjs (Orbcraft site kit)
 ```
 
 Rebuilding the data needs the source snapshots in `.local/sources` (Project Gutenberg texts, MOLA MEGDR

@@ -1,0 +1,72 @@
+// The site kit's configuration (orbcraft 0.17.0, @dajiaohuang/orbcraft/site): `orbcraft-site vercel` writes
+// vercel.json from it, `precompress` Brotli-compresses /assets with the extensions vercel.json routes, `check` lints
+// vercel.json against the build, .vercelignore and docs/licensing.md, `serve` serves dist/ as vercel.json says, and
+// `smoke` runs the focused interaction tests below in headless Chrome (screens in .local/screens).
+//
+// The MOLA grid and the realms (.bin) are stored gzipped by the build scripts and inflated by the page, so .bin stays
+// out of the precompressed extensions (Brotli would gain nothing and the page reads the gzip itself).
+import { defineSite, PRECOMPRESS_EXTENSIONS } from '@dajiaohuang/orbcraft/site'
+
+/** Distinct colours of the map canvas, sampled as the old smoke test did. */
+const colours = page => page.evaluate(() => {
+  const c = document.querySelector('canvas')
+  const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data
+  const seen = new Set()
+  for (let i = 0; i < d.length; i += 4 * 97) seen.add((d[i] >> 3) << 10 | (d[i + 1] >> 3) << 5 | d[i + 2] >> 3)
+  return seen.size
+})
+const expect = (pass, message) => { if (!pass) throw Error(message) }
+
+export default defineSite({
+  routes: ['/', '/entries', '/entries/helium', '/search', '/about'],
+  vercel: { buildCommand: 'bun run build:vercel', extensions: PRECOMPRESS_EXTENSIONS, spa: ['/entries', '/entries/:id', '/search', '/about'] },
+  smoke: {
+    screenshots: '.local/screens',
+    routes: [
+      {
+        // The map paints relief and places; dragging turns the globe without errors.
+        path: '/?lang=en', name: 'globe', mark: 'map-drawn', canvas: { minColours: 200 },
+        act: async page => {
+          const box = await page.locator('canvas').boundingBox()
+          await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2)
+          await page.mouse.down()
+          await page.mouse.move(box.x + box.width / 2 + 120, box.y + box.height / 2 + 30, { steps: 8 })
+          await page.mouse.up()
+        },
+      },
+      {
+        // Every projection paints; the language switch works.
+        path: '/?lang=en', name: 'projections', mark: 'map-drawn', viewports: ['desktop'],
+        act: async page => {
+          for (const id of ['equirectangular', 'mollweide', 'azimuthal-equidistant', 'equal-earth']) {
+            await page.selectOption('.map-controls select', id)
+            await page.waitForTimeout(1000)
+            expect(await colours(page) > 100, `projection ${id} looks blank`)
+          }
+          await page.click('.lang')
+          expect((await page.textContent('.bar nav'))?.includes('地图'), 'language did not switch to Chinese')
+        },
+      },
+      {
+        // ?focus centres Helium and opens its panel; closed, a tap on the place opens it again; its link opens the
+        // entry with its evidence.
+        path: '/?focus=helium&lang=en', name: 'focus-helium', selector: '.panel h2', text: 'Helium', mark: 'map-drawn', viewports: ['desktop'],
+        act: async page => {
+          await page.click('.panel .close')
+          const box = await page.locator('canvas').boundingBox()
+          await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2)
+          await page.waitForSelector('.panel h2', { timeout: 5000 })
+          expect((await page.textContent('.panel h2'))?.includes('Helium'), 'a tap on Helium did not open its panel')
+          await page.click('.panel a')
+          await page.waitForSelector('.entry h1')
+          expect((await page.textContent('.entry h1'))?.includes('Helium'), 'panel link did not open the entry')
+          expect(await page.locator('.facts li').count() > 2, 'entry lists too few facts')
+        },
+      },
+      { path: '/search?q=thoat&lang=en', name: 'search-en', selector: '.cards li', text: 'Thoat' },
+      { path: `/search?q=${encodeURIComponent('赫利厄姆')}&lang=zh`, name: 'search-zh', selector: '.cards li', text: '赫利厄姆' },
+      // The about page names its sources; every page carries the disclaimer.
+      { path: '/about?lang=en', name: 'about', text: ['MOLA', 'Gazetteer', 'not affiliated'] },
+    ],
+  },
+})
