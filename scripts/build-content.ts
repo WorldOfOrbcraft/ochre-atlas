@@ -211,7 +211,7 @@ const canals: Canal[] = realms.canals.filter(c => placed.places[c.from] && place
 })
 
 const pack: ContentPack = {
-  format: CONTENT_PACK_FORMAT, id: 'ochre-atlas', version: '0.1.0', producer: 'barsoom-atlas scripts/build-content.ts', generatedAt: '2026-12-11T00:00:00Z',
+  format: CONTENT_PACK_FORMAT, id: 'ochre-atlas', version: '0.1.0', producer: 'ochre-atlas scripts/build-content.ts', generatedAt: '2026-12-11T00:00:00Z',
   license: 'Site text and placements CC BY 4.0; novels public domain in the USA; NASA/USGS/IAU data public domain',
   title: { en: 'Ochre Atlas: the Mars novels of 1912–1930', zh: '赭色图集：1912–1930 年的火星小说' },
   sources, claims, entities: packEntities, regionLayers: [layer],

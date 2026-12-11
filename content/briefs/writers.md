@@ -1,6 +1,6 @@
 # Writing brief: bilingual entries (Haiku writers)
 
-Source of truth: D:\repo\barsoom-atlas\content\entities.json — an array of entities, each with id, type, name, names,
+Source of truth: D:\repo\ochre-atlas\content\entities.json — an array of entities, each with id, type, name, names,
 books and facts. Every fact has: text (a paraphrase), book (pg62 …), line, and a verbatim quote from the
 public-domain novel. Book ids: pg62 A Princess of Mars (1912); pg64 The Gods of Mars (1913); pg68 The Warlord of Mars
 (1913–14); pg72 Thuvia, Maid of Mars (1916); pg1153 The Chessmen of Mars (1922); pg69703 The Master Mind of Mars

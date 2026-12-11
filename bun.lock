@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "barsoom-atlas",
+      "name": "ochre-atlas",
       "dependencies": {
         "@dajiaohuang/orbcraft": "file:vendor/dajiaohuang-orbcraft-0.15.9.tgz",
         "react": "^19.3.1",
