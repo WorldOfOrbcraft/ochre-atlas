@@ -26,3 +26,19 @@ What it took:
 
 Remaining long tasks on `/`: two in the MapPage chunk (about 160 ms and 85 ms, label placement and the first vector
 draw).
+
+## Orbcraft 0.17.0 (2026-12-11)
+
+- First-screen JS (`bun run size`): 91.1 KB (0.15.9) → 91.4 (upgrade) → 93.8 (camera view and pickers) → 98.3 KB
+  Brotli (labels); budget 160 KB. Build output 2,073 → 2,141 KB, 373 files. Precompressed /assets: 12 files.
+- Before the upgrade (0.15.9, `orbcraft-phone-perf` mobile preset, 3 runs, local Brotli server): `/` FCP 916 ms,
+  LCP 1,292 ms, TBT 458 ms, 128.6 KB; `/entries/helium` FCP 944, LCP 1,304, TBT 129; `/search` FCP 936, LCP 1,140,
+  TBT 0. After: not measured this round (headless pages crashed under the machine's load in both builds); one
+  `/search` run after: FCP 1,084, LCP 1,264, TBT 0.
+- Interaction before (4× CPU, desktop, 3 runs): a 30-step drag 23.6 s with up to 800 ms between frames, 10 wheel
+  notches 5.8 s (750 ms), a tap to the panel 56 ms. The coarse relief repaint on every camera change dominates; a
+  cheaper interacting frame (cached bitmap transformed while the camera moves) is the next performance task.
+- Fixed views (5 projections and a focused entry, desktop and phone): pixel-identical from 0.15.9 through the upgrade,
+  the camera/picker change and the label engine (with realm and graticule labels off). The realm fix changes every
+  view on purpose: the pale complement fill over the planet is gone.
+- Measure with `bun run build:vercel && bun run perf` (serves dist/ by vercel.json; Orbcraft ./perf).
