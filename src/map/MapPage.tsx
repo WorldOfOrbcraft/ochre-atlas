@@ -4,12 +4,14 @@
 // choice of that meridian.
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { fitZoom, matchZoom, normalizeCamera, registerProjection, visiblePointProjector, invertPoint, type Camera, type ProjectionId } from '@dajiaohuang/orbcraft'
-import { mapPath, prepareMapCanvas, placeMapLabels } from '@dajiaohuang/orbcraft/view'
+import { mapPath, prepareMapCanvas } from '@dajiaohuang/orbcraft/view'
 import { defaultGestures, doubleTapZoom, mapCameras, mountCameraView, tapPick, type CameraViewFrame } from '@dajiaohuang/orbcraft/view/interact'
 import { drawRegions } from '@dajiaohuang/orbcraft/overlays'
 import { pathPicker, pickFirst, pointPicker, type Picker } from '@dajiaohuang/orbcraft/overlays/pick'
 import { graticule } from '@dajiaohuang/orbcraft/guides'
+import { graticuleLabelRequests, layoutLabels, regionLabelAnchors, regionLabelCandidates, type GraticuleLabelData, type LabelProjection, type LabelRequest, type RegionLabelAnchor } from '@dajiaohuang/orbcraft/labels'
 import type { Region, RegionLayer } from '@dajiaohuang/orbcraft/content'
+import { isSeamStep } from '@dajiaohuang/orbcraft/content/antimeridian'
 import { t, tr, useLang, type Lang } from '../i18n'
 import { navigate } from '../nav'
 import { A } from '../shell'
@@ -39,12 +41,42 @@ const fmt = (v: number, pos: string, neg: string) => `${Math.abs(v).toFixed(1)}�
 const COLORS = {
   space: '#0d0a0a', sphere: '#2a1712', grid: 'rgba(255,240,220,0.13)', horz: 'rgba(240,196,90,0.55)',
   canal: 'rgba(110,214,200,0.85)', city: '#f3c560', iau: '#c9e3ff', label: '#fff4e2', halo: 'rgba(20,10,8,0.85)',
+  realm: 'rgba(255,214,150,0.92)', gridLabel: 'rgba(255,240,220,0.6)',
 }
+const REALM_FONT = 'italic 600 11px system-ui, sans-serif'
+const GRID_FONT = '10px system-ui, sans-serif'
 const REGION_FILL: Record<string, string> = {
   nation: 'rgba(240,190,80,0.20)', horde: 'rgba(130,200,110,0.20)', polar: 'rgba(170,210,255,0.22)', wild: 'rgba(200,120,200,0.16)', marsh: 'rgba(80,190,160,0.22)',
 }
 
 interface Drawn { id: string; x: number; y: number; radius: number }
+type PlaceLabel = { id: string; x: number; y: number; width: number; text: string; kind: 'city' | 'iau' }
+type MapLabel = { place: PlaceLabel } | { realm: string } | { grid: GraticuleLabelData }
+/** Places first, then realms in the room left, then the graticule (one layout, ./labels). */
+const LABEL_ORDER = ['point', 'region', 'graticule']
+const GRID = graticule({ step: [30, 30] })
+
+/** A place's four label positions as the earlier placeMapLabels tried them (right/left of the dot, above/below). */
+function placeRequest(label: PlaceLabel): LabelRequest<MapLabel> {
+  const w = label.width, candidates: number[] = []
+  for (let attempt = 0; attempt < 4; attempt++) candidates.push(label.x + (attempt < 2 ? 7 : -w - 7) + w / 2, label.y + (attempt & 1 ? 10 : -8) + 7, attempt)
+  return { kind: 'point', width: w, height: 14, candidates, data: { place: label } }
+}
+
+/** Where a realm's name may go (inside its outline, which the build cut at ±180° and closed along the poles), once per layer. */
+const anchorCache = new WeakMap<RegionLayer, Map<string, RegionLabelAnchor[]>>()
+function realmAnchors(layer: RegionLayer) {
+  let anchors = anchorCache.get(layer)
+  if (!anchors) {
+    anchors = new Map()
+    for (const region of layer.regions) {
+      const g = region.geometry
+      if (g.type === 'Polygon' || g.type === 'MultiPolygon') anchors.set(region.id, regionLabelAnchors(g))
+    }
+    anchorCache.set(layer, anchors)
+  }
+  return anchors
+}
 /** Set once the map has drawn relief and places (smoke test, orbcraft-phone-perf --mark map-drawn). */
 let drawnMarked = false
 
@@ -185,7 +217,7 @@ export default function MapPage({ focus }: { focus: string | null }) {
     }
     if (s.layers.grid) {
       ctx.beginPath()
-      for (const line of graticule({ step: [30, 30] })) path(line)
+      for (const line of GRID) path(line)
       ctx.strokeStyle = COLORS.grid; ctx.lineWidth = 0.7; ctx.stroke()
     }
     if (s.layers.horz && s.index) {
@@ -199,7 +231,7 @@ export default function MapPage({ focus }: { focus: string | null }) {
     }
 
     const points: Drawn[] = []
-    const labels: { id: string; x: number; y: number; width: number; text: string; kind: 'city' | 'iau' }[] = []
+    const labels: PlaceLabel[] = []
     ctx.font = '12px system-ui, sans-serif'
     const project = visiblePointProjector(proj)
 
@@ -208,7 +240,7 @@ export default function MapPage({ focus }: { focus: string | null }) {
     if (s.layers.authored && s.layers.regions && s.regions) {
       drawn.current.regions = drawRegions(ctx, proj, s.regions, {
         fill: region => REGION_FILL[String(region.attributes?.kind ?? 'nation')] ?? REGION_FILL.nation!,
-        stroke: 'rgba(255,220,150,0.55)', strokeWidth: 0.9,
+        stroke: 'rgba(255,220,150,0.55)', strokeWidth: 0.9, seams: isSeamStep,
         selected: s.selected ? s.regions.regions.find(r => r.ref === s.selected)?.id ?? null : null,
         hovered: s.hovered ? s.regions.regions.find(r => r.ref === s.hovered)?.id ?? null : null,
       })
@@ -249,13 +281,44 @@ export default function MapPage({ focus }: { focus: string | null }) {
     drawn.current.points = points
     // Selected and hovered first, then the order of rank.
     labels.sort((a, b) => Number(b.id === s.selected || b.id === s.hovered) - Number(a.id === s.selected || a.id === s.hovered))
-    for (const label of placeMapLabels(labels, width, height, { keepOut: [[0, height - 34, 420, height]] })) {
-      ctx.font = label.kind === 'city' ? '600 12px system-ui, sans-serif' : 'italic 11.5px system-ui, sans-serif'
-      ctx.lineWidth = 3; ctx.strokeStyle = COLORS.halo; ctx.lineJoin = 'round'
-      ctx.strokeText(label.text, label.x, label.y + 11)
-      ctx.fillStyle = label.kind === 'city' ? COLORS.label : COLORS.iau
-      ctx.fillText(label.text, label.x, label.y + 11)
+    const requests: LabelRequest<MapLabel>[] = labels.map(placeRequest)
+    // A d3 projection is a LabelProjection; 0.17.0's type does not say so yet (orbcraft #116, next).
+    const labelProj = proj as unknown as LabelProjection
+    if (s.layers.authored && s.layers.regions && s.regions) {
+      const anchors = realmAnchors(s.regions)
+      ctx.font = REALM_FONT
+      // A realm named like a place already labelled (Helium the nation, Helium the city) is not named twice.
+      const named = new Set(labels.map(l => l.text))
+      for (const region of s.regions.regions) {
+        const text = tr(region.name ?? { en: region.id }, s.lang), w = ctx.measureText(text).width + 4
+        if (named.has(text)) continue
+        requests.push({ kind: 'region', width: w, height: 14, candidates: regionLabelCandidates(anchors.get(region.id) ?? [], labelProj, w, 14, { minSize: 24, overflow: 0.02 }), data: { realm: text } })
+      }
     }
+    if (s.layers.grid) {
+      ctx.font = GRID_FONT
+      for (const r of graticuleLabelRequests(GRID, labelProj, { measure: text => [ctx.measureText(text).width + 4, 13], extent: [[0, 0], [width, height - 34]], kind: 'graticule' })) requests.push({ ...r, data: { grid: r.data! } })
+    }
+    ctx.lineWidth = 3; ctx.strokeStyle = COLORS.halo; ctx.lineJoin = 'round'
+    for (const label of layoutLabels(requests, { width, height, padding: 2, gap: 4, keepOut: [[0, height - 34, 420, height]], order: LABEL_ORDER })) {
+      const d = label.request.data!
+      if ('place' in d) {
+        const left = label.box[0], top = label.box[1]
+        ctx.textAlign = 'start'; ctx.textBaseline = 'alphabetic'
+        ctx.font = d.place.kind === 'city' ? '600 12px system-ui, sans-serif' : 'italic 11.5px system-ui, sans-serif'
+        ctx.strokeText(d.place.text, left, top + 11)
+        ctx.fillStyle = d.place.kind === 'city' ? COLORS.label : COLORS.iau
+        ctx.fillText(d.place.text, left, top + 11)
+      } else {
+        const text = 'realm' in d ? d.realm : d.grid.text
+        ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
+        ctx.font = 'realm' in d ? REALM_FONT : GRID_FONT
+        ctx.strokeText(text, label.x, label.y)
+        ctx.fillStyle = 'realm' in d ? COLORS.realm : COLORS.gridLabel
+        ctx.fillText(text, label.x, label.y)
+      }
+    }
+    ctx.textAlign = 'start'; ctx.textBaseline = 'alphabetic'
     if (!drawnMarked && s.relief && s.index && (!s.layers.authored || !s.layers.regions || s.regions)) { drawnMarked = true; performance.mark('map-drawn') }
   }
 

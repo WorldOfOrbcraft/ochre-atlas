@@ -6,6 +6,8 @@ import { readFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
 import { decodeRecordLayers } from '@dajiaohuang/orbcraft/content'
 import { sampleElevation } from '@dajiaohuang/orbcraft/terrain'
+import { sphereArea } from '@dajiaohuang/orbcraft/geodesy'
+import { woundForSphere } from '@dajiaohuang/orbcraft/overlays'
 import { decodeRelief } from '../src/map/relief-decode'
 import type { AtlasIndex, EntryFile } from '../src/content/types'
 
@@ -54,6 +56,12 @@ describe('placement', () => {
 
 describe('realms (orbcraft.records/v1)', () => {
   const layer = decodeRecordLayers(gunzipSync(readFileSync('src/generated/regions.bin')))[0]!
+  test('each realm, as the map paints it on a globe, is a small part of the planet, not its complement', () => {
+    // Polar caps and rings across ±180° are cut there by the build (splitLayerAtAntimeridian); unsplit, the painter
+    // read Okar, the Valley Dor and the Toonolian Marshes as everything else.
+    const planet = 4 * Math.PI * 3389500 ** 2
+    for (const r of layer.regions) expect(sphereArea(woundForSphere(r.geometry as never) as never, 3389500) / planet).toBeLessThan(0.05)
+  })
   test('decode to the realms of content/realms.json, marked illustrative', () => {
     const realms = JSON.parse(readFileSync('content/realms.json', 'utf8')).realms
     expect(layer.regions.map(r => r.ref).sort()).toEqual(realms.map((r: { id: string }) => r.id).sort())
