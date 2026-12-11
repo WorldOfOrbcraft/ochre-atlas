@@ -1,0 +1,915 @@
+{
+ "generatedBy": "scripts/place.ts",
+ "horzLon": -94,
+ "terrainFit": [
+  {
+   "place": "gathol",
+   "want": "high",
+   "ref": "pg1153:385",
+   "why": "a mountain city",
+   "elevationM": 5140
+  },
+  {
+   "place": "kaol",
+   "want": "low",
+   "ref": "pg68:1918",
+   "why": "a sunken area of extreme tropical heat",
+   "elevationM": -3120
+  },
+  {
+   "place": "toonol",
+   "want": "low",
+   "ref": "pg69703:2402",
+   "why": "the Toonolian Marshes",
+   "elevationM": -3620
+  },
+  {
+   "place": "phundahl",
+   "want": "low",
+   "ref": "pg69703:2409",
+   "why": "the Toonolian Marshes",
+   "elevationM": -4000
+  },
+  {
+   "place": "kadabra",
+   "want": "low",
+   "ref": "pg68:3718",
+   "why": "a low depression near the pole",
+   "elevationM": -3200
+  }
+ ],
+ "places": {
+  "gathol": {
+   "barsoom": {
+    "lat": 5,
+    "lonHorz": -15
+   },
+   "iau": [
+    -109,
+    5
+   ],
+   "elevationM": 5140,
+   "basis": "derived",
+   "worstSd": 0.93,
+   "constraints": 5
+  },
+  "dusar": {
+   "barsoom": {
+    "lat": 15,
+    "lonHorz": 20
+   },
+   "iau": [
+    -74,
+    15
+   ],
+   "elevationM": -520,
+   "basis": "stated",
+   "worstSd": 0,
+   "constraints": 0
+  },
+  "aaanthor": {
+   "barsoom": {
+    "lat": -50,
+    "lonHorz": 40
+   },
+   "iau": [
+    -54,
+    -50
+   ],
+   "elevationM": -1660,
+   "basis": "stated",
+   "worstSd": 0.07,
+   "constraints": 2
+  },
+  "lost-sea-of-korus": {
+   "barsoom": {
+    "lat": -90,
+    "lonHorz": 0
+   },
+   "iau": [
+    -94,
+    -90
+   ],
+   "elevationM": 3840,
+   "basis": "stated",
+   "worstSd": 0,
+   "constraints": 0
+  },
+  "amhor": {
+   "barsoom": {
+    "lat": 19.94,
+    "lonHorz": 146.58
+   },
+   "iau": [
+    52.58,
+    19.94
+   ],
+   "elevationM": 480,
+   "basis": "derived",
+   "worstSd": 0,
+   "constraints": 1
+  },
+  "bantoom": {
+   "barsoom": {
+    "lat": -4.59,
+    "lonHorz": -30.42
+   },
+   "iau": [
+    -124.42,
+    -4.59
+   ],
+   "elevationM": 4700,
+   "basis": "derived",
+   "worstSd": 0.46,
+   "constraints": 2
+  },
+  "duhor": {
+   "barsoom": {
+    "lat": 64.12,
+    "lonHorz": -178.4
+   },
+   "iau": [
+    87.6,
+    64.12
+   ],
+   "elevationM": -3940,
+   "basis": "derived",
+   "worstSd": 0.2,
+   "constraints": 4
+  },
+  "hastor": {
+   "barsoom": {
+    "lat": -39.71,
+    "lonHorz": 111.11
+   },
+   "iau": [
+    17.11,
+    -39.71
+   ],
+   "elevationM": 1920,
+   "basis": "derived",
+   "worstSd": 0,
+   "constraints": 2
+  },
+  "helium": {
+   "barsoom": {
+    "lat": -26.75,
+    "lonHorz": 129.43
+   },
+   "iau": [
+    35.43,
+    -26.75
+   ],
+   "elevationM": 1960,
+   "basis": "derived",
+   "worstSd": 2.75,
+   "constraints": 16
+  },
+  "horz": {
+   "barsoom": {
+    "lat": -19.99,
+    "lonHorz": -0.01
+   },
+   "iau": [
+    -94.01,
+    -19.99
+   ],
+   "elevationM": 4600,
+   "basis": "derived",
+   "worstSd": 0.01,
+   "constraints": 1
+  },
+  "jahar": {
+   "barsoom": {
+    "lat": -48.89,
+    "lonHorz": -28.3
+   },
+   "iau": [
+    -122.3,
+    -48.89
+   ],
+   "elevationM": 1680,
+   "basis": "derived",
+   "worstSd": 2.01,
+   "constraints": 8
+  },
+  "kadabra": {
+   "barsoom": {
+    "lat": 86.01,
+    "lonHorz": 92.61
+   },
+   "iau": [
+    -1.39,
+    86.01
+   ],
+   "elevationM": -3200,
+   "basis": "assumed",
+   "worstSd": 0,
+   "constraints": 0
+  },
+  "kaol": {
+   "barsoom": {
+    "lat": 0.01,
+    "lonHorz": -60.56
+   },
+   "iau": [
+    -154.56,
+    0.01
+   ],
+   "elevationM": -3120,
+   "basis": "derived",
+   "worstSd": 0,
+   "constraints": 1
+  },
+  "korad": {
+   "barsoom": {
+    "lat": -35.38,
+    "lonHorz": 149.23
+   },
+   "iau": [
+    55.23,
+    -35.38
+   ],
+   "elevationM": -7060,
+   "basis": "derived",
+   "worstSd": 0,
+   "constraints": 1
+  },
+  "lesser-helium": {
+   "barsoom": {
+    "lat": -28.75,
+    "lonHorz": 129.54
+   },
+   "iau": [
+    35.54,
+    -28.75
+   ],
+   "elevationM": 1480,
+   "basis": "derived",
+   "worstSd": 0,
+   "constraints": 1
+  },
+  "lothar": {
+   "barsoom": {
+    "lat": -44.36,
+    "lonHorz": 33.15
+   },
+   "iau": [
+    -60.85,
+    -44.36
+   ],
+   "elevationM": 1320,
+   "basis": "derived",
+   "worstSd": 2.75,
+   "constraints": 4
+  },
+  "manator": {
+   "barsoom": {
+    "lat": 4.05,
+    "lonHorz": -36
+   },
+   "iau": [
+    -130,
+    4.05
+   ],
+   "elevationM": 1480,
+   "basis": "derived",
+   "worstSd": 0.46,
+   "constraints": 3
+  },
+  "phor-tak": {
+   "barsoom": {
+    "lat": -54.99,
+    "lonHorz": -68.55
+   },
+   "iau": [
+    -162.55,
+    -54.99
+   ],
+   "elevationM": 1980,
+   "basis": "derived",
+   "worstSd": 0.2,
+   "constraints": 4
+  },
+  "phundahl": {
+   "barsoom": {
+    "lat": 50.42,
+    "lonHorz": -115.16
+   },
+   "iau": [
+    150.84,
+    50.42
+   ],
+   "elevationM": -4000,
+   "basis": "derived",
+   "worstSd": 0.14,
+   "constraints": 3
+  },
+  "ptarth": {
+   "barsoom": {
+    "lat": 35.2,
+    "lonHorz": -154.81
+   },
+   "iau": [
+    111.19,
+    35.2
+   ],
+   "elevationM": -4880,
+   "basis": "derived",
+   "worstSd": 0.3,
+   "constraints": 5
+  },
+  "thark": {
+   "barsoom": {
+    "lat": -38.01,
+    "lonHorz": 145.47
+   },
+   "iau": [
+    51.47,
+    -38.01
+   ],
+   "elevationM": -6940,
+   "basis": "derived",
+   "worstSd": 2.5,
+   "constraints": 5
+  },
+  "tjanath": {
+   "barsoom": {
+    "lat": -62.23,
+    "lonHorz": -94.36
+   },
+   "iau": [
+    171.64,
+    -62.23
+   ],
+   "elevationM": 1480,
+   "basis": "derived",
+   "worstSd": 0.35,
+   "constraints": 4
+  },
+  "toonol": {
+   "barsoom": {
+    "lat": 28.7,
+    "lonHorz": -54.73
+   },
+   "iau": [
+    -148.73,
+    28.7
+   ],
+   "elevationM": -3620,
+   "basis": "derived",
+   "worstSd": 0.14,
+   "constraints": 3
+  },
+  "torquas": {
+   "barsoom": {
+    "lat": -40.55,
+    "lonHorz": 41.11
+   },
+   "iau": [
+    -52.89,
+    -40.55
+   ],
+   "elevationM": 1180,
+   "basis": "derived",
+   "worstSd": 0.33,
+   "constraints": 4
+  },
+  "u-gor": {
+   "barsoom": {
+    "lat": -57.52,
+    "lonHorz": -16.46
+   },
+   "iau": [
+    -110.46,
+    -57.52
+   ],
+   "elevationM": 1440,
+   "basis": "derived",
+   "worstSd": 0.93,
+   "constraints": 6
+  },
+  "warhoon": {
+   "barsoom": {
+    "lat": -31.25,
+    "lonHorz": 154.44
+   },
+   "iau": [
+    60.44,
+    -31.25
+   ],
+   "elevationM": -6980,
+   "basis": "derived",
+   "worstSd": 0,
+   "constraints": 1
+  },
+  "xanator": {
+   "barsoom": {
+    "lat": -48.52,
+    "lonHorz": 14.73
+   },
+   "iau": [
+    -79.27,
+    -48.52
+   ],
+   "elevationM": 1980,
+   "basis": "derived",
+   "worstSd": 0.35,
+   "constraints": 5
+  },
+  "zodanga": {
+   "barsoom": {
+    "lat": -6.42,
+    "lonHorz": 148.41
+   },
+   "iau": [
+    54.41,
+    -6.42
+   ],
+   "elevationM": 1980,
+   "basis": "derived",
+   "worstSd": 0,
+   "constraints": 2
+  }
+ },
+ "residuals": [
+  {
+   "a": "thark",
+   "ref": "pg62:1615",
+   "target": -40,
+   "value": -38.01,
+   "miss": 1.99,
+   "sd": 3,
+   "z": 0.66
+  },
+  {
+   "a": "horz",
+   "ref": "pg72:4554",
+   "target": 0,
+   "value": -0.01,
+   "miss": 0.01,
+   "sd": 0.5,
+   "z": 0.01
+  },
+  {
+   "a": "manator",
+   "b": "gathol",
+   "ref": "pg1153:5513",
+   "target": 21,
+   "value": 20.95,
+   "miss": 0.05,
+   "sd": 1.5,
+   "z": 0.03
+  },
+  {
+   "a": "manator",
+   "b": "gathol",
+   "ref": "pg1153:5509",
+   "target": 90,
+   "value": 86.59,
+   "miss": 3.41,
+   "sd": 15,
+   "z": 0.23
+  },
+  {
+   "a": "bantoom",
+   "b": "gathol",
+   "ref": "pg1153:2800",
+   "target": 45,
+   "value": 58.27,
+   "miss": 13.27,
+   "sd": 30,
+   "z": 0.44
+  },
+  {
+   "a": "bantoom",
+   "b": "manator",
+   "ref": "pg1153:3552",
+   "target": 8,
+   "value": 10.28,
+   "miss": 2.28,
+   "sd": 5,
+   "z": 0.46
+  },
+  {
+   "a": "helium",
+   "b": "zodanga",
+   "ref": "pg62:6070",
+   "target": 27.2,
+   "value": 27.19,
+   "miss": 0.01,
+   "sd": 4,
+   "z": 0
+  },
+  {
+   "a": "helium",
+   "b": "zodanga",
+   "ref": "pg62:6070",
+   "target": 45,
+   "value": 45.01,
+   "miss": 0.01,
+   "sd": 25,
+   "z": 0
+  },
+  {
+   "a": "helium",
+   "b": "lesser-helium",
+   "ref": "pg62:6076",
+   "target": 2,
+   "value": 2,
+   "miss": 0,
+   "sd": 0.3,
+   "z": 0
+  },
+  {
+   "a": "thark",
+   "b": "helium",
+   "ref": "pg62:3934",
+   "target": 15,
+   "value": 17.57,
+   "miss": 2.57,
+   "sd": 4,
+   "z": 0.64
+  },
+  {
+   "a": "thark",
+   "b": "helium",
+   "ref": "pg62:3934",
+   "target": 180,
+   "value": 305.16,
+   "miss": 125.16,
+   "sd": 50,
+   "z": 2.5
+  },
+  {
+   "a": "helium",
+   "b": "ptarth",
+   "ref": "pg72:2198",
+   "target": 95,
+   "value": 94.59,
+   "miss": 0.41,
+   "sd": 8,
+   "z": 0.05
+  },
+  {
+   "a": "helium",
+   "b": "ptarth",
+   "ref": "pg72:2198",
+   "target": 45,
+   "value": 52.62,
+   "miss": 7.62,
+   "sd": 25,
+   "z": 0.3
+  },
+  {
+   "a": "lothar",
+   "b": "helium",
+   "ref": "pg72:2197",
+   "target": 82,
+   "value": 75.82,
+   "miss": 6.18,
+   "sd": 8,
+   "z": 0.77
+  },
+  {
+   "a": "lothar",
+   "b": "helium",
+   "ref": "pg72:2194",
+   "target": 45,
+   "value": 113.72,
+   "miss": 68.72,
+   "sd": 25,
+   "z": 2.75
+  },
+  {
+   "a": "aaanthor",
+   "b": "lothar",
+   "ref": "pg72:1377",
+   "target": 7,
+   "value": 7.3,
+   "miss": 0.3,
+   "sd": 5,
+   "z": 0.06
+  },
+  {
+   "a": "aaanthor",
+   "b": "lothar",
+   "ref": "pg72:1377",
+   "target": 315,
+   "value": 317.9,
+   "miss": 2.9,
+   "sd": 40,
+   "z": 0.07
+  },
+  {
+   "a": "helium",
+   "b": "torquas",
+   "ref": "pg70691:1285",
+   "target": 70,
+   "value": 71.79,
+   "miss": 1.79,
+   "sd": 10,
+   "z": 0.18
+  },
+  {
+   "a": "helium",
+   "b": "torquas",
+   "ref": "pg70691:1283",
+   "target": 225,
+   "value": 233.09,
+   "miss": 8.09,
+   "sd": 35,
+   "z": 0.23
+  },
+  {
+   "a": "torquas",
+   "b": "xanator",
+   "ref": "pg70691:1321",
+   "target": 20,
+   "value": 20.29,
+   "miss": 0.29,
+   "sd": 5,
+   "z": 0.06
+  },
+  {
+   "a": "torquas",
+   "b": "xanator",
+   "ref": "pg70691:1283",
+   "target": 225,
+   "value": 238.05,
+   "miss": 13.05,
+   "sd": 40,
+   "z": 0.33
+  },
+  {
+   "a": "helium",
+   "b": "jahar",
+   "ref": "pg70691:1287",
+   "target": 132,
+   "value": 101.78,
+   "miss": 30.22,
+   "sd": 15,
+   "z": 2.01
+  },
+  {
+   "a": "helium",
+   "b": "jahar",
+   "ref": "pg70691:1085",
+   "target": 225,
+   "value": 194.75,
+   "miss": 30.25,
+   "sd": 35,
+   "z": 0.86
+  },
+  {
+   "a": "fmom-compass",
+   "b": "jahar",
+   "ref": "pg70691:1181",
+   "target": 225,
+   "value": 229.32,
+   "miss": 4.32,
+   "sd": 45,
+   "z": 0.1
+  },
+  {
+   "a": "jahar",
+   "b": "tjanath",
+   "ref": "pg70691:2275",
+   "target": 225,
+   "value": 224.1,
+   "miss": 0.9,
+   "sd": 35,
+   "z": 0.03
+  },
+  {
+   "a": "xanator",
+   "b": "tjanath",
+   "ref": "pg70691:2290",
+   "target": 60,
+   "value": 55.81,
+   "miss": 4.19,
+   "sd": 12,
+   "z": 0.35
+  },
+  {
+   "a": "phor-tak",
+   "b": "jahar",
+   "ref": "pg70691:5694",
+   "target": 25,
+   "value": 25.17,
+   "miss": 0.17,
+   "sd": 4,
+   "z": 0.04
+  },
+  {
+   "a": "phor-tak",
+   "b": "jahar",
+   "ref": "pg70691:5694",
+   "target": 90,
+   "value": 92.88,
+   "miss": 2.88,
+   "sd": 25,
+   "z": 0.12
+  },
+  {
+   "a": "phor-tak",
+   "b": "tjanath",
+   "ref": "pg70691:5695",
+   "target": 15,
+   "value": 15.13,
+   "miss": 0.13,
+   "sd": 3,
+   "z": 0.04
+  },
+  {
+   "a": "phor-tak",
+   "b": "tjanath",
+   "ref": "pg70691:5695",
+   "target": 225,
+   "value": 231.01,
+   "miss": 6.01,
+   "sd": 30,
+   "z": 0.2
+  },
+  {
+   "a": "jahar",
+   "b": "u-gor",
+   "ref": "pg70691:7670",
+   "target": 10,
+   "value": 11.13,
+   "miss": 1.13,
+   "sd": 3,
+   "z": 0.38
+  },
+  {
+   "a": "jahar",
+   "b": "u-gor",
+   "ref": "pg70691:7670",
+   "target": 135,
+   "value": 145.23,
+   "miss": 10.23,
+   "sd": 30,
+   "z": 0.34
+  },
+  {
+   "a": "xanator",
+   "b": "u-gor",
+   "ref": "pg70691:7671",
+   "target": 20,
+   "value": 20.57,
+   "miss": 0.57,
+   "sd": 4,
+   "z": 0.14
+  },
+  {
+   "a": "xanator",
+   "b": "u-gor",
+   "ref": "pg70691:7671",
+   "target": 225,
+   "value": 232.34,
+   "miss": 7.34,
+   "sd": 30,
+   "z": 0.24
+  },
+  {
+   "a": "u-gor",
+   "b": "gathol",
+   "ref": "pg70691:7676",
+   "target": 70,
+   "value": 62.53,
+   "miss": 7.47,
+   "sd": 8,
+   "z": 0.93
+  },
+  {
+   "a": "u-gor",
+   "b": "gathol",
+   "ref": "pg70691:7676",
+   "target": 0,
+   "value": 1.64,
+   "miss": 1.64,
+   "sd": 20,
+   "z": 0.08
+  },
+  {
+   "a": "helium",
+   "b": "kaol",
+   "ref": "pg68:1916",
+   "target": 170,
+   "value": 170.01,
+   "miss": 0.01,
+   "sd": 20,
+   "z": 0
+  },
+  {
+   "a": "phundahl",
+   "b": "toonol",
+   "ref": "pg69703:2405",
+   "target": 49,
+   "value": 49.77,
+   "miss": 0.77,
+   "sd": 6,
+   "z": 0.13
+  },
+  {
+   "a": "phundahl",
+   "b": "toonol",
+   "ref": "pg69703:2409",
+   "target": 90,
+   "value": 92.07,
+   "miss": 2.07,
+   "sd": 15,
+   "z": 0.14
+  },
+  {
+   "a": "duhor",
+   "b": "toonol",
+   "ref": "pg69703:1641",
+   "target": 78,
+   "value": 77.3,
+   "miss": 0.7,
+   "sd": 6,
+   "z": 0.12
+  },
+  {
+   "a": "duhor",
+   "b": "amhor",
+   "ref": "pg69703:1621",
+   "target": 50,
+   "value": 50,
+   "miss": 0,
+   "sd": 5,
+   "z": 0
+  },
+  {
+   "a": "phundahl",
+   "b": "ptarth",
+   "ref": "pg69703:2205",
+   "target": 255,
+   "value": 257.29,
+   "miss": 2.29,
+   "sd": 20,
+   "z": 0.11
+  },
+  {
+   "a": "ptarth",
+   "b": "duhor",
+   "ref": "pg69703:2206",
+   "target": 345,
+   "value": 340.91,
+   "miss": 4.09,
+   "sd": 20,
+   "z": 0.2
+  },
+  {
+   "a": "ptarth",
+   "b": "duhor",
+   "ref": "pg69703:2206",
+   "target": 32.31,
+   "value": 32.28,
+   "miss": 0.04,
+   "sd": 5,
+   "z": 0.01
+  },
+  {
+   "a": "helium",
+   "b": "hastor",
+   "ref": "pg64:7562",
+   "target": 20,
+   "value": 20,
+   "miss": 0,
+   "sd": 10,
+   "z": 0
+  },
+  {
+   "a": "helium",
+   "b": "hastor",
+   "ref": "pg64:7562",
+   "target": 225,
+   "value": 224.99,
+   "miss": 0.01,
+   "sd": 30,
+   "z": 0
+  },
+  {
+   "a": "thark",
+   "b": "warhoon",
+   "ref": "pg62:6009",
+   "target": 10,
+   "value": 10,
+   "miss": 0,
+   "sd": 6,
+   "z": 0
+  },
+  {
+   "a": "thark",
+   "b": "korad",
+   "ref": "pg62:2605",
+   "target": 4,
+   "value": 4,
+   "miss": 0,
+   "sd": 3,
+   "z": 0
+  }
+ ]
+}

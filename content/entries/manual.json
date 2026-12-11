@@ -1,0 +1,13 @@
+[
+ {
+  "id": "u-gor",
+  "name": { "en": "U-Gor", "zh": "乌戈尔" },
+  "summary": { "en": "An outlying province of Jahar, once fertile farmland, whose starving people turned to cannibalism.", "zh": "贾哈尔帝国的边远行省，曾是富饶的农区，后因人口过多、粮食不足而陷入食人之境。" },
+  "body": {
+   "en": "U-Gor is a far-flung province of the empire of Jahar. It had been good farming land, but the ruler Tul Axtar's drive for ever more subjects swelled its population beyond what the fields could feed.\n\nHunger turned the province to cannibalism, starting with the officials sent to enforce the emperor's decrees. Tavia locates it roughly a thousand haads south-east of Jahar and two thousand haads south-west of Xanator.",
+   "zh": "乌戈尔（U-Gor）是贾哈尔（Jahar）帝国的一个边远行省。这里原本是良田，但统治者图尔·阿克斯塔（Tul Axtar）一味追求人口，使当地人数膨胀到土地无法养活。\n\n饥荒让行省陷入食人，最先被吃掉的是奉皇帝之命前来推行法令的官员。据塔维娅（Tavia）所说，它位于贾哈尔东南约一千哈德、赞纳托尔（Xanator）西南约两千哈德处。"
+  },
+  "facts_zh": ["乌戈尔是贾哈尔的边远行省之一。", "这里曾是富饶的农区，后来人口多到土地养活不了。", "食人之风随之兴起，最先遭殃的是图尔·阿克斯塔派来推行法令的官员。", "塔维娅说它在贾哈尔东南约一千哈德、赞纳托尔西南约两千哈德处。"],
+  "related": ["jahar", "tul-axtar", "tavia", "xanator"]
+ }
+]

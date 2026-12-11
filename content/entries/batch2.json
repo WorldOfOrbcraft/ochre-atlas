@@ -1,0 +1,1301 @@
+[
+  {
+    "id": "ad",
+    "name": {
+      "en": "Ad",
+      "zh": "阿德"
+    },
+    "summary": {
+      "en": "The ad is the basis of linear measure on Barsoom, about 11.694 Earth inches, and ten sofads make one ad.",
+      "zh": "阿德是巴尔苏姆长度测量的基础，约合地球上的11.694英寸，十个索法德（sofad）等于一个阿德。"
+    },
+    "body": {
+      "en": "The ad is the basis of linear measurement on Barsoom and is given as about 11.694 Earth inches. Ten sofads make one ad.\n\nA later passage describes the ad as about 9.75 Earth feet. That figure is far larger than the inch value, so the two statements do not agree and should be read with care.",
+      "zh": "阿德是巴尔苏姆长度测量的基础，约合地球上的11.694英寸。十个索法德（sofad）等于一个阿德。\n\n另一段文字把阿德说成约9.75个地球英尺。这一数字远大于前面的英寸值，两种说法并不一致，阅读时需要留意。"
+    },
+    "facts_zh": [
+      "阿德是巴尔苏姆长度测量的基础，约合地球上的11.694英寸。",
+      "十个索法德等于一个阿德。",
+      "阿德约合9.75个地球英尺。"
+    ],
+    "related": [
+      "sofad"
+    ]
+  },
+  {
+    "id": "aisle-of-hope",
+    "name": {
+      "en": "Aisle of Hope",
+      "zh": "希望走廊"
+    },
+    "summary": {
+      "en": "The Aisle of Hope is a broad passage in a temple hall, down which prisoners are marched to the platform.",
+      "zh": "希望走廊是神殿大厅中的一条宽阔通道，囚犯被押送经过这里走向平台。"
+    },
+    "body": {
+      "en": "The Aisle of Hope is a broad passage in the hall of a temple, leading down to a platform. Prisoners are marched along it on their way to that platform. The source mentions the aisle only in this one scene and gives no further description of its design, length or decoration, so the name is known only from this passage.",
+      "zh": "希望走廊（Aisle of Hope）是神殿大厅中的一条宽阔通道，一直通向一座平台。囚犯被沿着它押送，走向那座平台。原文只在这一场景中提到它，没有进一步描写它的设计、长度或装饰，这个名字只见于这一段文字。"
+    },
+    "facts_zh": [
+      "囚犯被沿着希望走廊押送到神殿大厅中的平台。"
+    ],
+    "related": []
+  },
+  {
+    "id": "artolian-hills",
+    "name": {
+      "en": "Artolian Hills",
+      "zh": "阿托利安山丘"
+    },
+    "summary": {
+      "en": "The Artolian Hills are snow-covered hills that lie between the cities of Duhor and Toonol.",
+      "zh": "阿托利安山丘是覆盖着积雪的山丘，位于杜霍尔（Duhor）与图诺尔（Toonol）之间。"
+    },
+    "body": {
+      "en": "The Artolian Hills are snow-clad hills on Barsoom. They lie between Duhor and Toonol, two cities that the same book names. The source gives no height, extent or other feature of the range, and the snow is the only detail it provides about the hills.",
+      "zh": "阿托利安山丘（Artolian Hills）是覆盖着积雪的山丘，位于杜霍尔（Duhor）与图诺尔（Toonol）之间，这两座城市在同一部书中都有提到。原文没有给出山丘的高度或范围，只提到了积雪这一特征。"
+    },
+    "facts_zh": [
+      "被积雪覆盖的阿托利安山丘位于杜霍尔与图诺尔之间。"
+    ],
+    "related": [
+      "duhor",
+      "toonol"
+    ]
+  },
+  {
+    "id": "bantoom",
+    "name": {
+      "en": "Bantoom (valley)",
+      "zh": "班图姆山谷"
+    },
+    "summary": {
+      "en": "Bantoom is a valley of cultivated fields and towers, bounded by hills, where kaldanes keep their rykors.",
+      "zh": "班图姆是被山丘环绕的山谷，有耕地和高塔，卡尔丹人在此饲养赖科尔（rykor）。"
+    },
+    "body": {
+      "en": "Bantoom is a valley of cultivated fields and towers, where kaldanes keep their rykors. Hills bound it to the south and east. According to Luud, anyone who enters Bantoom is said never to leave.\n\nLuud is the kaldane king who makes this claim, so the statement is a report of what he says rather than a confirmed fact. The entry records the valley's layout and its place in the kaldane world as the source gives them.",
+      "zh": "班图姆（Bantoom）是一片有耕地与高塔的山谷，卡尔丹人（kaldane）在这里饲养他们的赖科尔（rykor）。它的南面和东面有山丘环绕。据卢德（Luud）所说，进入班图姆的人据说永远不会离开。\n\n这一说法出自卡尔丹人的王卢德之口，只是转述，并非经过证实的事实。这里记录的是原文给出的山谷布局及其在卡尔丹人世界中的位置。"
+    },
+    "facts_zh": [
+      "据卢德所说，进入班图姆的人据说永远不会离开。",
+      "班图姆的边界山丘位于其南面和东面。",
+      "班图姆山谷是一片耕地与高塔之地，卡尔丹人在这里饲养赖科尔。"
+    ],
+    "related": [
+      "luud",
+      "kaldane",
+      "rykor"
+    ]
+  },
+  {
+    "id": "blue-paint-of-jahar",
+    "name": {
+      "en": "Blue protective paint of Jahar",
+      "zh": "贾哈尔的蓝色防护漆"
+    },
+    "summary": {
+      "en": "A blue protective paint from Jahar that safeguards ships against the disintegrating ray.",
+      "zh": "贾哈尔（Jahar）出产的蓝色防护漆，可保护飞船免受分解射线的伤害。"
+    },
+    "body": {
+      "en": "The blue protective paint of Jahar is used on ships to safeguard them against the disintegrating ray. The source names it only in connection with this protection and gives no account of how the paint is made or applied. Its value in the story lies entirely in that defence against the ray.",
+      "zh": "贾哈尔（Jahar）的蓝色防护漆用在飞船上，用来抵御分解射线。原文只在这一用途上提到它，没有说明它如何制成或如何涂装。它在故事中的意义，全在于这种防护作用。"
+    },
+    "facts_zh": [
+      "贾哈尔的蓝色防护漆可保护飞船免受分解射线的伤害。"
+    ],
+    "related": [
+      "jahar"
+    ]
+  },
+  {
+    "id": "carthoris",
+    "name": {
+      "en": "Carthoris",
+      "zh": "卡索里斯"
+    },
+    "summary": {
+      "en": "Carthoris, the child of John Carter and Dejah Thoris, was discovered by Carter in a jail on the Omean sea and later refined the destination control compass.",
+      "zh": "卡索里斯是约翰·卡特与德加·索丽丝之子，卡特曾在奥米安海边的监狱中找到他，他后来完善了目的地控制罗盘。"
+    },
+    "body": {
+      "en": "Carthoris is the child of John Carter and Dejah Thoris, and his name draws on both parents. Carter discovered him locked in the gaol at Shador, beside the Omean sea. The narrator also refers to him as Carthoris of Helium, which ties him to the city.\n\nCarthoris later refined the destination control compass. Across the sources he is consistently named as the offspring of John Carter and Dejah Thoris, and in one of them as the son of John Carter alone.",
+      "zh": "卡索里斯（Carthoris）是约翰·卡特（John Carter）与德加·索丽丝（Dejah Thoris）之子，名字取自父母双方。卡特在奥米安海（Omean）边的沙多尔（Shador）监狱中找到了他。叙述者也称他为赫利厄姆（Helium）的卡索里斯。\n\n卡索里斯后来完善了目的地控制罗盘（Destination control compass）。各书一致说他是卡特与德加·索丽丝之子，只有一处只提到卡特。"
+    },
+    "facts_zh": [
+      "卡索里斯是约翰·卡特与德加·索丽丝之子，名字取自父母双方。",
+      "卡特在奥米安海边的沙多尔监狱中找到了他。",
+      "叙述者称他为赫利厄姆的卡索里斯。",
+      "卡索里斯是约翰·卡特与德加·索丽丝之子。",
+      "赫利厄姆的卡索里斯完善了目的地控制罗盘。",
+      "卡索里斯是约翰·卡特的儿子。"
+    ],
+    "related": [
+      "john-carter",
+      "dejah-thoris",
+      "helium",
+      "omean",
+      "shador",
+      "destination-compass"
+    ]
+  },
+  {
+    "id": "darseen",
+    "name": {
+      "en": "Darseen",
+      "zh": "达尔辛"
+    },
+    "summary": {
+      "en": "The darseen is a reptile described as chameleon-like.",
+      "zh": "达尔辛（darseen）是一种像变色龙一样的爬行动物。"
+    },
+    "body": {
+      "en": "The darseen is described as a chameleon-like reptile. The source gives this one description and nothing more about its size, habitat, diet or behaviour. The entry therefore records only what the glossary-style line says, and avoids guessing at any further detail about the animal or its place in Barsoomian life.",
+      "zh": "达尔辛（darseen）被描述为一种像变色龙一样的爬行动物。原文只给出这一描述，没有说明它的体型、栖息地、食性或习性。因此这里只记录原文的说法，不对这种动物的其他细节做出推测。"
+    },
+    "facts_zh": [
+      "达尔辛是一种像变色龙一样的爬行动物。"
+    ],
+    "related": []
+  },
+  {
+    "id": "destination-compass",
+    "name": {
+      "en": "Destination compass",
+      "zh": "目的地罗盘"
+    },
+    "summary": {
+      "en": "A Martian compass device that carries a ship to a chosen point on either hemisphere and stops it near the ground.",
+      "zh": "目的地罗盘是一种火星装置，可把飞船带到任一半球上选定的地点，并让其在近地处停下。"
+    },
+    "body": {
+      "en": "The destination compass is a Martian mechanism. In one passage the narrator sets his own destination compass upon another flier so that he can follow it through the air. A fuller account, under the destination control compass, says the device carries a ship to any chosen point on either hemisphere and stops it near the ground. Carthoris is named as the one who perfected it.",
+      "zh": "目的地罗盘是一种火星机械装置。在一段叙述中，叙述者把自己的目的地罗盘对准另一架飞行器，借此跟随它飞行。另有一处更完整的描述称，目的地控制罗盘（Destination control compass）可以把飞船送到任一半球上选定的地点，并让飞船在近地处停下。卡索里斯（Carthoris）被说成完善了它。"
+    },
+    "facts_zh": [
+      "叙述者把目的地罗盘对准另一架飞行器，以便跟随它。",
+      "目的地控制罗盘可把飞船带到任一半球上选定的地点，并让飞船在近地处停下。"
+    ],
+    "related": [
+      "carthoris"
+    ]
+  },
+  {
+    "id": "dusar",
+    "name": {
+      "en": "Dusar",
+      "zh": "杜萨尔"
+    },
+    "summary": {
+      "en": "A Martian kingdom placed at fifteen degrees north and twenty degrees east of Horz, whose war rumours reached Helium.",
+      "zh": "杜萨尔是火星王国，位于赤道以北15度、霍尔兹（Horz）以东20度，关于它的战争传闻曾传到赫利厄姆（Helium）。"
+    },
+    "body": {
+      "en": "Dusar is a Martian kingdom. The source puts it at fifteen degrees north latitude and twenty degrees east of Horz.\n\nDusar appears in later passages as well. Rumours of war from it reached Helium, and a slave from the distant kingdom is mentioned in Manator.",
+      "zh": "杜萨尔（Dusar）是一个火星王国，位于赤道以北15度，在霍尔兹（Horz）以东20度。\n\n杜萨尔在后面的章节中也有出现：关于它的战争传闻传到了赫利厄姆（Helium），马纳托尔（Manator）则提到一名来自遥远杜萨尔的奴隶。"
+    },
+    "facts_zh": [
+      "杜萨尔位于赤道以北15度，在霍尔兹以东20度。",
+      "杜萨尔是一个火星王国。",
+      "关于杜萨尔的战争传闻传到了赫利厄姆。",
+      "马纳托尔提到了一名来自遥远杜萨尔的奴隶。"
+    ],
+    "related": [
+      "horz",
+      "helium",
+      "manator"
+    ]
+  },
+  {
+    "id": "ersite",
+    "name": {
+      "en": "Ersite",
+      "zh": "厄赛特"
+    },
+    "summary": {
+      "en": "Ersite is a kind of stone named in the story.",
+      "zh": "厄赛特（ersite）是故事中提到的一种石头。"
+    },
+    "body": {
+      "en": "Ersite is named as a kind of stone. The source gives no detail about its colour, use or where it is found, so the entry records only this basic fact. Anything further would have to come from outside the text, and this entry does not add it.",
+      "zh": "厄赛特（ersite）是一种石头。原文没有说明它的颜色、用途或产地，这里只记录这一基本事实。原文之外的任何信息，本条目都不予补充。"
+    },
+    "facts_zh": [
+      "厄赛特是一种石头。"
+    ],
+    "related": []
+  },
+  {
+    "id": "golden-cliffs",
+    "name": {
+      "en": "Golden Cliffs",
+      "zh": "金崖"
+    },
+    "summary": {
+      "en": "The Golden Cliffs have a cavernous portal through which the river Iss pours, and they contain a Chamber of Mystery.",
+      "zh": "金崖有一个洞穴状入口，伊斯河（River Iss）从中倾泻而出，崖内还有一座神秘之室。"
+    },
+    "body": {
+      "en": "The Golden Cliffs have a cavernous portal through which the river Iss pours. The cliffs also contain a Chamber of Mystery, which the source places inside them without giving further detail about the chamber itself. The source gives no other description of the cliffs’ height or extent.",
+      "zh": "金崖（Golden Cliffs）有一个洞穴状的入口，伊斯河（River Iss）从这里倾泻而出。崖内还有一座神秘之室（Chamber of Mystery）。原文只说它位于崖内，没有进一步描写这座密室。原文没有描述金崖的高度或范围。"
+    },
+    "facts_zh": [
+      "金崖有一个洞穴状入口，伊斯河从中倾泻而出。",
+      "金崖中有一座神秘之室。"
+    ],
+    "related": [
+      "river-iss"
+    ]
+  },
+  {
+    "id": "great-games",
+    "name": {
+      "en": "Great Games",
+      "zh": "大竞技"
+    },
+    "summary": {
+      "en": "The Great Games are an event at which captured prisoners are kept for the sport they provide.",
+      "zh": "大竞技是一场活动，被俘的囚犯被留下，作为其中罕见的一种娱乐。"
+    },
+    "body": {
+      "en": "The Great Games are an event at which captured prisoners are saved for the rare sport they furnish. The source presents the Games as the purpose for which these prisoners are kept, and gives no other details of the event, its setting or its rules.",
+      "zh": "大竞技是一场活动，被俘的囚犯被留下，用来提供其中罕见的一种娱乐。原文把大竞技视为这些囚犯被留下的目的，但没有描述这场活动的其他细节，包括场地和规则。"
+    },
+    "facts_zh": [
+      "被俘的囚犯被留下，供大竞技提供罕见的娱乐。"
+    ],
+    "related": []
+  },
+  {
+    "id": "haj-osis",
+    "name": {
+      "en": "Haj Osis",
+      "zh": "哈杰·奥西斯"
+    },
+    "summary": {
+      "en": "Haj Osis is the Jed of Tjanath, who sentences Tan Hadron to death.",
+      "zh": "哈杰·奥西斯是特亚纳斯（Tjanath）的杰德（jed，王），他判处坦·哈德隆（Tan Hadron）死刑。"
+    },
+    "body": {
+      "en": "Haj Osis is the Jed, or ruler, of Tjanath. In the passage he sentences Tan Hadron to death. The source does not describe the trial that led to the sentence or the reasons behind it, so the entry records only the judgment itself and the office held by the man who gives it.",
+      "zh": "哈杰·奥西斯（Haj Osis）是特亚纳斯（Tjanath）的杰德（jed，王）。他判处坦·哈德隆（Tan Hadron）死刑。原文没有交代导致判决的审判过程或判决理由，这里只记录判决本身，以及作出判决的人所任的职位。"
+    },
+    "facts_zh": [
+      "哈杰·奥西斯是特亚纳斯的杰德，他判处坦·哈德隆死刑。"
+    ],
+    "related": [
+      "tjanath",
+      "tan-hadron"
+    ]
+  },
+  {
+    "id": "holy-therns",
+    "name": {
+      "en": "Therns",
+      "zh": "圣瑟恩人"
+    },
+    "summary": {
+      "en": "The Holy Therns are a Martian religious cult whose members appear in several books, including as disguised guards at Helium.",
+      "zh": "圣瑟恩人是火星宗教派别，在多部作品中出现，有人曾乔装为赫利厄姆的城门守卫。"
+    },
+    "body": {
+      "en": "The Holy Therns are a Martian religious cult. Carter accuses them of a cruel lust toward the women of Barsoom.\n\nTheir presence is felt at Helium and in the wider world. Xodar identifies a dead red man as a Holy Thern, and the source says half the Helium gate guards were therns in disguise. The narrator also flies above one of their fortresses.\n\nThe cult's influence lingers and changes shape. Some Kaolians still hold to the discredited religion of the Holy Therns, a band of holy therns tried to revive the old religion of Issus, and a Thern of the Tenth Cycle is named Sator Throg.",
+      "zh": "圣瑟恩人（Holy Therns）是一个火星宗教派别。卡特指控他们对巴尔苏姆的女性怀有残酷的欲念。\n\n他们的踪迹在赫利厄姆（Helium）及更广阔的地方都能感到。克索达（Xodar）认出一具死去的红人是圣瑟恩人，原文说赫利厄姆城门守卫中有一半是乔装的瑟恩人。叙述者还曾飞越他们的一座堡垒上空。\n\n这一宗教的影响仍在延续，形式也在改变。仍有一些卡奥尔人（Kaolians）信奉已被摒弃的圣瑟恩人宗教；一群圣瑟恩人曾试图复兴伊苏斯（Issus）的古老宗教；第十个周期的一名瑟恩人名叫萨托尔·思罗格（Sator Throg）。"
+    },
+    "facts_zh": [
+      "卡特指控圣瑟恩人对巴尔苏姆的女性怀有残酷的欲念。",
+      "克索达认出一具死去的红人是圣瑟恩人，赫利厄姆城门守卫中有一半是乔装的瑟恩人。",
+      "叙述者飞越了圣瑟恩人的一座堡垒上空。",
+      "仍有一些卡奥尔人信奉已被摒弃的圣瑟恩人宗教。",
+      "圣瑟恩人是一个火星宗教派别。",
+      "第十个周期的一名圣瑟恩人名叫萨托尔·思罗格。",
+      "一群圣瑟恩人曾试图复兴伊苏斯的古老宗教。"
+    ],
+    "related": [
+      "xodar",
+      "helium",
+      "kaol",
+      "issus",
+      "john-carter"
+    ]
+  },
+  {
+    "id": "hor-vastus",
+    "name": {
+      "en": "Hor Vastus",
+      "zh": "霍尔·瓦斯图斯"
+    },
+    "summary": {
+      "en": "Hor Vastus pledges loyalty to John Carter and organises a secret force of fighting-men sworn to follow him.",
+      "zh": "霍尔·瓦斯图斯向约翰·卡特宣誓效忠，并组织了一支秘密武装，成员都宣誓追随卡特。"
+    },
+    "body": {
+      "en": "Hor Vastus greets Carthoris and swears fealty to John Carter by laying down his sword, a formal act of loyalty. He later takes on a delicate mission, organising a secret force of fighting-men sworn to follow John Carter. The source presents this as a formal act, and the passage gives no further detail on the force he organises.",
+      "zh": "霍尔·瓦斯图斯（Hor Vastus）迎见卡索里斯（Carthoris），放下佩剑，向约翰·卡特（John Carter）宣誓效忠，这是一个正式的忠诚之举。此后他负责组织一支秘密武装，这些战士都宣誓追随约翰·卡特。原文没有说明他所组织的武装的规模。"
+    },
+    "facts_zh": [
+      "霍尔·瓦斯图斯迎见卡索里斯，并放下佩剑，向约翰·卡特宣誓效忠。",
+      "霍尔·瓦斯图斯组织了一支秘密武装，成员都宣誓追随约翰·卡特。"
+    ],
+    "related": [
+      "carthoris",
+      "john-carter"
+    ]
+  },
+  {
+    "id": "incubator",
+    "name": {
+      "en": "Incubator",
+      "zh": "孵化器"
+    },
+    "summary": {
+      "en": "Incubators are walled chambers where green Martian eggs, laid in vaults, hatch after a five-year period of sun incubation.",
+      "zh": "孵化器是封闭的孵化室，绿色火星人的卵先产在地窖中，经过五年日照孵化后破壳。"
+    },
+    "body": {
+      "en": "Green Martian eggs are laid in vaults and then walled up in incubators. Hatching follows a five-year period of sun incubation, which the source gives as the length of incubation. The entry records only this process, with no further detail on the vaults or on the young that emerge.",
+      "zh": "绿色火星人的卵先产在地窖中，然后封入孵化器内。经过五年的日照孵化后，卵才会破壳。原文只描述了这一过程，没有进一步说明地窖的情况，也没有描写破壳而出的幼体。"
+    },
+    "facts_zh": [
+      "绿色火星人的卵产在地窖中，随后封入孵化器，经过五年的日照孵化后破壳。"
+    ],
+    "related": []
+  },
+  {
+    "id": "issus",
+    "name": {
+      "en": "Issus",
+      "zh": "伊苏斯"
+    },
+    "summary": {
+      "en": "Issus is the goddess of death and of life eternal, whose divinity John Carter and Tars Tarkas showed to be a myth.",
+      "zh": "伊苏斯是死亡与永生女神，约翰·卡特与塔斯·塔卡斯揭穿了这一神话。"
+    },
+    "body": {
+      "en": "Issus is invoked as the Goddess of Death and of Life Eternal. Her abode is on the banks of the Lost Sea of Korus, as one passage puts it.\n\nCarter declares that Issus is no god, but a cruel old woman who deceived her people. The source counts her goddess of life eternal among the myths that John Carter and Tars Tarkas disproved.",
+      "zh": "伊苏斯（Issus）被人祈请为死亡与永生女神。原文说，她的居所在科鲁斯失落之海（Lost Sea of Korus）的岸边。\n\n卡特宣称，伊苏斯并非神，只是一个残忍的老妇人，欺骗了她的人民。原文还把她作为永生女神的说法列为约翰·卡特与塔斯·塔卡斯（Tars Tarkas）揭穿的神话之一。"
+    },
+    "facts_zh": [
+      "伊苏斯被祈请为死亡与永生女神。",
+      "卡特宣称伊苏斯并非神，而是一个残忍的老妇人，欺骗了她的人民。",
+      "伊苏斯是死亡女神，居所在科鲁斯失落之海的岸边。",
+      "永生女神伊苏斯是一种神话，约翰·卡特与塔斯·塔卡斯揭穿了它。"
+    ],
+    "related": [
+      "lost-sea-of-korus",
+      "john-carter",
+      "tars-tarkas"
+    ]
+  },
+  {
+    "id": "jasoom",
+    "name": {
+      "en": "Jasoom (Earth)",
+      "zh": "贾苏姆（地球）"
+    },
+    "summary": {
+      "en": "Jasoom is the name Barsoomians sometimes use for Earth, according to the narrator.",
+      "zh": "贾苏姆是巴尔苏姆人有时用来称呼地球的名字，据叙述者所说。"
+    },
+    "body": {
+      "en": "Jasoom is the name Barsoomians sometimes give to Earth. The narrator says so when he explains where he comes from. The source offers no further account of how the name is used or how widely it is known on Barsoom.",
+      "zh": "贾苏姆（Jasoom）是巴尔苏姆人有时对地球的称呼。叙述者在说明自己来自何处时提到了这一点。原文没有进一步说明这个名字如何使用，也没有说明它在巴尔苏姆有多普遍。"
+    },
+    "facts_zh": [
+      "叙述者说，巴尔苏姆人有时称地球为贾苏姆。"
+    ],
+    "related": [
+      "vad-varo"
+    ]
+  },
+  {
+    "id": "kaolian-road",
+    "name": {
+      "en": "Kaolian Road",
+      "zh": "卡奥尔之路"
+    },
+    "summary": {
+      "en": "The Kaolian Road is a highway leading out of the city of Kaol.",
+      "zh": "卡奥尔之路是一条从卡奥尔（Kaol）城出发的大道。"
+    },
+    "body": {
+      "en": "The Kaolian Road is a highway that leads from the city of Kaol. The source describes a traveller going along it, away from the city. Beyond the road's starting point and its direction, the source gives no further detail about its surface, length or the country it crosses.",
+      "zh": "卡奥尔之路（Kaolian Road）是一条从卡奥尔（Kaol）城出发的大道。原文描写一名旅人沿着这条路离开卡奥尔城。除了起点和走向，原文没有进一步说明路面、长度或它穿过的地区。"
+    },
+    "facts_zh": [
+      "卡奥尔之路是一条从卡奥尔城出发的大道。"
+    ],
+    "related": [
+      "kaol"
+    ]
+  },
+  {
+    "id": "korad",
+    "name": {
+      "en": "Korad",
+      "zh": "科拉德"
+    },
+    "summary": {
+      "en": "Korad is a dead city on a former harbour, once a centre of commerce and culture, where John Carter courted Dejah Thoris.",
+      "zh": "科拉德是一座死城，原为港口，曾是商业与文化中心，约翰·卡特曾在它的大理石殿堂中向德加·索丽丝求爱。"
+    },
+    "body": {
+      "en": "Korad is a dead city built on a former harbour, said to have been a centre of commerce and culture. It is also a city of age-old marble halls, where John Carter courted Dejah Thoris, which gives the ruin a place in the romance of the story.",
+      "zh": "科拉德（Korad）是一座死城，建在一处旧港口之上，据说曾是商业与文化中心。它也是一座古老大理石殿堂的城市，约翰·卡特（John Carter）曾在这里向德加·索丽丝（Dejah Thoris）求爱，因而这座废墟在故事的爱情线中占有一席之地。"
+    },
+    "facts_zh": [
+      "科拉德是一座死城，原为港口，据说曾是商业与文化中心。",
+      "科拉德是一座古老大理石殿堂的死城，卡特曾在这里向德加·索丽丝求爱。"
+    ],
+    "related": [
+      "john-carter",
+      "dejah-thoris"
+    ]
+  },
+  {
+    "id": "lan-o",
+    "name": {
+      "en": "Lan-O",
+      "zh": "兰-奥"
+    },
+    "summary": {
+      "en": "Lan-O is a slave girl who tells Tara of the customs of Manator and its arena.",
+      "zh": "兰-奥是一名女奴，她向塔拉（Tara）讲述马纳托尔（Manator）的风俗和竞技场。"
+    },
+    "body": {
+      "en": "Lan-O is a slave girl who tells Tara about the customs of Manator, including its arena. The source uses her as the one who passes this knowledge on to Tara, so her role is that of a guide to the city's habits. The passage gives no further detail about her own background or position.",
+      "zh": "兰-奥（Lan-O）是一名女奴，她向塔拉（Tara）讲述马纳托尔（Manator）的风俗，包括那里的竞技场。原文借她之口把这些习俗告诉塔拉，她的作用相当于向导。原文没有进一步说明她本人的出身或地位。"
+    },
+    "facts_zh": [
+      "兰-奥是一名女奴，她向塔拉讲述马纳托尔的风俗和竞技场。"
+    ],
+    "related": [
+      "tara",
+      "manator"
+    ]
+  },
+  {
+    "id": "lothar",
+    "name": {
+      "en": "Lothar",
+      "zh": "洛萨尔"
+    },
+    "summary": {
+      "en": "Lothar is a city of the Lotharians, held in a single valley against the Torquasians and reached by one tiny entrance.",
+      "zh": "洛萨尔是洛萨尔人的城市，据守在一处山谷中抵御托尔夸斯人，只有一个狭小的入口。"
+    },
+    "body": {
+      "en": "Lothar is a city of the Lotharians. It holds out in a single valley against the Torquasians, and the valley is reached only through one tiny entrance.\n\nBeyond the Lotharian hills the speaker says he knows of nothing. Carthoris calls Lothar a city of ghosts.",
+      "zh": "洛萨尔（Lothar）是洛萨尔人（Lotharians）的城市。它据守在一处山谷中，抵御托尔夸斯人（Torquas），而这处山谷只有一个狭小的入口。\n\n说话者称，洛萨尔人的山丘之外他一无所知。卡索里斯（Carthoris）则称洛萨尔为鬼城。"
+    },
+    "facts_zh": [
+      "洛萨尔越过洛萨尔人的山丘之外，说话者一无所知。",
+      "洛萨尔是洛萨尔人的城市，据守在一处山谷中抵御托尔夸斯人。",
+      "洛萨尔要通过山谷中一个很小的入口才能进入。",
+      "卡索里斯称洛萨尔为鬼城。"
+    ],
+    "related": [
+      "lotharians",
+      "torquas",
+      "carthoris"
+    ]
+  },
+  {
+    "id": "luud",
+    "name": {
+      "en": "Luud",
+      "zh": "卢德"
+    },
+    "summary": {
+      "en": "Luud is the king of the kaldanes in Bantoom, who listens to them, produces their eggs and sent for Tara.",
+      "zh": "卢德是班图姆卡尔丹人的王，既聆听他们的意见，又产下他们的卵，还曾召见塔拉。"
+    },
+    "body": {
+      "en": "Luud is the king of the kaldanes in Bantoom and the producer of their eggs. He listens to the kaldanes and rules them.\n\nLuud sent for Tara, which brings him into contact with the human characters of the story. The source gives no further account of how he rules.",
+      "zh": "卢德（Luud）是班图姆（Bantoom）卡尔丹人（kaldane）的王，也是他们卵的产出者。他聆听卡尔丹人的意见，并统治着他们。\n\n卢德曾召见塔拉（Tara），由此与故事中的人类角色有了接触。原文没有进一步说明他的统治方式。"
+    },
+    "facts_zh": [
+      "卢德聆听卡尔丹人的意见，并是他们的统治者。",
+      "卢德是班图姆卡尔丹人的王，也是他们卵的产出者。",
+      "卢德曾召见塔拉。"
+    ],
+    "related": [
+      "bantoom",
+      "kaldane",
+      "tara"
+    ]
+  },
+  {
+    "id": "manatos",
+    "name": {
+      "en": "Manatos",
+      "zh": "马纳托斯"
+    },
+    "summary": {
+      "en": "Manatos is the second city of Manator, ruled by the jed U-Thor, who is loved by the people and rivals O-Tar.",
+      "zh": "马纳托斯是马纳托尔（Manator）的第二大城，由杰德乌-索尔统治，深受民众爱戴，并是奥-塔尔的对手。"
+    },
+    "body": {
+      "en": "Manatos is the second city of Manator. Its jed, U-Thor, is loved by the people, and the source describes him as the great Jed of Manatos and a rival of O-Tar. The passage gives no further detail about the city's streets, buildings or population.",
+      "zh": "马纳托斯（Manatos）是马纳托尔（Manator）的第二大城。它的杰德（jed，王）乌-索尔（U-Thor）深受民众爱戴，原文称他为马纳托斯伟大的杰德，也是奥-塔尔（O-Tar）的对手。原文没有进一步描写这座城市的街道、建筑或人口。"
+    },
+    "facts_zh": [
+      "马纳托斯是马纳托尔的第二大城，其杰德乌-索尔深受民众爱戴。",
+      "乌-索尔是马纳托斯伟大的杰德，也是奥-塔尔的对手。"
+    ],
+    "related": [
+      "manator",
+      "o-tar",
+      "u-thor"
+    ]
+  },
+  {
+    "id": "mu-tel",
+    "name": {
+      "en": "Mu Tel",
+      "zh": "穆·泰尔"
+    },
+    "summary": {
+      "en": "Mu Tel is a Prince of the House of Kan who offers a concealed hangar in a palace tower, where a flier is readied.",
+      "zh": "穆·泰尔是坎家族的王子，他在宫殿塔楼中提供了一处秘密机库，飞行器就在那里准备。"
+    },
+    "body": {
+      "en": "Mu Tel is Prince of the House of Kan. He provides the narrator with a concealed hangar in a tower of his palace. His artisans ready a flier for the expedition inside that hangar.",
+      "zh": "穆·泰尔（Mu Tel）是坎家族（House of Kan）的王子。他为叙述者在自己宫殿的一座塔楼中提供了一处秘密机库。他的工匠就在这座机库中为此次远征准备了一架飞行器（flier）。"
+    },
+    "facts_zh": [
+      "穆·泰尔是坎家族的王子，他帮助叙述者在宫殿塔楼中找到一处秘密机库。",
+      "穆·泰尔的工匠在秘密机库中为远征准备了一架飞行器。"
+    ],
+    "related": []
+  },
+  {
+    "id": "ninth-ray",
+    "name": {
+      "en": "Ninth ray",
+      "zh": "第九射线"
+    },
+    "summary": {
+      "en": "The ninth ray is a light ray that the atmosphere plant separates, stores and treats to make breathable air.",
+      "zh": "第九射线是一种光线，大气工厂将其分离、储存并加以处理，用来制造可供呼吸的空气。"
+    },
+    "body": {
+      "en": "The ninth ray is the light ray that the atmosphere plant separates, stores and treats to make breathable air. The source says the secret of the whole process hinges on the use of this ray. The source gives no further detail on how the ray is produced or stored.",
+      "zh": "第九射线是大气工厂分离、储存并处理的一种光线，处理后的结果是可供呼吸的空气。原文说，整个工艺的关键就在于使用这种射线。原文没有说明这种射线如何产生或储存。"
+    },
+    "facts_zh": [
+      "第九射线是大气工厂分离、储存并处理以制造可呼吸空气的光线。"
+    ],
+    "related": [
+      "atmosphere-plant"
+    ]
+  },
+  {
+    "id": "one-man-air-scout",
+    "name": {
+      "en": "One-man air scout",
+      "zh": "单人空中侦察机"
+    },
+    "summary": {
+      "en": "One-man air scouts are craft flown by a single pilot, which fly ahead of a fleet to guard it against surprise.",
+      "zh": "单人空中侦察机由一人驾驶，在舰队前方飞行，防止舰队遭到突袭。"
+    },
+    "body": {
+      "en": "A sparse screen of one-seat air scouts flies ahead of the fleet to guard it against surprise. Each scout is flown by a lone pilot, and the screen runs in front of the main force. The source does not describe the scouts' design or say how many make up the line.",
+      "zh": "一道稀疏的单人空中侦察机编队在舰队前方飞行，以防舰队遭到突袭。每架侦察机由一人驾驶，编队领先于主力飞行。原文没有描述侦察机的构造，也没有说明编队有多少架。"
+    },
+    "facts_zh": [
+      "一道稀疏的单人空中侦察机编队在舰队前方飞行，保护舰队免受突袭。"
+    ],
+    "related": []
+  },
+  {
+    "id": "orluk",
+    "name": {
+      "en": "Orluk",
+      "zh": "奥卢克"
+    },
+    "summary": {
+      "en": "The orluk is a black and yellow striped Arctic monster, and hunting it is described as a sport.",
+      "zh": "奥卢克是一种黑黄条纹的北极怪兽，猎杀它被说成是一种运动。"
+    },
+    "body": {
+      "en": "The orluk is a black and yellow striped Arctic monster. Hunting orluks is described as a sport. Two passages mention the animal, one for the hunt and one for its appearance, and the source gives no further account of its size or habits.",
+      "zh": "奥卢克（orluk）是一种黑黄条纹的北极怪兽，猎杀奥卢克被说成是一种运动。两段文字分别提到它的猎杀和外形，原文没有说明它的体型或习性。"
+    },
+    "facts_zh": [
+      "猎杀奥卢克被说成是一种运动。",
+      "奥卢克是一种黑黄条纹的北极怪兽。"
+    ],
+    "related": []
+  },
+  {
+    "id": "phao",
+    "name": {
+      "en": "Phao",
+      "zh": "法奥"
+    },
+    "summary": {
+      "en": "Phao is a woman who helps Tan Hadron and his companions escape the palace of Jahar; her home city is not stated.",
+      "zh": "法奥是一名女子，帮助坦·哈德隆及同伴逃离贾哈尔（Jahar）的宫殿，原文未说明她的家乡城市。"
+    },
+    "body": {
+      "en": "Phao helps Tan Hadron and his companions escape the palace of Jahar. When she is found again, a companion calls out her name.\n\nThe source does not state Phao's exact home city, so her origin is left open in this passage.",
+      "zh": "法奥帮助坦·哈德隆（Tan Hadron）和同伴逃离贾哈尔（Jahar）的宫殿。她被找回时，一名同伴喊出了她的名字。\n\n原文没有说明法奥的确切家乡城市，因此她的出身在此处仍不明确。"
+    },
+    "facts_zh": [
+      "同伴在找回她时喊出了法奥的名字。",
+      "法奥帮助坦·哈德隆和同伴逃离贾哈尔的宫殿。",
+      "原文没有说明法奥的确切家乡城市。"
+    ],
+    "related": [
+      "jahar",
+      "tan-hadron"
+    ]
+  },
+  {
+    "id": "pimalia",
+    "name": {
+      "en": "Pimalia",
+      "zh": "皮马利亚"
+    },
+    "summary": {
+      "en": "Pimalia is a gorgeous flowering plant.",
+      "zh": "皮马利亚是一种艳丽的开花植物。"
+    },
+    "body": {
+      "en": "Pimalia is a gorgeous flowering plant. The source offers only this description, with no detail on where it grows, how it looks or how it is used. The entry therefore records the one characteristic the text gives and no more.",
+      "zh": "皮马利亚（Pimalia）是一种艳丽的开花植物。原文只给出这一描述，没有说明它生长在哪里、外形如何或有何用途。因此这里只记录原文给出的这一特征。"
+    },
+    "facts_zh": [
+      "皮马利亚是一种艳丽的开花植物。"
+    ],
+    "related": []
+  },
+  {
+    "id": "plant-men",
+    "name": {
+      "en": "Plant men",
+      "zh": "植物人"
+    },
+    "summary": {
+      "en": "The plant men are hideous creatures that feed on blood and vegetation, have a single eye and inhabit the Valley Dor.",
+      "zh": "植物人是丑陋的生物，以血液和植物为食，只有一只眼睛，居住在多尔谷（Valley Dor）。"
+    },
+    "body": {
+      "en": "The plant men are hideous creatures that feed on blood and vegetation. The source says they are descended from the Tree of Life and purr when they attack. The plant men of Barsoom are said to inhabit the Valley Dor, and each has a single eye.\n\nCarter imagines Dejah Thoris facing the horrid plant men of the Land of the First Born, which places them in that region of the story.",
+      "zh": "植物人（Plant men）是丑陋的生物，以血液和植物为食。原文说他们是生命之树（Tree of Life）的后代，攻击时会发出咕噜声。巴尔苏姆的植物人居住在多尔谷（Valley Dor），每个都只有一只眼睛。\n\n卡特想象德加·索丽丝（Dejah Thoris）面对长子族之地（Land of the First Born）中可怕的植物人。"
+    },
+    "facts_zh": [
+      "植物人以血液和植物为食，据说是生命之树的后代，攻击时会发出咕噜声。",
+      "卡特想象德加·索丽丝面对长子族之地中可怕的植物人。",
+      "植物人是丑陋的生物，以顺河漂流的受害者为食。",
+      "巴尔苏姆的植物人居住在多尔谷，只有一只眼睛。"
+    ],
+    "related": [
+      "dejah-thoris",
+      "valley-dor",
+      "first-born"
+    ]
+  },
+  {
+    "id": "ptarth",
+    "name": {
+      "en": "Ptarth",
+      "zh": "普塔斯"
+    },
+    "summary": {
+      "en": "Ptarth is a Martian kingdom and one of three great powers of the eastern hemisphere, known for fast fliers.",
+      "zh": "普塔斯是火星王国，东半球三大强国之一，飞行器速度很快，在多部作品中都有提及。"
+    },
+    "body": {
+      "en": "Ptarth is a Martian kingdom whose capital city is named in the story. It lies north-east of Helium, about 9500 haads away, and is one of the three great powers of the eastern hemisphere, with Helium and Kaol.\n\nThe Ptarthians appear across the books. Red men from Helium and Ptarth gathered in the court of Salensus Oll. Thuvan Dihn is named as Jeddak of Ptarth, and Thuvia is of Ptarth.\n\nPtarth lies west of Phundahl, a little south and about an equal distance from Duhor. Its capital is described as the great capital of a nation, with fliers and landing stages comparable to Helium, and its fliers are named among the fastest, outstripped only by those of Helium.\n\nIn Helium, guests have drunk Ptarth's wine, and Prince Soran of Ptarth is named among the guests. Gahan and Tara speak of Hastor, Helium and Ptarth while they are held prisoner. Another reference point lies about 13500 haads away, which the text does not name.",
+      "zh": "普塔斯（Ptarth）是一个火星王国，首都在故事中有所提及。它位于赫利厄姆（Helium）东北方约9500哈德（haad）处，是东半球三大强国之一，另外两个是赫利厄姆和卡奥尔（Kaol）。\n\n普塔斯在多部作品中出现。来自赫利厄姆和普塔斯的红人曾聚集在萨伦苏斯·奥尔（Salensus Oll）的朝廷上。苏万·迪恩（Thuvan Dihn）被称为普塔斯的杰达克（jeddak，皇帝），苏维娅（Thuvia）则来自普塔斯。\n\n普塔斯位于芬达尔（Phundahl）以西较远处，略偏南，与杜霍尔（Duhor）距离大致相等。原文说它的首都是一个大国的首府，拥有可与赫利厄姆相比的飞行器停机坪。普塔斯的飞行器被列为最快的一类，仅次于赫利厄姆的飞行器。\n\n在赫利厄姆，人们喝到过普塔斯的葡萄酒，索兰亲王（Prince Soran）也在赫利厄姆的宾客之中。加汉（Gahan）与塔拉（Tara）被囚禁时，谈到了哈斯托尔（Hastor）、赫利厄姆和普塔斯。原文还提到，另有一处参照点距离普塔斯约13500哈德，但没有说明它是哪里。"
+    },
+    "facts_zh": [
+      "来自赫利厄姆和普塔斯的红人聚集在萨伦苏斯·奥尔的朝廷，普塔斯是一个红人国家。",
+      "苏万·迪恩被称为普塔斯的杰达克。",
+      "普塔斯是一个火星王国，故事中提到了它的首都。",
+      "普塔斯位于赫利厄姆东北约9500哈德处。",
+      "普塔斯是东半球三大强国之一，另两个是赫利厄姆和卡奥尔。",
+      "普塔斯距离某个参照点约13500哈德，原文没有说明参照点是什么。",
+      "索兰亲王是普塔斯人，在赫利厄姆的宾客之中被提到。",
+      "加汉与塔拉被囚禁时，谈到了哈斯托尔、赫利厄姆和普塔斯。",
+      "普塔斯位于芬达尔以西，略偏南，与杜霍尔距离大致相等。",
+      "普塔斯是一个大国的首府，拥有可与赫利厄姆相比的飞行器停机坪。",
+      "普塔斯的飞行器被列为最快的一类，仅次于赫利厄姆的飞行器。",
+      "苏维娅来自普塔斯。",
+      "赫利厄姆的一次聚会上供应了普塔斯的葡萄酒。"
+    ],
+    "related": [
+      "helium",
+      "kaol",
+      "salensus-oll",
+      "thuvan-dihn",
+      "thuvia",
+      "phundahl",
+      "duhor",
+      "prince-soran",
+      "gahan",
+      "tara",
+      "hastor"
+    ]
+  },
+  {
+    "id": "ptor-brothers",
+    "name": {
+      "en": "Ptor brothers",
+      "zh": "普托尔兄弟"
+    },
+    "summary": {
+      "en": "The three Ptor brothers are red Martian government officers who sheltered Carter on a farm near Zodanga.",
+      "zh": "三位普托尔兄弟是红色火星人的政府官员，曾在佐丹加（Zodanga）附近的一处农场庇护卡特。"
+    },
+    "body": {
+      "en": "The three Ptor brothers are red Martian government officers. They shelter Carter on a farm near Zodanga. The source names them as a group and gives no further detail on each brother. The source gives no further detail on their farm or their work for the government.",
+      "zh": "三位普托尔兄弟是红色火星人的政府官员。他们在佐丹加（Zodanga）附近的一处农场中庇护了约翰·卡特（John Carter）。原文只把他们作为一组来提及，没有分别描写每个人。原文没有说明这座农场的情况，也没有说明他们在政府中的具体工作。"
+    },
+    "facts_zh": [
+      "三位普托尔兄弟是红色火星人的政府官员，在佐丹加附近的农场中庇护卡特。"
+    ],
+    "related": [
+      "zodanga",
+      "john-carter"
+    ]
+  },
+  {
+    "id": "ras-thavas",
+    "name": {
+      "en": "Ras Thavas",
+      "zh": "拉斯·萨瓦斯"
+    },
+    "summary": {
+      "en": "Ras Thavas is an old surgeon of Toonol known for brain transplants and called the master mind of Mars.",
+      "zh": "拉斯·萨瓦斯是图诺尔（Toonol）的老外科医生，擅长脑移植，被称为火星的智者。"
+    },
+    "body": {
+      "en": "Ras Thavas is the old surgeon of Toonol, who performs brain transplants. He is called the master mind of Mars. His laboratory is on an island near Toonol, and the Tower of Thavas lies an inconsiderable distance from the city.\n\nHe also sold the body of a Duhorian girl to Xaxa, Jeddara of Phundahl. The source records this sale in one line and gives no further detail.",
+      "zh": "拉斯·萨瓦斯（Ras Thavas）是图诺尔（Toonol）的老外科医生，施行脑移植手术，被称为火星的智者。他的实验室在图诺尔附近的一座岛上，萨瓦斯塔（Tower of Thavas）距离图诺尔不远。\n\n他还把一名杜霍尔（Duhor）女子的身体卖给了芬达尔（Phundahl）的女杰达拉扎扎（Xaxa）。原文只用一句话记述了这笔交易。"
+    },
+    "facts_zh": [
+      "拉斯·萨瓦斯是图诺尔的老外科医生，施行脑移植手术。",
+      "拉斯·萨瓦斯的实验室位于图诺尔附近的一座岛上。",
+      "拉斯·萨瓦斯把一名杜霍尔女子的身体卖给了芬达尔的女杰达拉扎扎。",
+      "萨瓦斯塔距离图诺尔不远。",
+      "拉斯·萨瓦斯被称为火星的智者。"
+    ],
+    "related": [
+      "toonol",
+      "duhor",
+      "xaxa",
+      "phundahl"
+    ]
+  },
+  {
+    "id": "rykor",
+    "name": {
+      "en": "Rykor",
+      "zh": "赖科尔"
+    },
+    "summary": {
+      "en": "A rykor is the body carried by a kaldane, valued less than the harness or jewels it wears.",
+      "zh": "赖科尔是卡尔丹人（kaldane）所携带的躯体，价值低于它身上的挽具或珠宝。"
+    },
+    "body": {
+      "en": "A rykor is the body that a kaldane carries. The source says it has less value than the harness or jewels that go with it. The entry records only this comparison, with no further description of the animal or of how it is kept.",
+      "zh": "赖科尔（rykor）是卡尔丹人（kaldane）所携带的躯体。原文说，它的价值低于随行的挽具或珠宝。这里只记录这一比较，原文没有进一步描写它，也没有说明它是如何被饲养的。"
+    },
+    "facts_zh": [
+      "赖科尔是卡尔丹人携带的躯体，价值低于挽具或珠宝。"
+    ],
+    "related": [
+      "kaldane"
+    ]
+  },
+  {
+    "id": "sag-or",
+    "name": {
+      "en": "Sag Or",
+      "zh": "萨格·奥尔"
+    },
+    "summary": {
+      "en": "Sag Or is a noble named in the text, linked to Dar Tarus, and the favourite of Xaxa, the Jeddara.",
+      "zh": "萨格·奥尔是文中的贵族，与达尔·塔鲁斯相关，是扎扎女杰达拉的宠臣。"
+    },
+    "body": {
+      "en": "Sag Or is a noble named in the text, and Dar Tarus is connected to him. The source does not say how the two are related. He is also the favourite of Xaxa, the Jeddara. The source gives no further detail on his position at court.",
+      "zh": "萨格·奥尔（Sag Or）是文中提到的一位贵族，与达尔·塔鲁斯（Dar Tarus）有关联。原文没有说明两人的关系。他还是扎扎（Xaxa）女杰达拉的宠臣。原文没有说明他在宫廷中的具体职位。"
+    },
+    "facts_zh": [
+      "萨格·奥尔是文中提到的一位贵族，与达尔·塔鲁斯有关联。",
+      "萨格·奥尔是扎扎女杰达拉的宠臣。"
+    ],
+    "related": [
+      "dar-tarus",
+      "xaxa"
+    ]
+  },
+  {
+    "id": "salensus-oll",
+    "name": {
+      "en": "Salensus Oll",
+      "zh": "萨伦苏斯·奥尔"
+    },
+    "summary": {
+      "en": "Salensus Oll is Jeddak of Jeddaks and ruler of Okar, who holds his court in Kadabra.",
+      "zh": "萨伦苏斯·奥尔是杰达克中的杰达克，奥卡（Okar）的统治者，在卡达布拉（Kadabra）设宫廷。"
+    },
+    "body": {
+      "en": "Salensus Oll is Jeddak of Jeddaks and ruler of Okar. A separate listing also names him as Jeddak of Okar.\n\nHe holds his court in Kadabra, where Red men from Helium and Ptarth once gathered before him.",
+      "zh": "萨伦苏斯·奥尔（Salensus Oll）是杰达克中的杰达克，奥卡（Okar）的统治者。另一处记载也称他为奥卡的杰达克。\n\n他在卡达布拉（Kadabra）设立宫廷。来自赫利厄姆（Helium）和普塔斯（Ptarth）的红人，曾聚集在他的朝廷上。"
+    },
+    "facts_zh": [
+      "萨伦苏斯·奥尔是杰达克中的杰达克，也是奥卡的统治者。",
+      "萨伦苏斯·奥尔在卡达布拉设立宫廷。",
+      "萨伦苏斯·奥尔是奥卡的杰达克。"
+    ],
+    "related": [
+      "okar",
+      "kadabra",
+      "helium",
+      "ptarth"
+    ]
+  },
+  {
+    "id": "skeel",
+    "name": {
+      "en": "Skeel",
+      "zh": "斯基尔"
+    },
+    "summary": {
+      "en": "Skeel is a Martian hardwood.",
+      "zh": "斯基尔（skeel）是一种火星硬木。"
+    },
+    "body": {
+      "en": "Skeel is a Martian hardwood. The source gives only this description, with no detail on where it grows or what it is used for. The entry therefore records the one characteristic the text gives and no more about the tree or its wood.",
+      "zh": "斯基尔（skeel）是一种火星硬木。原文只给出这一描述，没有说明它生长在哪里或有何用途。因此这里只记录原文给出的这一特征，不对这种树木或木材做更多推测。"
+    },
+    "facts_zh": [
+      "斯基尔是一种火星硬木。"
+    ],
+    "related": []
+  },
+  {
+    "id": "tal",
+    "name": {
+      "en": "Tal",
+      "zh": "塔尔"
+    },
+    "summary": {
+      "en": "The tal is a Martian unit of time equal to a Martian second.",
+      "zh": "塔尔（tal）是火星上的一秒，属于计时单位。"
+    },
+    "body": {
+      "en": "A tal is a Martian second, a unit of time on Barsoom. The source gives this definition alongside other Martian units, such as the xat, which is a Martian minute. It does not say how many tals make up a larger unit, so the entry records only the definition itself.",
+      "zh": "塔尔（tal）是火星上的一秒，是巴尔苏姆的计时单位。原文在同一处给出其他火星单位，例如克萨特（xat），即火星上的一分钟。原文没有说明多少个塔尔组成更大的单位，这里只记录定义本身。"
+    },
+    "facts_zh": [
+      "塔尔是火星上的一秒。"
+    ],
+    "related": [
+      "xat"
+    ]
+  },
+  {
+    "id": "talu",
+    "name": {
+      "en": "Talu",
+      "zh": "塔卢"
+    },
+    "summary": {
+      "en": "Talu is a rebel prince of Marentina and nephew of Salensus Oll, who gave the narrator directions to Kadabra.",
+      "zh": "塔卢是马伦蒂娜（Marentina）的叛乱亲王，萨伦苏斯·奥尔的侄子，曾为叙述者指点通往卡达布拉的路线。"
+    },
+    "body": {
+      "en": "Talu is the nephew of Salensus Oll and rules the principality of Marentina in revolt. The source calls him a rebel prince of Marentina.\n\nTalu gave the narrator precise instructions for travelling to Kadabra, which this passage calls the capital.",
+      "zh": "塔卢（Talu）是萨伦苏斯·奥尔（Salensus Oll）的侄子，在起义中统治着马伦蒂娜（Marentina）公国，被称为马伦蒂娜的叛乱亲王。\n\n他为叙述者细致地指明了前往卡达布拉（Kadabra）的路线，原文说卡达布拉是那里的首都。"
+    },
+    "facts_zh": [
+      "塔卢是萨伦苏斯·奥尔的侄子，在起义中统治着马伦蒂娜公国。",
+      "塔卢为前往卡达布拉的旅程给出了细致的路线指引。",
+      "塔卢是马伦蒂娜的叛乱亲王。"
+    ],
+    "related": [
+      "salensus-oll",
+      "kadabra",
+      "marentina"
+    ]
+  },
+  {
+    "id": "tara",
+    "name": {
+      "en": "Tara of Helium",
+      "zh": "赫利厄姆的塔拉"
+    },
+    "summary": {
+      "en": "Tara of Helium is a princess of Helium and daughter of Dejah Thoris, who once flew out of the city alone at night, heading northwest.",
+      "zh": "赫利厄姆的塔拉是赫利厄姆（Helium）的公主、德加·索丽丝之女，曾独自在夜里驾机离开城市，向西北飞去。"
+    },
+    "body": {
+      "en": "Tara of Helium is a princess of Helium and the daughter of Dejah Thoris. The text says only her mother, Dejah Thoris, could outshine her in beauty. One night she flies out of Helium alone in her flier, heading northwest, and the source does not say why she chooses that direction.",
+      "zh": "赫利厄姆（Helium）的塔拉（Tara）是赫利厄姆的公主，德加·索丽丝（Dejah Thoris）之女。原文说，只有她的母亲德加·索丽丝才能比她更美。一个夜晚，她独自驾驶飞行器离开赫利厄姆，向西北飞去，原文没有说明她为何选择这个方向。"
+    },
+    "facts_zh": [
+      "赫利厄姆的塔拉是赫利厄姆的公主，德加·索丽丝之女。",
+      "塔拉独自在夜里驾驶飞行器离开赫利厄姆，向西北飞去。"
+    ],
+    "related": [
+      "helium",
+      "dejah-thoris"
+    ]
+  },
+  {
+    "id": "tardos-mors",
+    "name": {
+      "en": "Tardos Mors",
+      "zh": "塔多斯·莫尔斯"
+    },
+    "summary": {
+      "en": "Tardos Mors is the Jeddak of Helium and grandfather of Dejah Thoris, who left Helium with an expedition to search for her and his son.",
+      "zh": "塔多斯·莫尔斯是赫利厄姆的杰达克，德加·索丽丝的祖父，曾率远征队离开赫利厄姆，去北半球寻找她和儿子。"
+    },
+    "body": {
+      "en": "Tardos Mors is the Jeddak of Helium and the grandfather of Dejah Thoris. Tal Hajus invokes him when he threatens her, and the source describes him as Jeddak of Helium in several books.\n\nTardos Mors leaves Helium with an expedition to search the northern hemisphere for Dejah Thoris and his son. The source notes that his absence from Helium has lasted a long time.\n\nAcross the books he is identified by the same two roles: Jeddak of Helium and grandfather of Dejah Thoris.",
+      "zh": "塔多斯·莫尔斯（Tardos Mors）是赫利厄姆（Helium）的杰达克，德加·索丽丝（Dejah Thoris）的祖父。塔尔·哈加斯（Tal Hajus）威胁德加·索丽丝时，正是拿这位祖父来说事。\n\n塔多斯·莫尔斯率远征队离开赫利厄姆，前往北半球寻找德加·索丽丝和他的儿子。原文说，他离开赫利厄姆已有很长时间。\n\n在多部作品中，他都被同样地称为赫利厄姆的杰达克和德加·索丽丝的祖父。"
+    },
+    "facts_zh": [
+      "塔尔·哈加斯威胁德加·索丽丝时，提到塔多斯·莫尔斯是她的祖父。",
+      "塔多斯·莫尔斯是赫利厄姆的杰达克，也是德加·索丽丝的祖父。",
+      "塔多斯·莫尔斯是赫利厄姆的杰达克，也是德加·索丽丝的祖父。",
+      "塔多斯·莫尔斯率远征队离开赫利厄姆，前往北半球寻找德加·索丽丝和他的儿子。",
+      "塔多斯·莫尔斯是赫利厄姆的杰达克，也是德加·索丽丝的祖父。",
+      "塔多斯·莫尔斯已经离开很久。",
+      "塔多斯·莫尔斯是德加·索丽丝的祖父，也是赫利厄姆的杰达克。",
+      "塔多斯·莫尔斯是赫利厄姆的杰达克。"
+    ],
+    "related": [
+      "helium",
+      "dejah-thoris",
+      "john-carter",
+      "mors-kajak",
+      "carthoris"
+    ]
+  },
+  {
+    "id": "tars-tarkas",
+    "name": {
+      "en": "Tars Tarkas",
+      "zh": "塔斯·塔卡斯"
+    },
+    "summary": {
+      "en": "Tars Tarkas is a green man, Jeddak of the Tharks and Carter's closest friend among the green men, who became chief after defeating Tal Hajus.",
+      "zh": "塔斯·塔卡斯是绿人，萨克（Thark）的杰达克，也是卡特在绿人中最亲密的朋友，曾在决斗中击败塔尔·哈加斯。"
+    },
+    "body": {
+      "en": "Tars Tarkas is a vice-chieftain of the Tharks who captures Carter on the sea bottom. He becomes Jeddak of Thark after defeating Tal Hajus in single combat, and is described as the fiercest of the green men.\n\nHe is the father of Sola, a fact Sola tells him in the Thark camp. The council of Thark sends fifty chieftains to speak with him about his return from Dor.\n\nHe gathers 250,000 fighting men from many green hordes for the expedition, and he is Carter's closest friend among the green men. With Carter, he exposes the myth of Issus.",
+      "zh": "塔斯·塔卡斯（Tars Tarkas）原为萨克（Thark）的副酋长，在海底俘虏了卡特（Carter）。他在单人决斗中击败塔尔·哈加斯（Tal Hajus）后，成为萨克的杰达克，被认为是绿人中最凶猛的一位。\n\n他是索拉（Sola）的父亲，这一点是索拉在萨克营地中告诉他的。萨克的议会派出五十名酋长，与他商谈他从多尔谷（Valley Dor）归来的事。\n\n他从多个绿人部落中召集了二十五万名战士参与远征。他是卡特在绿人中最亲密的朋友，与卡特一起揭穿了伊苏斯（Issus）的神话。"
+    },
+    "facts_zh": [
+      "塔斯·塔卡斯是萨克的副酋长，在海底俘虏了卡特。",
+      "他是索拉的父亲，这一点是索拉在萨克营地中告诉他的。",
+      "他在单人决斗中击败塔尔·哈加斯后，成为萨克的杰达克。",
+      "他是萨克的杰达克，也是卡特在绿人中最亲密的朋友。",
+      "萨克的议会派出五十名酋长，与他商谈他从多尔谷归来的事。",
+      "他从多个绿人部落中召集了二十五万名战士。",
+      "他是萨克的杰达克，也是绿人中最凶猛的一位。",
+      "他是绿人，也是萨克的酋长。",
+      "他是萨克的绿人，与卡特一起揭穿了伊苏斯的神话。"
+    ],
+    "related": [
+      "john-carter",
+      "sola",
+      "thark",
+      "issus",
+      "tal-hajus",
+      "valley-dor"
+    ]
+  },
+  {
+    "id": "than-kosis",
+    "name": {
+      "en": "Than Kosis",
+      "zh": "桑·科西斯"
+    },
+    "summary": {
+      "en": "Than Kosis is Jeddak of Zodanga, an enemy of Helium, who was killed by Carter in the battle in the palace of Zodanga.",
+      "zh": "桑·科西斯是佐丹加（Zodanga）的杰达克，赫利厄姆的敌人，在佐丹加宫殿的战斗中被卡特杀死。"
+    },
+    "body": {
+      "en": "Than Kosis is the Jeddak of Zodanga and an enemy of Helium. According to the source, Carter killed him during the battle in the palace of Zodanga. The source gives no further detail on the battle or on his reign, and records only these two facts about him.",
+      "zh": "桑·科西斯（Than Kosis）是佐丹加（Zodanga）的杰达克，赫利厄姆（Helium）的敌人。原文说，卡特在佐丹加宫殿的战斗中杀死了他。原文没有描写这场战斗或他的统治，关于他只记录了这两点。"
+    },
+    "facts_zh": [
+      "桑·科西斯是佐丹加的杰达克，赫利厄姆的敌人。",
+      "卡特在佐丹加宫殿的战斗中杀死了桑·科西斯。"
+    ],
+    "related": [
+      "zodanga",
+      "helium",
+      "john-carter"
+    ]
+  },
+  {
+    "id": "thurds",
+    "name": {
+      "en": "Thurds",
+      "zh": "瑟德人"
+    },
+    "summary": {
+      "en": "The Thurds are a green horde hostile to Torquas.",
+      "zh": "瑟德人是与托尔夸斯（Torquas）敌对的绿人部落。"
+    },
+    "body": {
+      "en": "The Thurds are a green horde, and the source describes them as hostile to Torquas, another green horde. The source gives no further detail on their numbers, territory or customs, so the entry records only their relation to Torquas. They are named only in relation to that horde.",
+      "zh": "瑟德人（Thurds）是一个绿人部落，原文说他们与托尔夸斯（Torquas）这另一绿人部落敌对。原文没有说明他们的人数、领地或风俗，因此这里只记录他们与托尔夸斯的关系。原文只在与该部落的关系中提到他们。"
+    },
+    "facts_zh": [
+      "瑟德人是一个与托尔夸斯敌对的绿人部落。"
+    ],
+    "related": [
+      "torquas"
+    ]
+  },
+  {
+    "id": "tjanath",
+    "name": {
+      "en": "Tjanath",
+      "zh": "特亚纳斯"
+    },
+    "summary": {
+      "en": "Tjanath is a city reached by travelling south-west from Jahar, with prison pits, and it is the birthplace of Tavia.",
+      "zh": "特亚纳斯是一座城市，从贾哈尔（Jahar）向西南行即可到达，城中有用作牢狱的坑洞，塔维亚（Tavia）出生于此。"
+    },
+    "body": {
+      "en": "Tjanath lies south-west of Jahar and is reached by travelling in that direction. It is the birthplace of Tavia, who was stolen from it as a child.\n\nThe city has pits used as dungeons for prisoners. Its Jed, Haj Osis, sentences Tan Hadron to death.",
+      "zh": "特亚纳斯（Tjanath）位于贾哈尔（Jahar）的西南方，向西南行进即可到达。塔维亚（Tavia）出生于此，幼年时被人从这里偷走。\n\n城中有用作地牢的坑洞，专门关押囚犯。它的杰德（jed，王）哈杰·奥西斯（Haj Osis）判处坦·哈德隆（Tan Hadron）死刑。"
+    },
+    "facts_zh": [
+      "从贾哈尔向西南行进即可到达特亚纳斯。",
+      "塔维亚出生于特亚纳斯，幼年时被人从这里偷走。",
+      "特亚纳斯有用作地牢的坑洞。",
+      "哈杰·奥西斯是特亚纳斯的杰德，他判处坦·哈德隆死刑。"
+    ],
+    "related": [
+      "jahar",
+      "tavia",
+      "pits-of-tjanath",
+      "haj-osis",
+      "tan-hadron"
+    ]
+  },
+  {
+    "id": "torquas",
+    "name": {
+      "en": "Torquas",
+      "zh": "托尔夸斯"
+    },
+    "summary": {
+      "en": "Torquas is a green horde that conquered most of Barsoom, and the deserted ancient city that gives it its name, on the route from Helium to Jahar.",
+      "zh": "托尔夸斯是征服了巴尔苏姆大部分地区的绿人部落，得名于同名的荒废古城，该城位于从赫利厄姆通往贾哈尔的路线上。"
+    },
+    "body": {
+      "en": "Torquas is a green horde that has conquered most of Barsoom, except the valley of Lothar. The Torquasians take their name from the city of Torquas, once one of the most magnificent and powerful cities of ancient Barsoom.\n\nThe city is now deserted and inhabited by roaming tribes of green men, and it lay directly on the route from Helium toward Jahar. Torquas holds a fastness in mountains reached through low foothills, and the city of Aaanthor is about two hundred haads from its boundary.",
+      "zh": "托尔夸斯（Torquas）是征服了巴尔苏姆大部分地区的绿人部落，只有洛萨尔（Lothar）的山谷未被征服。这个部落的名字来自同名古城，该城曾是古代巴尔苏姆最壮丽、最强大的城市之一。\n\n如今这座古城已经荒废，只有游荡的绿人部落居住。它正位于从赫利厄姆（Helium）通往贾哈尔（Jahar）的路线上。托尔夸斯的要塞在山中，要经过低矮的山麓才能抵达；从其边界到阿安索尔（Aaanthor）城约二百哈德（haad）。"
+    },
+    "facts_zh": [
+      "托尔夸斯的要塞位于山中，需经过低矮的山麓才能抵达。",
+      "托尔夸斯是一个绿人部落，征服了巴尔苏姆大部分地区，只有洛萨尔的山谷除外。",
+      "从托尔夸斯的边界到阿安索尔城约二百哈德。",
+      "托尔夸斯曾是古代巴尔苏姆最壮丽、最强大的城市之一，如今已荒废。",
+      "荒废的托尔夸斯如今有游荡的绿人部落居住。",
+      "托尔夸斯正处在从赫利厄姆通往贾哈尔的路线上。"
+    ],
+    "related": [
+      "lothar",
+      "helium",
+      "jahar",
+      "aaanthor"
+    ]
+  },
+  {
+    "id": "tul-axtar",
+    "name": {
+      "en": "Tul Axtar",
+      "zh": "图尔·阿克斯塔尔"
+    },
+    "summary": {
+      "en": "Tul Axtar is the Jeddak of Jahar, whose navy is painted blue, and who is threatened with death if any ship of Helium is destroyed.",
+      "zh": "图尔·阿克斯塔尔是贾哈尔（Jahar）的杰达克，海军涂成蓝色，若赫利厄姆的飞船被毁，他会被威胁处死。"
+    },
+    "body": {
+      "en": "Tul Axtar is the Jeddak of Jahar, and his navy is painted blue. The source states that he is threatened with death if any ship of Helium is destroyed, so his fate is tied to the safety of Helium's ships in the story.",
+      "zh": "图尔·阿克斯塔尔（Tul Axtar）是贾哈尔（Jahar）的杰达克，其海军涂成蓝色。原文说，若赫利厄姆（Helium）的任何一艘飞船被毁，他便会被威胁处死，因此他的命运与赫利厄姆飞船的安全联系在了一起。"
+    },
+    "facts_zh": [
+      "图尔·阿克斯塔尔是贾哈尔的杰达克，其海军涂成蓝色。",
+      "若赫利厄姆的任何一艘飞船被毁，图尔·阿克斯塔尔便会被威胁处死。"
+    ],
+    "related": [
+      "jahar",
+      "helium"
+    ]
+  },
+  {
+    "id": "tur",
+    "name": {
+      "en": "Tur (religion)",
+      "zh": "图尔（宗教）"
+    },
+    "summary": {
+      "en": "Tur is the one god of a religion whose followers hold that Tur made Barsoom and created man and animals.",
+      "zh": "图尔是一种宗教的唯一之神，其信徒认为图尔创造了巴尔苏姆、人类与动物。"
+    },
+    "body": {
+      "en": "Tur is the god of a religion whose followers say there is but one god, and he is Tur. A temple of Tur is described as the god worshipped by the people.\n\nThe religion holds that Tur made Barsoom and created man and animals. Dar Tarus speaks for the faith in the source, and the sacred book Turgan is said to be written by Tur himself.",
+      "zh": "图尔（Tur）是一种宗教的神。其信徒认为，神只有一位，就是图尔。原文说，一座图尔神庙供奉的是人们所崇拜的神。\n\n该宗教认为，图尔创造了巴尔苏姆，也创造了人类与动物。达尔·塔鲁斯（Dar Tarus）代表这一信仰发言。圣书图尔干（Turgan）据说也是图尔亲笔所写。"
+    },
+    "facts_zh": [
+      "一座图尔神庙供奉的是人们所崇拜的神。",
+      "图尔的信徒说，神只有一位，那就是图尔。",
+      "图尔教认为，图尔创造了巴尔苏姆，也创造了人类与动物。"
+    ],
+    "related": [
+      "turgan",
+      "dar-tarus"
+    ]
+  },
+  {
+    "id": "turgan",
+    "name": {
+      "en": "Turgan (sacred book)",
+      "zh": "图尔干（圣书）"
+    },
+    "summary": {
+      "en": "Turgan is the book written by Tur himself and used as the proof of the religion of Tur.",
+      "zh": "图尔干是图尔亲笔所著的书，被用作该宗教的凭证。"
+    },
+    "body": {
+      "en": "Turgan is the book that Tur himself is said to have written. The source says it is used as the proof of the religion, so the book supports the faith. The passages used here give no further content of the book.",
+      "zh": "图尔干（Turgan）是图尔亲笔所写的书，原文说它被用作该宗教的凭证，因此这本书是这一信仰的支撑。所用段落没有提供这本书的其他内容。"
+    },
+    "facts_zh": [
+      "图尔干是图尔亲笔所写的书，被用作该宗教的凭证。"
+    ],
+    "related": [
+      "tur"
+    ]
+  },
+  {
+    "id": "vad-varo",
+    "name": {
+      "en": "Vad Varo",
+      "zh": "瓦德·瓦罗"
+    },
+    "summary": {
+      "en": "Vad Varo is the name Ras Thavas gave the Earth narrator, who says he comes from Earth, which Barsoomians call Jasoom.",
+      "zh": "瓦德·瓦罗是拉斯·萨瓦斯为这位地球来客取的名字，他说自己来自巴尔苏姆人所称的贾苏姆（地球）。"
+    },
+    "body": {
+      "en": "Vad Varo is the name Ras Thavas uses for the narrator, a name the narrator says Ras Thavas gave him. The narrator says he is from Earth, which Barsoomians call Jasoom. The passage gives no further detail on the meaning of the name or on Ras Thavas’s reasons for choosing it.",
+      "zh": "瓦德·瓦罗（Vad Varo）是拉斯·萨瓦斯（Ras Thavas）称呼叙述者时用的名字，叙述者说这是对方为他取的。他自称来自地球，而巴尔苏姆人称地球为贾苏姆（Jasoom）。原文没有说明这个名字的含义，也没有说明拉斯·萨瓦斯为何这样取名。"
+    },
+    "facts_zh": [
+      "拉斯·萨瓦斯称这位地球来的叙述者为瓦德·瓦罗，叙述者说这是对方为他取的名字。",
+      "叙述者说他来自地球，巴尔苏姆人称地球为贾苏姆。"
+    ],
+    "related": [
+      "ras-thavas",
+      "jasoom"
+    ]
+  },
+  {
+    "id": "vas-kor",
+    "name": {
+      "en": "Vas Kor",
+      "zh": "瓦斯·科尔"
+    },
+    "summary": {
+      "en": "Vas Kor is a noble of Dusar.",
+      "zh": "瓦斯·科尔是杜萨尔（Dusar）的贵族。"
+    },
+    "body": {
+      "en": "Vas Kor is a Dusarian noble, a man of the kingdom of Dusar. The source gives only this description, with no detail on his rank, deeds or family, so the entry records only his standing as a noble of that kingdom.",
+      "zh": "瓦斯·科尔（Vas Kor）是杜萨尔（Dusar）的贵族。原文只给出这一身份，没有说明他的等级、事迹或家族，因此这里只记录他作为该王国贵族的身份。"
+    },
+    "facts_zh": [
+      "瓦斯·科尔是杜萨尔的贵族。"
+    ],
+    "related": [
+      "dusar"
+    ]
+  },
+  {
+    "id": "xat",
+    "name": {
+      "en": "Xat",
+      "zh": "克萨特"
+    },
+    "summary": {
+      "en": "A xat is a Martian minute, a unit of time.",
+      "zh": "克萨特（xat）是火星上的一分钟，属于计时单位。"
+    },
+    "body": {
+      "en": "A xat is a Martian minute, a unit of time on Barsoom. The source places it in the same passage as the tal, which is a Martian second. The text gives no further detail on how the Martian units relate to Earth time.",
+      "zh": "克萨特（xat）是火星上的一分钟，是巴尔苏姆的计时单位。原文在同一处提到塔尔（tal），即火星上的一秒。原文没有进一步说明火星单位与地球时间的换算关系。"
+    },
+    "facts_zh": [
+      "克萨特是火星上的一分钟。"
+    ],
+    "related": [
+      "tal"
+    ]
+  },
+  {
+    "id": "yersted",
+    "name": {
+      "en": "Yersted",
+      "zh": "叶尔斯特德"
+    },
+    "summary": {
+      "en": "Yersted is the commander of a submarine and was a prisoner of Carter's forces in Omean.",
+      "zh": "叶尔斯特德是一艘潜艇的指挥官，曾是卡特部队在奥米安（Omean）俘获的囚犯。"
+    },
+    "body": {
+      "en": "Yersted is the commander of the submarine. He is among the prisoners taken by Carter's forces in Omean. The source gives no further detail on his role or fate. The passage places him among the prisoners taken at Omean and gives no further detail on the submarine he commanded.",
+      "zh": "叶尔斯特德（Yersted）是潜艇的指挥官。他是卡特部队在奥米安海（Omean）俘获的囚犯之一。原文没有进一步说明他的角色或命运。原文只把他放在奥米安的俘虏之中，没有进一步描写他指挥的潜艇。"
+    },
+    "facts_zh": [
+      "叶尔斯特德是潜艇的指挥官，也是卡特部队在奥米安的俘虏。"
+    ],
+    "related": [
+      "submarine",
+      "omean",
+      "john-carter"
+    ]
+  },
+  {
+    "id": "zitidar",
+    "name": {
+      "en": "Zitidar",
+      "zh": "齐蒂达尔"
+    },
+    "summary": {
+      "en": "Zitidars are heavy, mastodon-like draught animals that haul caravan loads and are herded with thoats on the grazing land of Gathol.",
+      "zh": "齐蒂达尔是像乳齿象一样的重型役畜，用来拉运商队货物，在加索尔（Gathol）的牧场上与索特（thoat）一同放养。"
+    },
+    "body": {
+      "en": "Zitidars are heavy draught animals, bred like mastodons, that haul the caravan's loads. The source calls them mastodonian draught animals in its own listing.\n\nOn the grazing land of Gathol, zitidars are herded together with thoats.",
+      "zh": "齐蒂达尔（zitidar）是重型役畜，像乳齿象一样饲养，用来拖运商队的货物。原文把它们称为乳齿象式的役畜。\n\n在加索尔（Gathol）的牧场上，齐蒂达尔与索特（thoat）一同放养。"
+    },
+    "facts_zh": [
+      "齐蒂达尔是体型庞大的役畜，像乳齿象一样饲养，用来拉运商队的货物。",
+      "齐蒂达尔是乳齿象式的役畜。",
+      "齐蒂达尔与索特一起在加索尔的牧场上放养。"
+    ],
+    "related": [
+      "gathol",
+      "thoat"
+    ]
+  }
+]

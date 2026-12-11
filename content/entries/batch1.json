@@ -1,0 +1,785 @@
+[
+  {
+    "id": "atmosphere-plant",
+    "name": { "en": "Atmosphere plant", "zh": "大气工厂" },
+    "summary": { "en": "The machinery that makes the artificial atmosphere, kept by an old keeper. A madman once tried to destroy it.", "zh": "制造人工大气的机器，由一位老看守人照管，曾有疯子企图摧毁它。" },
+    "body": {
+      "en": "The machinery that makes the artificial atmosphere is housed in a building. Carter finds the plant's old keeper there and learns that the machinery pumps air using the ninth ray.\n\nA madman once attempted to destroy the atmosphere plant.",
+      "zh": "制造人工大气的机器安置在一座建筑里。约翰·卡特（John Carter）在那里找到了老看守人，并得知机器利用第九射线（ninth ray）输送空气。\n\n一个疯子曾企图摧毁大气工厂。"
+    },
+    "facts_zh": [
+      "卡特找到大气工厂的看守人，并得知其机器利用第九射线输送空气。",
+      "制造人工大气的机器就安置在卡特找到老看守人的那座建筑里。",
+      "一个疯子曾试图摧毁大气工厂。"
+    ],
+    "related": ["john-carter", "ninth-ray"]
+  },
+  {
+    "id": "bar-comas",
+    "name": { "en": "Bar Comas", "zh": "巴尔·科马斯" },
+    "summary": { "en": "The young Jeddak of Warhoon, killed in a duel with his lieutenant Dak Kova.", "zh": "沃洪的年轻杰达克（皇帝），在与副手达克·科瓦的决斗中丧命。" },
+    "body": {
+      "en": "Bar Comas is the young Jeddak of Warhoon. He is killed in a duel with his lieutenant, Dak Kova.",
+      "zh": "巴尔·科马斯（Bar Comas）是沃洪的年轻杰达克（皇帝）。他在与副手达克·科瓦的决斗中丧命。"
+    },
+    "facts_zh": [
+      "巴尔·科马斯是沃洪的年轻杰达克，在与副手达克·科瓦的决斗中丧命。"
+    ],
+    "related": ["warhoon"]
+  },
+  {
+    "id": "dar-tarus",
+    "name": { "en": "Dar Tarus", "zh": "达尔·塔鲁斯" },
+    "summary": { "en": "A companion who takes the controls of the flier.", "zh": "一名同伴，接管了飞行器（flier）的操纵。" },
+    "body": {
+      "en": "Dar Tarus is one of the companions aboard the flier, the Martian air craft. He takes the controls of the craft.",
+      "zh": "达尔·塔鲁斯（Dar Tarus）是飞行器（flier）上的同伴之一。他接过了飞行器的操纵杆。"
+    },
+    "facts_zh": [
+      "达尔·塔鲁斯是一名同伴，负责接管飞行器的操纵。"
+    ],
+    "related": ["flier"]
+  },
+  {
+    "id": "dator",
+    "name": { "en": "Dator", "zh": "达托尔" },
+    "summary": { "en": "A title for a chief or prince among the First Born, a black race of pirates.", "zh": "长子族中首领或王子的称号，长子族是黑色海盗种族。" },
+    "body": {
+      "en": "A dator is a chief or prince among the First Born, a black race of pirates. Xodar is named as a dator among them.",
+      "zh": "达托尔（dator）是长子族（First Born）中首领或王子的称号，长子族是一个黑色海盗种族。克索达（Xodar）就是长子族中的一位达托尔。"
+    },
+    "facts_zh": [
+      "达托尔是长子族中的首领或王子，长子族是一个黑色海盗种族。",
+      "克索达是长子族中的一位达托尔。"
+    ],
+    "related": ["first-born", "xodar"]
+  },
+  {
+    "id": "duhor",
+    "name": { "en": "Duhor", "zh": "杜霍尔" },
+    "summary": { "en": "The home of Valla Dia and her ancestors, ruled by Kor San, north and a little west of Ptarth.", "zh": "瓦拉·迪亚及其祖先的故乡，由科尔·圣统治，位于普塔斯以北偏西。" },
+    "body": {
+      "en": "Duhor is the country of Valla Dia's ancestors and her home. It lies north and a little west of Ptarth, about five thousand haads from Amhor, and about seven thousand eight hundred haads from Toonol, across the snow-clad Artolian Hills.\n\nKor San is the Jeddak of Duhor. He has an only daughter, Valla Dia, whose great beauty drew the attention of Jal Had. She married Paxton.\n\nDuhor was at war with Helium when Jal Had and his fleet attacked it while its forces were away. A flier was later sent to Duhor with an urgent request for Paxton to come to Helium.",
+      "zh": "杜霍尔（Duhor）是瓦拉·迪亚祖先的国家，也是她的故乡。它位于普塔斯（Ptarth）以北偏西，距安霍尔（Amhor）约五千哈德（haad），距图诺尔（Toonol）约七千八百哈德，中间隔着终年积雪的阿尔托利安山脉（Artolian Hills）。\n\n科尔·圣（Kor San）是杜霍尔的杰达克（皇帝）。他只有一个独生女，瓦拉·迪亚，她的美貌引起了贾尔·哈德（Jal Had）的注意。她后来嫁给了帕克斯顿（Paxton）。\n\n杜霍尔与赫利厄姆（Helium）交战期间，其军队不在国内，贾尔·哈德便率舰队发动了进攻。之后，一艘飞行器被派往杜霍尔，紧急请求帕克斯顿前往赫利厄姆。"
+    },
+    "facts_zh": [
+      "杜霍尔是瓦拉·迪亚祖先的国家，也是她的故乡。",
+      "科尔·圣是杜霍尔的杰达克，他有一个独生女，她的美貌引起了贾尔·哈德的注意。",
+      "杜霍尔与赫利厄姆交战、军队外出时，遭到了贾尔·哈德和他的舰队的进攻。",
+      "杜霍尔距安霍尔约五千哈德。",
+      "杜霍尔距图诺尔约七千八百哈德，中间隔着阿尔托利安山脉。",
+      "杜霍尔位于普塔斯以北偏西。",
+      "科尔·圣是杜霍尔的杰达克，他的女儿瓦拉·迪亚嫁给了帕克斯顿。",
+      "一艘飞行器被派往杜霍尔，紧急请帕克斯顿前往赫利厄姆。"
+    ],
+    "related": ["valla-dia", "kor-san", "ulysses-paxton", "jal-had", "helium", "amhor", "toonol", "ptarth", "artolian-hills"]
+  },
+  {
+    "id": "eighth-ray",
+    "name": { "en": "Eighth ray", "zh": "第八射线" },
+    "summary": { "en": "A repulsive force that lifts weight and lets Barsoomian ships fly.", "zh": "一种能托起重物的排斥力，让巴尔苏姆的飞船得以飞行。" },
+    "body": {
+      "en": "The eighth ray is a repulsive force that lifts weight. Barsoomian ships use it to fly.",
+      "zh": "第八射线（eighth ray）是一种能托起重物的排斥力。巴尔苏姆（Barsoom）的飞船借助它飞行。"
+    },
+    "facts_zh": [
+      "第八射线是巴尔苏姆的一种排斥力，能够托起重物，使飞船得以飞行。"
+    ],
+    "related": ["flier"]
+  },
+  {
+    "id": "first-born",
+    "name": { "en": "First Born", "zh": "长子族" },
+    "summary": { "en": "A black race of pirates from the far south; some of them swore fealty to Xodar.", "zh": "来自遥远南方的黑色海盗种族，部分成员曾向克索达宣誓效忠。" },
+    "body": {
+      "en": "The First Born are a black race of pirates, described as handsome and intelligent black men who dwell in the far south. John Carter says he escaped from their land. Their dators include Thurid.\n\nA fleet of the First Born was meant to be bottled up in Omean but got free and returned. Some of them later swore fealty to Xodar as their new ruler.",
+      "zh": "长子族（First Born）是一个黑色海盗种族，据描述是一群英俊聪明的黑人，居住在遥远的南方。约翰·卡特（John Carter）说他从长子族的土地上逃了出来。长子族中有包括瑟里德（Thurid）在内的黑色达托尔。\n\n长子族的一支舰队本应被困在奥米安海（Omean）中，却挣脱而回。部分长子族后来向克索达（Xodar）宣誓效忠，奉其为新的统治者。"
+    },
+    "facts_zh": [
+      "卡特说他从长子族的土地上逃了出来。",
+      "长子族的一支舰队本应被困在奥米安海，却挣脱逃回。",
+      "长子族中包括瑟里德在内的黑色达托尔。",
+      "部分长子族向克索达宣誓效忠，奉其为新统治者。",
+      "长子族是一个黑色海盗种族。",
+      "遥远南方住着一个英俊聪明的黑人种族。"
+    ],
+    "related": ["john-carter", "thurid", "xodar", "omean", "dator"]
+  },
+  {
+    "id": "flier",
+    "name": { "en": "Flier", "zh": "飞行器" },
+    "summary": { "en": "Martian air craft: long, low, gray battle ships that are the only artificial transport in the north.", "zh": "火星的空中飞行器：长而低矮、灰色的战舰，是北方唯一的人工交通工具。" },
+    "body": {
+      "en": "Martian air craft, or fliers, are long, low, gray-painted battle ships that sail through the thin atmosphere. In the north they are the only form of artificial transportation.\n\nA small flier carried the narrator north toward Kaol. Tara uses a small flier to slip out of Helium at night. For one expedition, a flier had its ownership signs removed and its lines altered.",
+      "zh": "火星空中飞行器（flier）是长而低矮、涂成灰色的战舰，在稀薄的大气中航行。在北方，它们是唯一的人工交通工具。\n\n一艘小型飞行器载着叙述者向北飞往卡奥尔（Kaol）。塔拉（Tara）在夜间乘小型飞行器飞离赫利厄姆（Helium）。一次远征所用的飞行器被去掉了所有权标识，并改变了船体线条。"
+    },
+    "facts_zh": [
+      "火星飞行器是长而低矮、涂成灰色的战舰，在稀薄的大气中航行。",
+      "一艘小型飞行器载着叙述者向北飞往卡奥尔。",
+      "在北方，飞行器是唯一使用的人工交通工具。",
+      "塔拉在夜间乘一艘小型飞行器飞离赫利厄姆。",
+      "为远征准备的一艘飞行器被去掉了所有权标识，并改变了外形线条。"
+    ],
+    "related": ["kaol", "tara", "helium"]
+  },
+  {
+    "id": "ghasta",
+    "name": { "en": "Ghasta", "zh": "加斯塔" },
+    "summary": { "en": "A city of black volcanic rock in the Hohr valley, where slaves arrive by river and the Jed runs a torture chamber.", "zh": "霍尔谷中以黑色火山岩建成的城市，奴隶多沿河而来，杰德在此经营酷刑室。" },
+    "body": {
+      "en": "Ghasta is a city built of black volcanic rock in the valley of Hohr, lying in the bed of a crater there. Many of its slaves come down the river from Tjanath.\n\nThe Jed of Ghasta runs a torture chamber in the city.",
+      "zh": "加斯塔（Ghasta）是一座用黑色火山岩建造的城市，位于霍尔谷（Hohr）中一座火山口的底部。它的许多奴隶都是顺着河流从特亚纳斯（Tjanath）而来。\n\n加斯塔的杰德（jed）在城中经营一座酷刑室。"
+    },
+    "facts_zh": [
+      "加斯塔是一座用黑色火山岩建造的城市，位于霍尔谷。",
+      "加斯塔的许多奴隶沿河从特亚纳斯而来。",
+      "加斯塔的杰德在城中经营一座酷刑室。",
+      "加斯塔位于霍尔谷中一座火山口的底部。"
+    ],
+    "related": ["valley-hohr", "tjanath", "river-syl"]
+  },
+  {
+    "id": "ghek",
+    "name": { "en": "Ghek", "zh": "盖克" },
+    "summary": { "en": "A kaldane who introduces himself to Tara as the servant of Luud.", "zh": "一名卡尔丹人，向塔拉自我介绍，说自己是鲁德的仆从。" },
+    "body": {
+      "en": "Ghek introduces himself to Tara as a kaldane who serves Luud. He is one of the offspring of Luud's eggs.",
+      "zh": "盖克（Ghek）向塔拉自我介绍，说自己是服侍鲁德（Luud）的卡尔丹人（kaldane）。他是鲁德所产之卵孵出的后代之一。"
+    },
+    "facts_zh": [
+      "盖克向塔拉介绍自己是卡尔丹人，也是鲁德的仆从。",
+      "盖克是服侍鲁德的卡尔丹人，是鲁德的卵孵出的后代。"
+    ],
+    "related": ["tara", "kaldane", "luud"]
+  },
+  {
+    "id": "giant-spiders-hohr",
+    "name": { "en": "Giant spiders of Hohr", "zh": "霍尔谷巨蛛" },
+    "summary": { "en": "Huge spiders of the Hohr valley that spin silver threads finer than hair.", "zh": "霍尔谷的巨蛛，能吐出比头发还细的银色丝线。" },
+    "body": {
+      "en": "Huge spiders in the valley of Hohr spin silver threads finer than a woman's hair.",
+      "zh": "霍尔谷（Hohr）中的巨蛛会吐出比女人头发还细的银色丝线。"
+    },
+    "facts_zh": [
+      "霍尔谷中的巨蛛吐出比女人头发还细的银色丝线。"
+    ],
+    "related": ["valley-hohr"]
+  },
+  {
+    "id": "gulf-of-torquas",
+    "name": { "en": "Gulf of Torquas", "zh": "托尔夸斯湾" },
+    "summary": { "en": "A former gulf where the ocean spread over plains; its name survives on the land.", "zh": "曾经的海湾，海水漫过平原；这个名字至今仍保留在土地上。" },
+    "body": {
+      "en": "The Gulf of Torquas was once a large gulf where the ocean spread over plains. Its name survives on the land, which is bounded to the south by low hills.",
+      "zh": "托尔夸斯湾（Gulf of Torquas）曾是一片大海湾，海水漫过平原。这个名字至今仍保留在这片土地上，其南边以低矮的丘陵为界。"
+    },
+    "facts_zh": [
+      "托尔夸斯湾曾是一片大海湾，海水漫过平原。",
+      "托尔夸斯湾这个名字至今仍在这片土地上使用，其南边以低矮的丘陵为界。"
+    ],
+    "related": ["torquas"]
+  },
+  {
+    "id": "had-urtur",
+    "name": { "en": "Had Urtur", "zh": "哈德·乌尔图尔" },
+    "summary": { "en": "An odwar of Hastor's troops who commands its largest ship of war.", "zh": "哈斯托尔军队的奥德瓦尔，指挥该军最大的战舰。" },
+    "body": {
+      "en": "Had Urtur is the odwar of the first umak of the troops of Hastor, and he commands its largest ship of war.",
+      "zh": "哈德·乌尔图尔（Had Urtur）是哈斯托尔（Hastor）军队第一乌马克（umak）的奥德瓦尔（odwar），并指挥该军最大的战舰。"
+    },
+    "facts_zh": [
+      "哈德·乌尔图尔是哈斯托尔军队第一乌马克的奥德瓦尔，并指挥该军最大的战舰。"
+    ],
+    "related": ["hastor"]
+  },
+  {
+    "id": "helium",
+    "name": { "en": "Helium", "zh": "赫利厄姆" },
+    "summary": { "en": "A red Martian empire of twin cities, with Tardos Mors as its Jeddak.", "zh": "由一对双子城组成的红色火星帝国，塔多斯·莫尔斯为其杰达克。" },
+    "body": {
+      "en": "Helium is a red Martian nation and an empire among the three great powers of the eastern hemisphere. Its capital is a pair of twin walled cities, Greater Helium and Lesser Helium, about seventy-five miles apart. The cities are marked by a scarlet tower and a yellow tower, each nearly a mile high, and the scarlet tower stands apart from its twin city. Helium lies about a thousand miles southwest of Zodanga, far from Gathol, and over eight thousand haads from Lothar.\n\nTardos Mors is the Jeddak of Helium, and he was the missing Jeddak at the time of the story. He is the grandfather of Dejah Thoris. Mors Kajak, a Jed of Lesser Helium, is her father. Hastor contributes ships to Helium's navy. Carter's palace lies on the outskirts of the city, near the Avenue of Ancestors.\n\nHelium's ships and fliers take off from lofty landing stages and hangars on the city's roofs. Its warriors returned home from the sea bottoms after a campaign. In the ten zodes before the storm narrative, seven people were assassinated in Greater Helium. Red men from Helium and Ptarth gathered in the audience chamber that had been Salensus Oll's.\n\nDuhor was at war with Helium when Jal Had attacked it.",
+      "zh": "赫利厄姆（Helium）是红色火星民族的国家，也是东半球三大强国之一的帝国。它的首都由一对有城墙的双子城组成，即大赫利厄姆（Greater Helium）与小赫利厄姆（Lesser Helium），两城相距约七十五英里。城市以一座猩红色塔和一座黄色塔为标志，每座都接近一英里高，其中猩红色塔与双子城的另一座城分开而立。赫利厄姆位于佐丹加（Zodanga）西南约一千英里处，远离加索尔（Gathol），距洛萨尔（Lothar）八千多哈德（haad）。\n\n塔多斯·莫尔斯（Tardos Mors）是赫利厄姆的杰达克（皇帝），故事发生时他下落不明。他是德加·索丽丝（Dejah Thoris）的祖父。莫尔斯·卡亚克（Mors Kajak）是小赫利厄姆的杰德（jed），也是她的父亲。哈斯托尔（Hastor）向赫利厄姆的海军提供战舰。卡特的宫殿位于城郊，靠近先祖大道（Avenue of Ancestors）。\n\n赫利厄姆的飞船和飞行器从城市屋顶高处的停机平台和机库起飞。战士们在一次远征后从海底返回故乡。在风暴叙事之前的十个佐德（zode）期间，大赫利厄姆有七人被暗杀。来自赫利厄姆和普塔斯（Ptarth）的红色火星人，曾聚集在原属萨伦苏斯·奥尔（Salensus Oll）的接见厅中。\n\n杜霍尔（Duhor）与赫利厄姆交战期间，贾尔·哈德（Jal Had）对杜霍尔发动了进攻。"
+    },
+    "facts_zh": [
+      "赫利厄姆位于佐丹加西南约一千英里处。",
+      "赫利厄姆是一个红色火星民族的国家，其两座有城墙的双子城相距约七十五英里。",
+      "赫利厄姆的城市以一座猩红色塔和一座黄色塔为标志，每座都接近一英里高。",
+      "赫利厄姆以一座一英里高的猩红色塔为标志，该塔与双子城的另一城分开而立。",
+      "卡特的宫殿位于赫利厄姆郊外，靠近先祖大道。",
+      "赫利厄姆人的战士在一次远征后从海底返回故乡。",
+      "塔多斯·莫尔斯是德加·索丽丝的祖父，故事发生时他是下落不明的赫利厄姆杰达克。",
+      "来自赫利厄姆和普塔斯的红色火星人，聚集在原属萨伦苏斯·奥尔的接见厅中。",
+      "赫利厄姆被描述为一个帝国。",
+      "卡索里斯解释说，赫利厄姆距洛萨尔八千多哈德。",
+      "赫利厄姆是东半球三大强国之一的帝国。",
+      "赫利厄姆被描述为远离加索尔，两者相隔甚远。",
+      "赫利厄姆是一对双子城，文中同时提到大赫利厄姆和小赫利厄姆。",
+      "在风暴叙事之前的十个佐德期间，大赫利厄姆有七人被暗杀。",
+      "赫利厄姆的飞船和飞行器从城市屋顶高处的停机平台和机库起飞。",
+      "杜霍尔与赫利厄姆交战时，遭到了贾尔·哈德的进攻。",
+      "赫利厄姆被描述为由双子城组成、拥有庞大舰队的飞行大国。",
+      "哈斯托尔向赫利厄姆海军提供战舰。",
+      "塔多斯·莫尔斯是赫利厄姆的杰达克。",
+      "赫利厄姆是一个以双子城为首都的帝国。"
+    ],
+    "related": ["lesser-helium", "tardos-mors", "mors-kajak", "john-carter", "hastor", "duhor", "jal-had", "zodanga", "lothar", "gathol", "avenue-of-ancestors", "ptarth", "salensus-oll"]
+  },
+  {
+    "id": "illall",
+    "name": { "en": "Illall", "zh": "伊拉尔" },
+    "summary": { "en": "A city of Okar.", "zh": "奥卡的一座城市。" },
+    "body": {
+      "en": "Illall is a city of Okar.",
+      "zh": "伊拉尔（Illall）是奥卡（Okar）的一座城市。"
+    },
+    "facts_zh": [
+      "伊拉尔是奥卡的一座城市。"
+    ],
+    "related": ["okar"]
+  },
+  {
+    "id": "jahar",
+    "name": { "en": "Jahar", "zh": "贾哈尔" },
+    "summary": { "en": "A nation with a very rich Jeddak, a ghastly blue fleet, and a closed empire that admits only prisoners and slaves.", "zh": "一个国家，统治者极其富有，舰队涂成蓝色，只接纳战俘和奴隶这类外族人。" },
+    "body": {
+      "en": "Jahar's empire admits no aliens except prisoners of war and slaves. Its fleet and fliers are painted a ghastly blue, and it is placed north-east of Tjanath.\n\nSanoma Tora, a princess of Helium, was kidnapped and taken to Jahar. The distance from Helium is roughly fifty to seventy-five karads, but that is only an estimate. The bearing on the compass was a rough guess, about thirty degrees south and thirty-five degrees east, with Jahar believed to lie south-west of that point.\n\nTul Axtar is the Jeddak of Jahar, a very rich ruler with thousands of women in his palace.",
+      "zh": "贾哈尔（Jahar）的帝国除战俘和奴隶外不接纳任何外族人。它的舰队和飞行器被涂成令人作呕的蓝色，其位置在特亚纳斯（Tjanath）的东北方。\n\n赫利厄姆（Helium）公主桑诺玛·托拉（Sanoma Tora）被绑架并带往贾哈尔。这里距赫利厄姆大致五十至七十五卡拉德（karad），但这只是估计。罗盘的指向只是粗略猜测，大致在南纬约三十度、东经约三十五度的方位上，人们认为贾哈尔位于该点的西南方。\n\n图尔·阿克斯塔尔（Tul Axtar）是贾哈尔的杰达克（皇帝），是一位非常富有的统治者，宫中有数千名女子。"
+    },
+    "facts_zh": [
+      "赫利厄姆公主桑诺玛·托拉被绑架并带往贾哈尔。",
+      "罗盘的指向大致定为南纬约三十度、东经约三十五度，只是估计，人们认为贾哈尔位于该点的西南方。",
+      "贾哈尔距赫利厄姆约五十至七十五卡拉德，但这只是说话人的估计，并非测量结果。",
+      "图尔·阿克斯塔尔是贾哈尔的杰达克，是一位非常富有的统治者，宫中有数千名女子。",
+      "贾哈尔位于特亚纳斯的东北方。",
+      "贾哈尔的帝国除战俘和奴隶外，不接纳任何外族人。",
+      "贾哈尔的舰队和飞行器被漆成令人作呕的蓝色。"
+    ],
+    "related": ["tjanath", "helium", "tul-axtar", "karad"]
+  },
+  {
+    "id": "jason-gridley",
+    "name": { "en": "Jason Gridley", "zh": "杰森·格里德利" },
+    "summary": { "en": "The man who discovered the Gridley Wave, a signal from Earth.", "zh": "发现格里德利波（Gridley Wave）的人，该波是一种来自地球的信号。" },
+    "body": {
+      "en": "Jason Gridley is the man who discovered the Gridley Wave, a signal from Earth.",
+      "zh": "杰森·格里德利（Jason Gridley）发现了格里德利波（Gridley Wave），这是一种来自贾苏姆（地球）的信号。"
+    },
+    "facts_zh": [
+      "杰森·格里德利发现了格里德利波，这是一种来自地球的信号。"
+    ],
+    "related": ["gridley-wave", "jasoom"]
+  },
+  {
+    "id": "kadabra",
+    "name": { "en": "Kadabra", "zh": "卡达布拉" },
+    "summary": { "en": "Okar's capital: a walled city roofed with glass against the cold, set in a hollow near the pole.", "zh": "奥卡的首都，城墙环绕，以玻璃覆顶，位于靠近极地的低洼处。" },
+    "body": {
+      "en": "Kadabra is the chief city of Okar. Walls enclose it, and a glass roof shields it from the arctic chill.\n\nThe city sits in a hollow close to the pole, ringed by rocky hills capped with snow.",
+      "zh": "卡达布拉（Kadabra）是奥卡（Okar）的首都。城市以墙壁围起，并以玻璃覆顶，用以抵御北极般的严寒。\n\n这座城市位于靠近极地的一处低洼地带，四周是岩石嶙峋、覆盖积雪的山丘。"
+    },
+    "facts_zh": [
+      "卡达布拉是奥卡民族的首都城市。",
+      "卡达布拉有城墙，并以玻璃覆顶，以抵御严寒。",
+      "卡达布拉位于靠近极地的一处低洼地带，四周是岩石嶙峋、覆雪的山丘。",
+      "卡达布拉是奥卡的首都。"
+    ],
+    "related": ["okar", "illall"]
+  },
+  {
+    "id": "kaldane",
+    "name": { "en": "Kaldane", "zh": "卡尔丹人" },
+    "summary": { "en": "A brain-creature that directs a rykor, the body it rides; it has no lungs.", "zh": "一种驱动赖科尔（rykor）的大脑生物，赖科尔是它骑乘的身体，它没有肺。" },
+    "body": {
+      "en": "A kaldane is the brain that directs a rykor, the body it rides. Ninety per cent of a kaldane's volume is brain.\n\nKaldanes have no lungs, because they do not require air.",
+      "zh": "卡尔丹人（kaldane）是驱动赖科尔（rykor）的大脑，赖科尔是它所骑乘的身体。卡尔丹人约百分之九十的体积是大脑。\n\n卡尔丹人没有肺，因为它们不需要空气。"
+    },
+    "facts_zh": [
+      "卡尔丹人是驱动赖科尔的大脑，赖科尔是它所骑乘的身体。",
+      "卡尔丹人约百分之九十的体积是大脑。",
+      "卡尔丹人没有肺，因为它们不需要空气。"
+    ],
+    "related": ["rykor", "ghek", "moak"]
+  },
+  {
+    "id": "kalksus",
+    "name": { "en": "Kalksus", "zh": "卡克苏斯" },
+    "summary": { "en": "A cruiser or transport serving under Vas Kor.", "zh": "在瓦斯·科尔麾下服役的巡洋舰或运输舰。" },
+    "body": {
+      "en": "The Kalksus is a cruiser or transport serving under Vas Kor.",
+      "zh": "卡克苏斯（Kalksus）是在瓦斯·科尔（Vas Kor）麾下服役的巡洋舰或运输舰。"
+    },
+    "facts_zh": [
+      "卡克苏斯是瓦斯·科尔麾下的一艘巡洋舰或运输舰。"
+    ],
+    "related": ["vas-kor"]
+  },
+  {
+    "id": "kor-san",
+    "name": { "en": "Kor San", "zh": "科尔·圣" },
+    "summary": { "en": "The Jeddak of Duhor and father of Valla Dia, who had no son.", "zh": "杜霍尔的杰达克，瓦拉·迪亚的父亲，因无子而计划把女儿嫁给某位杰德。" },
+    "body": {
+      "en": "Kor San is the Jeddak of Duhor and father of Valla Dia. He had no son, so he planned to wed his daughter to one of his Jeds.",
+      "zh": "科尔·圣（Kor San）是杜霍尔（Duhor）的杰达克（皇帝），也是瓦拉·迪亚（Valla Dia）的父亲。因为没有儿子，他计划把女儿嫁给自己的一位杰德（jed）。"
+    },
+    "facts_zh": [
+      "科尔·圣是杜霍尔的杰达克，他没有儿子，因此计划把女儿嫁给自己的某位杰德。",
+      "科尔·圣是杜霍尔的杰达克，也是瓦拉·迪亚的父亲。"
+    ],
+    "related": ["duhor", "valla-dia"]
+  },
+  {
+    "id": "kulan-tith",
+    "name": { "en": "Kulan Tith", "zh": "库兰·提斯" },
+    "summary": { "en": "The Jeddak of Kaol.", "zh": "卡奥尔的杰达克（皇帝）。" },
+    "body": {
+      "en": "Kulan Tith is the Jeddak of Kaol.",
+      "zh": "库兰·提斯（Kulan Tith）是卡奥尔（Kaol）的杰达克（皇帝）。"
+    },
+    "facts_zh": [
+      "库兰·提斯是卡奥尔的杰达克。"
+    ],
+    "related": ["kaol"]
+  },
+  {
+    "id": "lotharians",
+    "name": { "en": "Lotharians", "zh": "洛萨尔人" },
+    "summary": { "en": "Former seafarers who crossed the five seas; their Jeddak is Tario.", "zh": "曾横渡五海的航海者，其杰达克是塔里奥。" },
+    "body": {
+      "en": "The Lotharians were once seafarers who crossed the five seas. Tario is the Jeddak of Lothar.",
+      "zh": "洛萨尔人（Lotharians）曾是横渡五海的航海者。塔里奥（Tario）是洛萨尔（Lothar）的杰达克（皇帝）。"
+    },
+    "facts_zh": [
+      "洛萨尔人曾是横渡五海的航海者。",
+      "塔里奥是洛萨尔的杰达克。"
+    ],
+    "related": ["lothar"]
+  },
+  {
+    "id": "moak",
+    "name": { "en": "Moak", "zh": "莫亚克" },
+    "summary": { "en": "A kaldane king of a swarm, with towers in the valley of Bantoom.", "zh": "一群卡尔丹人的卡尔丹王，其塔楼位于班图姆谷地。" },
+    "body": {
+      "en": "Moak is a kaldane king of a swarm, with towers in the valley of Bantoom.",
+      "zh": "莫亚克（Moak）是一群卡尔丹人的卡尔丹王，其塔楼位于班图姆（Bantoom）谷地。"
+    },
+    "facts_zh": [
+      "莫亚克是一群卡尔丹人的卡尔丹王，其塔楼位于班图姆谷地。"
+    ],
+    "related": ["kaldane", "bantoom"]
+  },
+  {
+    "id": "mors-kajak",
+    "name": { "en": "Mors Kajak", "zh": "莫尔斯·卡亚克" },
+    "summary": { "en": "A Jed of Lesser Helium and father of Dejah Thoris.", "zh": "小赫利厄姆的杰德，德加·索丽丝的父亲。" },
+    "body": {
+      "en": "Mors Kajak is the Jed of Lesser Helium and the father of Dejah Thoris. He leads an expedition from Helium.\n\nThe text names him a Jed of Helium in one place, and a jed of Lesser Helium in another.",
+      "zh": "莫尔斯·卡亚克（Mors Kajak）是小赫利厄姆（Lesser Helium）的杰德（jed），也是德加·索丽丝（Dejah Thoris）的父亲。他率领一支从赫利厄姆（Helium）出发的远征队。\n\n文中一处称他为赫利厄姆的杰德，另一处称他为小赫利厄姆的杰德。"
+    },
+    "facts_zh": [
+      "莫尔斯·卡亚克是小赫利厄姆的杰德，也是德加·索丽丝的父亲。",
+      "莫尔斯·卡亚克是德加·索丽丝的父亲，他率领一支从赫利厄姆出发的远征队。",
+      "莫尔斯·卡亚克是赫利厄姆的杰德，也是德加·索丽丝的父亲。",
+      "莫尔斯·卡亚克是小赫利厄姆的杰德。"
+    ],
+    "related": ["dejah-thoris", "lesser-helium", "helium"]
+  },
+  {
+    "id": "mountains-of-otz",
+    "name": { "en": "Otz Mountains", "zh": "奥茨山脉" },
+    "summary": { "en": "A mountain range that holds the Golden Cliffs beneath the therns' temples and borders the Land of Lost Souls.", "zh": "山脉中有圣瑟恩人神庙下方的金崖，并与迷失灵魂之地相邻。" },
+    "body": {
+      "en": "The Land of Lost Souls lies between the Mountains of Otz and the ice barrier. The Golden Cliffs are inside those mountains, below the therns' temples.",
+      "zh": "迷失灵魂之地（Land of Lost Souls）位于奥茨（Otz）山脉与冰障之间。金崖（Golden Cliffs）位于奥茨山脉之中，在圣瑟恩人的神庙之下。"
+    },
+    "facts_zh": [
+      "迷失灵魂之地位于奥茨山脉与冰障之间。",
+      "金崖位于奥茨山脉之中，在圣瑟恩人的神庙之下。"
+    ],
+    "related": ["land-of-lost-souls", "golden-cliffs", "holy-therns"]
+  },
+  {
+    "id": "o-tar",
+    "name": { "en": "O-Tar", "zh": "奥塔尔" },
+    "summary": { "en": "The Jeddak of Manator, overthrown, who takes his own life when the chiefs turn against him.", "zh": "马纳托尔的杰达克，被推翻；首领们转而反对他时，他用匕首自尽。" },
+    "body": {
+      "en": "O-Tar is the jeddak of Manator, and he is overthrown. When the chiefs turn against him, he kills himself with a dagger.",
+      "zh": "奥塔尔（O-Tar）是马纳托尔（Manator）的杰达克（皇帝），后被推翻。当首领们转而反对他时，他用匕首自尽。"
+    },
+    "facts_zh": [
+      "奥塔尔是马纳托尔的杰达克，后被推翻。",
+      "当首领们转而反对他时，奥塔尔用匕首自杀。"
+    ],
+    "related": ["manator"]
+  },
+  {
+    "id": "od",
+    "name": { "en": "Od", "zh": "奥德" },
+    "summary": { "en": "A Martian foot, a unit of length.", "zh": "一种火星英尺，是长度单位。" },
+    "body": {
+      "en": "An od is a Martian foot.",
+      "zh": "奥德（od）是一种火星英尺。"
+    },
+    "facts_zh": [
+      "奥德是一种火星英尺。"
+    ],
+    "related": ["ad"]
+  },
+  {
+    "id": "pedestal-of-truth",
+    "name": { "en": "Pedestal of Truth", "zh": "真理之台" },
+    "summary": { "en": "The pedestal where Carter is told to stand to be judged.", "zh": "卡特被要求站上去接受审判的平台。" },
+    "body": {
+      "en": "John Carter is told to take his place upon the Pedestal of Truth to be judged.",
+      "zh": "约翰·卡特（John Carter）被告知站上真理之台（Pedestal of Truth）接受审判。"
+    },
+    "facts_zh": [
+      "卡特被告知站上真理之台，接受审判。"
+    ],
+    "related": ["john-carter"]
+  },
+  {
+    "id": "phaidor",
+    "name": { "en": "Phaidor", "zh": "费多尔" },
+    "summary": { "en": "The daughter of Matai Shang, who vows that Dejah Thoris will die.", "zh": "马泰·尚的女儿，发誓要让德加·索丽丝死去。" },
+    "body": {
+      "en": "Phaidor is the daughter of Matai Shang. She raises a dagger and vows that Dejah Thoris will die.\n\nThe text names Phaidor as Matai Shang's daughter in two places.",
+      "zh": "费多尔（Phaidor）是马泰·尚（Matai Shang）的女儿。她举起匕首，发誓要让德加·索丽丝（Dejah Thoris）死去。\n\n文中两次提到费多尔是马泰·尚的女儿。"
+    },
+    "facts_zh": [
+      "费多尔是马泰·尚的女儿。",
+      "费多尔举起匕首，发誓要让德加·索丽丝死去。",
+      "费多尔是马泰·尚的女儿。"
+    ],
+    "related": ["matai-shang", "dejah-thoris"]
+  },
+  {
+    "id": "prince-soran",
+    "name": { "en": "Prince Soran", "zh": "索兰王子" },
+    "summary": { "en": "The overlord of the navy of Ptarth.", "zh": "普塔斯海军的统帅。" },
+    "body": {
+      "en": "Prince Soran is the overlord of the navy of Ptarth.",
+      "zh": "索兰王子（Prince Soran）是普塔斯（Ptarth）海军的统帅。"
+    },
+    "facts_zh": [
+      "索兰王子是普塔斯海军的统帅。"
+    ],
+    "related": ["ptarth"]
+  },
+  {
+    "id": "red-men",
+    "name": { "en": "Red Martians", "zh": "红色火星人" },
+    "summary": { "en": "The dominant red-skinned, egg-laying race of Mars, most of whom live in walled cities.", "zh": "火星上占主导地位的红色人，皮肤呈浅铜色，卵生，多数居住在有城墙的城市。" },
+    "body": {
+      "en": "The dominant race of Mars is red, with light copper skin and oviparous reproduction. Most red Martians live in walled cities.\n\nRed Martians greet one another with the word kaor.",
+      "zh": "火星上占主导地位的种族是红色人（Red Martians），皮肤呈浅铜色，并且是卵生繁殖。大多数红色火星人住在有城墙的城市里。\n\n红色火星人以“kaor”一词互相问候。"
+    },
+    "facts_zh": [
+      "红色火星人以“kaor”一词互相问候。",
+      "火星上占主导地位的种族是红色人，皮肤呈浅铜色，并且是卵生。",
+      "大多数红色火星人住在有城墙的城市里。"
+    ],
+    "related": []
+  },
+  {
+    "id": "river-syl",
+    "name": { "en": "Syl", "zh": "西尔河" },
+    "summary": { "en": "A river running down through the forest of the Hohr valley.", "zh": "流经霍尔谷森林的河流。" },
+    "body": {
+      "en": "The river Syl runs down through the forest of the valley of Hohr.",
+      "zh": "西尔河（Syl）穿过霍尔谷（Hohr）的森林流下。"
+    },
+    "facts_zh": [
+      "西尔河流经霍尔谷中的森林。"
+    ],
+    "related": ["valley-hohr"]
+  },
+  {
+    "id": "sab-than",
+    "name": { "en": "Sab Than", "zh": "萨卜·萨恩" },
+    "summary": { "en": "The prince of Zodanga who holds Dejah Thoris, and later becomes jeddak and is killed in the fighting.", "zh": "佐丹加的王子，扣留德加·索丽丝，后继任杰达克，并在战斗中丧生。" },
+    "body": {
+      "en": "Sab Than is the prince of Zodanga who holds Dejah Thoris and seeks to marry her. He becomes jeddak of Zodanga on his father's death, and he is killed in the fight that follows.",
+      "zh": "萨卜·萨恩（Sab Than）是佐丹加（Zodanga）的王子，他扣留了德加·索丽丝（Dejah Thoris），并想娶她为妻。父亲去世后，他成为佐丹加的杰达克（皇帝），随后在接踵而至的战斗中丧生。"
+    },
+    "facts_zh": [
+      "萨卜·萨恩是佐丹加的王子，他扣留了德加·索丽丝并想娶她。",
+      "父亲去世后，萨卜·萨恩成为佐丹加的杰达克，并在随后的战斗中被杀。"
+    ],
+    "related": ["zodanga", "dejah-thoris"]
+  },
+  {
+    "id": "silian",
+    "name": { "en": "Silian", "zh": "西利安" },
+    "summary": { "en": "Slimy reptiles that inhabit the Lost Sea of Korus.", "zh": "栖息在科鲁斯失落之海中的黏滑爬行动物。" },
+    "body": {
+      "en": "Silian are slimy reptiles that inhabit the Lost Sea of Korus.",
+      "zh": "西利安（Silian）是栖息在科鲁斯失落之海（Lost Sea of Korus）中的黏滑爬行动物。"
+    },
+    "facts_zh": [
+      "西利安是栖息在科鲁斯失落之海中的黏滑爬行动物。"
+    ],
+    "related": ["lost-sea-of-korus"]
+  },
+  {
+    "id": "sola",
+    "name": { "en": "Sola", "zh": "索拉" },
+    "summary": { "en": "A young green Martian woman, daughter of Tars Tarkas, who cares for Carter and Dejah Thoris.", "zh": "塔斯·塔卡斯的女儿，一位年轻的绿色火星女子，照料卡特并照顾德加·索丽丝。" },
+    "body": {
+      "en": "Sola is a young green Martian woman in the retinue of Tars Tarkas, and she is his daughter. She cares for John Carter and tends Dejah Thoris, and she accompanies Dejah Thoris on the pilgrimage.\n\nSola tells Carter that her mother was a Tharkian woman whom Tal Hajus had punished. Later she hurries to the palace to report that the black pirates have taken Dejah Thoris.",
+      "zh": "索拉（Sola）是塔斯·塔卡斯（Tars Tarkas）随从中的一位年轻绿色火星女子，也是他的女儿。她照料约翰·卡特（John Carter），照顾德加·索丽丝（Dejah Thoris），并在朝圣途中陪伴她。\n\n索拉告诉卡特，她的母亲是萨克（Thark）的一名女子，曾遭到塔尔·哈朱斯（Tal Hajus）的惩罚。之后，她赶往宫殿，报告黑海盗劫走了德加·索丽丝。"
+    },
+    "facts_zh": [
+      "索拉是一位年轻的绿色火星女子，在塔斯·塔卡斯的随从中照料卡特并照顾德加·索丽丝。",
+      "索拉告诉卡特，她的母亲是萨克的一名女子，曾遭到塔尔·哈朱斯的惩罚。",
+      "索拉是塔斯·塔卡斯的绿色女儿，陪同德加·索丽丝完成了朝圣。",
+      "索拉赶往宫殿报告，黑海盗劫走了德加·索丽丝。"
+    ],
+    "related": ["tars-tarkas", "john-carter", "dejah-thoris", "tal-hajus", "thark"]
+  },
+  {
+    "id": "sorak",
+    "name": { "en": "Sorak", "zh": "索拉克" },
+    "summary": { "en": "A small pet animal kept by red Martian women; the text gives two different sizes for it.", "zh": "红色火星女子饲养的小型宠物，文中对其体型的两种描述并不一致。" },
+    "body": {
+      "en": "A sorak is a small pet animal kept by red Martian women. The text gives its size in two ways, once as about the size of a hand and once as about the size of a cat.",
+      "zh": "索拉克（sorak）是红色火星女子饲养的小型宠物。文中两次描述它的体型，一次说约有手掌大，一次说约有猫那么大。"
+    },
+    "facts_zh": [
+      "索拉克是红色火星女子饲养的小型宠物，体型约有手掌大。",
+      "索拉克是红色火星女子的小宠物，体型约有猫那么大。"
+    ],
+    "related": ["red-men"]
+  },
+  {
+    "id": "submarine",
+    "name": { "en": "Submarine", "zh": "潜艇" },
+    "summary": { "en": "A craft Carter takes from its pool on the island, guarded afterwards.", "zh": "卡特从岛上水池中取出的潜艇，之后派人看守。" },
+    "body": {
+      "en": "John Carter takes the submarine in its pool on the island and places a guard on it.",
+      "zh": "约翰·卡特（John Carter）在岛上的水池中取得潜艇，并派人守卫。"
+    },
+    "facts_zh": [
+      "卡特在岛上的水池中取得潜艇，并派人守卫。"
+    ],
+    "related": ["john-carter"]
+  },
+  {
+    "id": "tal-hajus",
+    "name": { "en": "Tal Hajus", "zh": "塔尔·哈朱斯" },
+    "summary": { "en": "The cruel Jeddak of Thark, knocked out by Carter and later killed by Tars Tarkas.", "zh": "残暴的萨克杰达克，被卡特一击击昏，之后被塔斯·塔卡斯杀死。" },
+    "body": {
+      "en": "Tal Hajus is the cruel Jeddak of Thark. He holds Dejah Thoris and plans her torture. When he tries to seize her, John Carter knocks him unconscious with a single blow.\n\nTars Tarkas later kills Tal Hajus in a challenge held before the Thark council.",
+      "zh": "塔尔·哈朱斯（Tal Hajus）是残暴的萨克（Thark）杰达克（皇帝）。他扣留了德加·索丽丝（Dejah Thoris），并计划折磨她。当他想抓住她时，约翰·卡特（John Carter）一拳将他击昏。\n\n塔斯·塔卡斯（Tars Tarkas）在萨克议会前的一场挑战中杀死了塔尔·哈朱斯。"
+    },
+    "facts_zh": [
+      "塔尔·哈朱斯是残暴的萨克杰达克，他扣留了德加·索丽丝并计划折磨她。",
+      "当塔尔·哈朱斯想抓住德加·索丽丝时，卡特一击将他击昏。",
+      "塔尔·哈朱斯在萨克议会前的一场挑战中被塔斯·塔卡斯杀死。"
+    ],
+    "related": ["thark", "dejah-thoris", "john-carter", "tars-tarkas"]
+  },
+  {
+    "id": "temple-of-reward",
+    "name": { "en": "Temple of Reward", "zh": "奖赏神庙" },
+    "summary": { "en": "A temple in Helium where Martian justice rewards benefactor and malefactor alike.", "zh": "赫利厄姆的神庙，火星的正义在此对施恩者和作恶者各自施以报应。" },
+    "body": {
+      "en": "At the Temple of Reward, Martian justice is meted out to benefactor and malefactor alike. The temple is in Helium.",
+      "zh": "在奖赏神庙（Temple of Reward），火星的正义会对施恩者和作恶者各自施以报应。该神庙位于赫利厄姆（Helium）。"
+    },
+    "facts_zh": [
+      "火星的正义在奖赏神庙中，对施恩者和作恶者各自施以报应。",
+      "奖赏神庙位于赫利厄姆。"
+    ],
+    "related": ["helium"]
+  },
+  {
+    "id": "thoat",
+    "name": { "en": "Thoat", "zh": "索特" },
+    "summary": { "en": "A green Martian riding beast, about ten feet at the shoulder, guided by telepathy alone.", "zh": "绿色火星人的骑乘兽，肩高约十英尺，仅凭心灵感应引导。" },
+    "body": {
+      "en": "A thoat is a green Martian riding beast, about ten feet high at the shoulder. Thoats are dangerous, but training can make them tractable, and they are ridden as war steeds. Telepathy alone steers them, with no rein or bridle.\n\nRiders may mount a fine thoat, a smaller variety of the beast. Thoats are herded on the grazing land of Gathol.\n\nGreen men pen about twenty big thoats in a royal garden of a ruined city. In jetan, the thoat is a mounted piece that moves one or two spaces.",
+      "zh": "索特（thoat）是绿色火星人的骑乘兽，肩高约十英尺。它们危险，但经过训练后可以变得温顺，并被用作战马。它们仅凭心灵感应引导，无需缰绳和嚼子。\n\n骑手可以骑坐一匹华丽的索特，它属于该种坐骑中较小的品种。索特在加索尔（Gathol）的草场上被放牧。\n\n绿色火星人在一座废弃城市的皇家花园中圈养着二十来头大索特。在杰坦棋（jetan）中，索特是一种骑乘棋子，每步可移动一至两格。"
+    },
+    "facts_zh": [
+      "索特是绿色人的危险骑乘兽，经过训练后可以变得温顺。",
+      "索特肩高约十英尺，被用作战马骑乘。",
+      "索特仅凭心灵感应引导，不需要缰绳和嚼子。",
+      "骑手骑坐的华丽索特，属于该种坐骑中较小的品种。",
+      "索特是一种绿色火星马，肩高约十英尺。",
+      "索特在加索尔的草场上被放牧。",
+      "在杰坦棋中，索特是一种骑乘棋子，可移动一到两格。",
+      "绿色火星人在一座废弃城市的皇家花园中圈养着二十来头大索特。"
+    ],
+    "related": ["green-men", "gathol", "jetan"]
+  },
+  {
+    "id": "throne-of-righteousness",
+    "name": { "en": "Throne of Righteousness", "zh": "正义王座" },
+    "summary": { "en": "The platform in the temple hall that is called the Throne of Righteousness.", "zh": "神殿大厅中的一座平台，被称为正义王座。" },
+    "body": {
+      "en": "In the temple hall, the platform is called the Throne of Righteousness.",
+      "zh": "神殿大厅中的那座平台被称为正义王座（Throne of Righteousness）。"
+    },
+    "facts_zh": [
+      "神殿大厅中的平台被称为正义王座。"
+    ],
+    "related": []
+  },
+  {
+    "id": "thuvia",
+    "name": { "en": "Thuvia", "zh": "苏维娅" },
+    "summary": { "en": "The Princess of Ptarth, daughter of its Jeddak, who once sprang forward to halt an act of violence.", "zh": "普塔斯公主，杰达克的女儿，曾向前一跃阻止了一场暴力行为。" },
+    "body": {
+      "en": "Thuvia is the Princess of Ptarth, daughter of the Jeddak of Ptarth. She is a red girl who springs forward to stop an act of violence.\n\nThuvia tells John Carter that she had mourned him as dead. At the Okarian court, Thuvan Dihn and Thuvia of Ptarth could not be located at that moment.",
+      "zh": "苏维娅（Thuvia）是普塔斯（Ptarth）杰达克的女儿，即普塔斯公主。她是一位红色少女，曾向前一跃，阻止了一场暴力行为。\n\n苏维娅告诉约翰·卡特（John Carter），她曾以为他已经死去，并为他哀悼。当时在奥卡（Okar）的宫廷中，人们没有找到图万·迪恩（Thuvan Dihn）和普塔斯的苏维娅。"
+    },
+    "facts_zh": [
+      "苏维娅告诉卡特，她曾以为他已死去并为他哀悼。",
+      "苏维娅是普塔斯杰达克的女儿，即普塔斯公主。",
+      "普塔斯的红色少女苏维娅向前一跃，阻止了一场暴力行为。",
+      "当时在奥卡的宫廷中，没有找到图万·迪恩和普塔斯的苏维娅。",
+      "苏维娅是普塔斯公主。"
+    ],
+    "related": ["ptarth", "john-carter", "thuvan-dihn", "okar"]
+  },
+  {
+    "id": "toonolian-marshes",
+    "name": { "en": "Toonolian Marshes", "zh": "图诺尔沼泽" },
+    "summary": { "en": "Vast marshes, up to about three hundred miles wide, with no landing places for fliers.", "zh": "广阔的沼泽，局部宽约三百英里，没有飞行器可以降落的地方。" },
+    "body": {
+      "en": "The Great Toonolian Marshes stretch close to eighteen hundred Earth miles from east to west, and in places they are about three hundred miles across. Fliers have no places to land there.\n\nPhundahl holds the western end of the marshes, and Toonol holds the east.",
+      "zh": "伟大的图诺尔沼泽（Great Toonolian Marshes）东西延伸近一千八百地球英里，局部宽约三百英里。这里没有飞行器（flier）可以降落的地方。\n\n沼泽西端由芬达尔（Phundahl）统辖，东端由图诺尔（Toonol）统辖。"
+    },
+    "facts_zh": [
+      "图诺尔沼泽东西延伸近一千八百地球英里。",
+      "沼泽局部宽约三百英里，没有飞行器可以降落的地方。",
+      "沼泽西端由芬达尔统辖，东端由图诺尔统辖。"
+    ],
+    "related": ["phundahl", "toonol"]
+  },
+  {
+    "id": "torn-rock-chasm-country",
+    "name": { "en": "Country of torn rocks and chasms", "zh": "裂岩与深渊之地" },
+    "summary": { "en": "A broken country between Manator and Gathol that airships avoid because of dangerous rising currents.", "zh": "马纳托尔与加索尔之间的破碎地带，飞船因深渊中升起的危险气流而避开此地。" },
+    "body": {
+      "en": "A country of torn rocks and yawning chasms lies between Manator and Gathol, with few safe landings. Air ships avoid it because treacherous currents rise from its deep chasms.",
+      "zh": "在马纳托尔（Manator）与加索尔（Gathol）之间，有一片岩石撕裂、深渊张口的地带，安全降落点稀少。飞船避开此地，因为深渊中升起危险的气流。"
+    },
+    "facts_zh": [
+      "马纳托尔与加索尔之间是岩石撕裂、深渊张口的地带，危险的气流多，安全降落点很少。",
+      "飞船避开此地，因为深渊中升起危险的气流。"
+    ],
+    "related": ["manator", "gathol"]
+  },
+  {
+    "id": "towers-of-jetan",
+    "name": { "en": "The Towers of Jetan", "zh": "杰坦塔" },
+    "summary": { "en": "Towers in Manator that hold prisoners.", "zh": "马纳托尔的塔楼，用来关押囚犯。" },
+    "body": {
+      "en": "The Towers of Jetan, in Manator, hold prisoners.",
+      "zh": "马纳托尔（Manator）的杰坦塔（Towers of Jetan）关押着囚犯。"
+    },
+    "facts_zh": [
+      "马纳托尔的杰坦塔关押着囚犯。"
+    ],
+    "related": ["manator"]
+  },
+  {
+    "id": "ulysses-paxton",
+    "name": { "en": "Ulysses Paxton", "zh": "尤利西斯·帕克斯顿" },
+    "summary": { "en": "A former captain brought to Mars from a French battlefield, who became right hand to Ras Thavas and husband of Valla Dia.", "zh": "从法国战场被带到火星的前上尉，后成为拉斯·萨瓦斯的得力助手，并娶了瓦拉·迪亚。" },
+    "body": {
+      "en": "Ulysses Paxton was a former captain who was transported from a battlefield in France to Mars. There he became the right hand of Ras Thavas and the husband of Valla Dia.",
+      "zh": "尤利西斯·帕克斯顿（Ulysses Paxton）原是一名前任上尉，被从法国的一处战场带到了火星。在那里，他成为拉斯·萨瓦斯（Ras Thavas）的得力助手，并娶了瓦拉·迪亚（Valla Dia）。"
+    },
+    "facts_zh": [
+      "帕克斯顿原是一名前任上尉，被从法国的一处战场带到火星。",
+      "帕克斯顿成为拉斯·萨瓦斯的得力助手，并娶了瓦拉·迪亚。"
+    ],
+    "related": ["ras-thavas", "valla-dia", "duhor"]
+  },
+  {
+    "id": "vanator",
+    "name": { "en": "Vanator (cruiser)", "zh": "瓦纳托尔号" },
+    "summary": { "en": "A Gathol cruiser that was blown about in a storm.", "zh": "一艘加索尔的巡洋舰，曾在风暴中被吹得四处漂移。" },
+    "body": {
+      "en": "The cruiser Vanator is a ship of Gathol that was blown about in a storm.",
+      "zh": "瓦纳托尔号（Vanator）巡洋舰是一艘加索尔（Gathol）的船，曾在风暴中被吹得四处漂移。"
+    },
+    "facts_zh": [
+      "瓦纳托尔号巡洋舰是一艘加索尔的船，曾在风暴中被吹得四处漂移。"
+    ],
+    "related": ["gathol"]
+  },
+  {
+    "id": "vosar",
+    "name": { "en": "Vosar (patrol ship)", "zh": "沃萨尔号" },
+    "summary": { "en": "A patrol ship of Vobis Kan that searched the narrator's flier.", "zh": "沃比斯·坎的巡逻舰，曾搜查叙述者的飞行器。" },
+    "body": {
+      "en": "The Vosar is a patrol ship of Vobis Kan that searched the narrator's flier.",
+      "zh": "沃萨尔号（Vosar）是沃比斯·坎（Vobis Kan）的巡逻舰，曾搜查叙述者的飞行器。"
+    },
+    "facts_zh": [
+      "沃萨尔号是沃比斯·坎的巡逻舰，曾搜查叙述者的飞行器。"
+    ],
+    "related": ["vobis-kan"]
+  },
+  {
+    "id": "woola",
+    "name": { "en": "Woola", "zh": "伍拉" },
+    "summary": { "en": "A fierce Martian calot hound that becomes John Carter's devoted companion after he spares it.", "zh": "一只凶猛的火星卡洛特猎犬，卡特饶它一命后成为他忠实的同伴。" },
+    "body": {
+      "en": "Woola is a fierce Martian hound, a calot, who becomes John Carter's devoted companion after Carter spares him. He travels with the narrator and searches with him.\n\nAfter Carter and Dejah Thoris flee Thark, Woola follows them across the trackless waste, lying close beside Carter in the dark.",
+      "zh": "伍拉（Woola）是一只凶猛的火星猎犬，即卡洛特（calot）。约翰·卡特（John Carter）饶它一命后，它成了卡特忠实的同伴。它与叙述者同行，并协助他搜寻。\n\n卡特与德加·索丽丝（Dejah Thoris）逃离萨克（Thark）之后，伍拉跟随他们穿越没有路迹的荒原，在黑暗中紧挨着卡特躺下。"
+    },
+    "facts_zh": [
+      "伍拉是一只凶猛的火星猎犬，卡特饶它一命后，它成了卡特忠实的同伴。",
+      "卡特与德加·索丽丝逃离萨克后，伍拉跟随他们穿越无路的荒原，并在黑暗中紧挨着卡特躺下。",
+      "伍拉是与叙述者同行、协助搜寻的卡洛特。",
+      "伍拉是一只巴尔苏姆的卡洛特。"
+    ],
+    "related": ["calot", "john-carter", "dejah-thoris", "thark"]
+  },
+  {
+    "id": "xaxa",
+    "name": { "en": "Xaxa", "zh": "扎扎" },
+    "summary": { "en": "The Jeddara of Phundahl, named in a brain-exchange scheme discussed in the laboratory.", "zh": "芬达尔的杰达拉，在实验室讨论的一项脑部交换方案中被提及。" },
+    "body": {
+      "en": "In a brain-exchange scheme discussed in the laboratory, the text states that Xaxa has the body. Xaxa is the Jeddara of Phundahl, and the text names her palace.",
+      "zh": "在实验室讨论的一项脑部交换方案中，文中说扎扎（Xaxa）拥有这具躯体。扎扎是芬达尔（Phundahl）的杰达拉（女性杰达克），文中提到了她的宫殿。"
+    },
+    "facts_zh": [
+      "在实验室讨论的脑部交换方案中，文中写明扎扎拥有这具躯体。",
+      "扎扎是芬达尔的杰达拉，文中提到了她的宫殿。"
+    ],
+    "related": ["phundahl"]
+  },
+  {
+    "id": "yellow-men",
+    "name": { "en": "Yellow men of the north polar region", "zh": "北极黄色人" },
+    "summary": { "en": "A yellow-skinned race that dominates the north polar regions.", "zh": "主导北极地区的黄色人种族。" },
+    "body": {
+      "en": "The north polar regions are dominated by a race of yellow men.",
+      "zh": "北极地区由一个黄色人种族占据主导。"
+    },
+    "facts_zh": [
+      "北极地区由一个黄色人种族占据主导。"
+    ],
+    "related": []
+  },
+  {
+    "id": "zat-arras",
+    "name": { "en": "Zat Arras", "zh": "扎特·阿拉斯" },
+    "summary": { "en": "The Jed of Zodanga, appointed by Tardos Mors, who dies leaping from his flagship in the air battle.", "zh": "佐丹加的杰德，由塔多斯·莫尔斯任命，在空战中从旗舰跃入大海而死。" },
+    "body": {
+      "en": "Zat Arras is the Jed of Zodanga, appointed by Tardos Mors.\n\nDuring the air battle, Zat Arras leaps from his flagship into the sea below and dies.",
+      "zh": "扎特·阿拉斯（Zat Arras）是佐丹加（Zodanga）的杰德（jed），由塔多斯·莫尔斯（Tardos Mors）任命。\n\n在空战中，扎特·阿拉斯从旗舰上跃入下方的大海，因此丧生。"
+    },
+    "facts_zh": [
+      "扎特·阿拉斯是佐丹加的杰德，由塔多斯·莫尔斯任命。",
+      "在空战中，扎特·阿拉斯从旗舰上跃入下方的大海而死。",
+      "扎特·阿拉斯是佐丹加的杰德。"
+    ],
+    "related": ["zodanga", "tardos-mors"]
+  }
+]
