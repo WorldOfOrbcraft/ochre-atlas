@@ -58,3 +58,10 @@ Needs 1–3 above are met by 0.19/0.20: the `LabelProjection` cast is gone, `scr
 Still open: 4 (a check for regions painted as their complement), 5 (joint placement of many points on a sphere),
 6 (meridian labels at the rim only on polar azimuthal views). The gzip `.bin` files stay (`readMaybeGzip` already
 reads them; `storeCompressed`/`fetchBytes` would only move the gzip step into the build).
+
+## After the 0.23.0 upgrade (2026-12-15)
+
+The relief worker speaks `WorkerRpc`/`serveWorkerRpc`; the scripts take `wrapLongitude`, `RAD`/`DEG`,
+`centralAngle` and `initialBearing` from the main entry (`content/placed.json` is byte-identical). Still open: 4–6
+above, plus a hillshade over a whole `ElevationGridView` with a planet radius, azimuth/altitude and exaggeration
+(`relief-decode.ts` keeps its own; `hillshadeShade` works per sample), so the MOLA shade grid could come from the library.
