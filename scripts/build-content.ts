@@ -17,6 +17,7 @@ import {
   validateContentPack, type CitationLocator, type Claim, type ContentEntity, type ContentPack, type ContentProfile, type Region,
   type RegionLayer, type SourceRecord,
 } from '@dajiaohuang/orbcraft/content'
+import { DEG, wrapLongitude } from '@dajiaohuang/orbcraft'
 import { modelProfile } from '@dajiaohuang/orbcraft/content/model'
 import { splitLayerAtAntimeridian } from '@dajiaohuang/orbcraft/content/antimeridian'
 import { initialBearing, sphereDestination } from '@dajiaohuang/orbcraft/geodesy'
@@ -59,15 +60,13 @@ const books = read<Book[]>('content/books.json')
 const iau = read<{ features: { id: string; name: string; kind: string; lon: number; lat: number; diameterKm: number; origin: string; approved: string; link: string }[] }>('src/content/iau-features.json')
 const iauZh = existsSync('content/iau-zh.json') ? read<Record<string, string>>('content/iau-zh.json') : {}
 const H = placed.horzLon
-const wrap = (x: number) => ((((x + 180) % 360) + 360) % 360) - 180
-const toIau = (lat: number, lonHorz: number): [number, number] => [Math.round(wrap(lonHorz + H) * 1e4) / 1e4, Math.round(lat * 1e4) / 1e4]
+const toIau = (lat: number, lonHorz: number): [number, number] => [Math.round(wrapLongitude(lonHorz + H) * 1e4) / 1e4, Math.round(lat * 1e4) / 1e4]
 
 // --- geometry of the realms (illustrative) ----------------------------------------------------------------------
 // Distances in degrees of arc: on the unit sphere in degrees, a distance of `deg` is `deg` along a great circle.
-const DEG = 180 / Math.PI
 const destination = (from: [number, number], bearingDeg: number, deg: number): [number, number] => {
   const [lon, lat] = sphereDestination(from, bearingDeg, deg, DEG)
-  return [wrap(lon), lat]
+  return [wrapLongitude(lon), lat]
 }
 const bearingOf = initialBearing
 function hash(s: string) { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h >>> 0 }
@@ -87,12 +86,12 @@ const box = ([w, s, e, n]: [number, number, number, number]): [number, number][]
   for (let y = n; y >= s; y -= 1) ring.push(toIau(y, w))
   return ring
 }
-const cap = (lat: number): [number, number][] => Array.from({ length: 73 }, (_, k) => [wrap(-180 + k * 5), lat] as [number, number])
+const cap = (lat: number): [number, number][] => Array.from({ length: 73 }, (_, k) => [wrapLongitude(-180 + k * 5), lat] as [number, number])
 function corridor(a: [number, number], b: [number, number], half: number): [number, number][] {
   const n = 12, left: [number, number][] = [], right: [number, number][] = []
   for (let k = 0; k <= n; k++) {
     const t = k / n
-    const p: [number, number] = [a[0] + wrap(b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]
+    const p: [number, number] = [a[0] + wrapLongitude(b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]
     const along = bearingOf(k < n ? p : a, k < n ? b : b)
     const w = half * (0.6 + 0.4 * Math.sin(Math.PI * t))
     left.push(destination(p, along - 90, w)); right.push(destination(p, along + 90, w))
@@ -229,7 +228,7 @@ packEntities.push({ id: 'mars', ref: 'ochre:body:mars', type: 'body', name: { en
 const canals: Canal[] = realms.canals.filter(c => placed.places[c.from] && placed.places[c.to]).map(c => {
   const a = at(c.from), b = at(c.to), n = 24
   const coords: [number, number][] = []
-  for (let k = 0; k <= n; k++) coords.push([Math.round((a[0] + wrap(b[0] - a[0]) * (k / n)) * 1e3) / 1e3, Math.round((a[1] + (b[1] - a[1]) * (k / n)) * 1e3) / 1e3])
+  for (let k = 0; k <= n; k++) coords.push([Math.round((a[0] + wrapLongitude(b[0] - a[0]) * (k / n)) * 1e3) / 1e3, Math.round((a[1] + (b[1] - a[1]) * (k / n)) * 1e3) / 1e3])
   return { id: c.id, from: c.from, to: c.to, coords }
 })
 

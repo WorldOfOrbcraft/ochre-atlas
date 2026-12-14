@@ -5,7 +5,8 @@ import type { GeoProjection } from 'd3-geo'
 import type { ProjectionId, Viewport } from '@dajiaohuang/orbcraft'
 import { RasterProjectionCache, sampleElevation } from '@dajiaohuang/orbcraft/terrain'
 import molaUrl from './data/mola-0p5.bin?url'
-import { fetchRelief, reliefFrom, type Relief } from './relief-decode'
+import { WorkerRpc } from '@dajiaohuang/orbcraft/render/worker'
+import { fetchRelief, reliefFrom, type Relief, type ReliefArrays } from './relief-decode'
 export type { Relief } from './relief-decode'
 
 let pending: Promise<Relief> | null = null
@@ -13,17 +14,19 @@ let pending: Promise<Relief> | null = null
 /** Fetches and decodes the grid in a worker (hillshade included), so the page keeps answering; on the page if no worker. */
 export function loadRelief(): Promise<Relief> {
   const url = new URL(molaUrl, location.href).href
-  pending ??= new Promise<Relief>((resolve, reject) => {
-    let worker: Worker
-    try { worker = new Worker(new URL('./relief.worker.ts', import.meta.url), { type: 'module' }) } catch { fetchRelief(url).then(resolve, reject); return }
-    worker.onmessage = (event: MessageEvent<{ values: Float32Array; shade: Float32Array } | { error: string }>) => {
-      worker.terminate()
-      if ('error' in event.data) fetchRelief(url).then(resolve, reject)
-      else resolve(reliefFrom(event.data.values, event.data.shade))
+  pending ??= (async () => {
+    const rpc = new WorkerRpc<{ url: string }, ReliefArrays>({
+      create: () => { try { return new Worker(new URL('./relief.worker.ts', import.meta.url), { type: 'module' }) } catch { return null } },
+    })
+    try {
+      const { values, shade } = await rpc.call({ url })
+      return reliefFrom(values, shade)
+    } catch {
+      return fetchRelief(url)
+    } finally {
+      rpc.fail(null)
     }
-    worker.onerror = () => { worker.terminate(); fetchRelief(url).then(resolve, reject) }
-    worker.postMessage(url)
-  })
+  })()
   return pending
 }
 

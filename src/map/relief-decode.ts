@@ -6,6 +6,9 @@ export const MOLA_STEP_M = 20
 const W = 721, H = 361
 const BOUNDS: [number, number, number, number] = [-180, -90, 180, 90]
 
+/** The two grids as transferable arrays (what the worker sends back). */
+export interface ReliefArrays { values: Float32Array; shade: Float32Array }
+
 export interface Relief {
   grid: ElevationGridView
   shade: ElevationGridView

@@ -8,6 +8,7 @@
 // Output: content/placed.json. Deterministic (seeded).
 import { readFileSync, writeFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
+import { DEG, RAD, centralAngle, initialBearing, wrapLongitude } from '@dajiaohuang/orbcraft'
 
 type P = { lat: number; lon: number }
 interface Constraint { a: string; latMin?: number; latMax?: number; b?: string; deg?: number; bearing?: number; lonDiff?: number; lonHorz?: number; equalTo?: [string, string]; sd: number; ref: string; weak?: boolean; kind?: string }
@@ -18,18 +19,9 @@ const spec = JSON.parse(readFileSync('content/placement.json', 'utf8')) as {
   terrain: { place: string; want: 'high' | 'low'; ref: string; why: string }[]
 }
 
-const R = Math.PI / 180
-const wrap = (x: number) => ((((x + 180) % 360) + 360) % 360) - 180
-function arc(p: P, q: P) {
-  const s = Math.sin((q.lat - p.lat) * R / 2) ** 2 + Math.cos(p.lat * R) * Math.cos(q.lat * R) * Math.sin((q.lon - p.lon) * R / 2) ** 2
-  return 2 * Math.asin(Math.min(1, Math.sqrt(s))) / R
-}
-function bearing(p: P, q: P) {
-  const y = Math.sin((q.lon - p.lon) * R) * Math.cos(q.lat * R)
-  const x = Math.cos(p.lat * R) * Math.sin(q.lat * R) - Math.sin(p.lat * R) * Math.cos(q.lat * R) * Math.cos((q.lon - p.lon) * R)
-  return (Math.atan2(y, x) / R + 360) % 360
-}
-const angle = (a: number, b: number) => Math.abs(wrap(a - b))
+const arc = (p: P, q: P) => centralAngle([p.lon, p.lat], [q.lon, q.lat]) * DEG
+const bearing = (p: P, q: P) => initialBearing([p.lon, p.lat], [q.lon, q.lat])
+const angle = (a: number, b: number) => Math.abs(wrapLongitude(a - b))
 
 const names = new Set<string>()
 for (const c of spec.constraints) { names.add(c.a); if (c.b) names.add(c.b) }
@@ -47,7 +39,7 @@ function residuals(pos: Record<string, P>) {
     else if (c.bearing !== undefined) {
       // A bearing means little when the two places nearly coincide or lie near a pole.
       value = bearing(a, b!); target = c.bearing; miss = arc(a, b!) < 0.5 || Math.abs(a.lat) > 88 ? 0 : angle(value, target)
-    } else { value = wrap(b!.lon - a.lon + 360) ; value = (value + 360) % 360; target = c.lonDiff!; miss = angle(value, target) }
+    } else { value = wrapLongitude(b!.lon - a.lon + 360) ; value = (value + 360) % 360; target = c.lonDiff!; miss = angle(value, target) }
     return { c, value, target, miss, z: miss / c.sd }
   })
 }
@@ -67,13 +59,13 @@ function solve(): Record<string, P> {
   let best: Record<string, P> | null = null, bestCost = Infinity
   for (let start = 0; start < 40; start++) {
     const pos: Record<string, P> = { ...fixedPos }
-    for (const n of free) pos[n] = { lat: Math.asin(rand() * 2 - 1) / R, lon: rand() * 360 - 180 }
+    for (const n of free) pos[n] = { lat: Math.asin(rand() * 2 - 1) / RAD, lon: rand() * 360 - 180 }
     let step = 20, c = cost(pos)
     while (step > 0.01) {
       let improved = false
       for (const n of free) for (const [dl, dn] of [[1, 0], [-1, 0], [0, 1], [0, -1], [0.7, 0.7], [-0.7, -0.7], [0.7, -0.7], [-0.7, 0.7]] as const) {
         const p = pos[n]!
-        const next = { lat: Math.max(-90, Math.min(90, p.lat + dl * step)), lon: wrap(p.lon + dn * step / Math.max(Math.cos(p.lat * R), 0.2)) }
+        const next = { lat: Math.max(-90, Math.min(90, p.lat + dl * step)), lon: wrapLongitude(p.lon + dn * step / Math.max(Math.cos(p.lat * RAD), 0.2)) }
         pos[n] = next
         const nc = cost(pos)
         if (nc < c - 1e-9) { c = nc; improved = true } else pos[n] = p
@@ -94,7 +86,7 @@ const W = 721, H = 361, STEP = 20
 const d = new Int16Array(gunzipSync(readFileSync('src/map/data/mola-0p5.bin')).buffer.slice(0))
 const z = new Float32Array(W * H)
 for (let j = 0; j < H; j++) for (let i = 0; i < W; i++) { const k = j * W + i; z[k] = (i ? z[k - 1]! : 0) + d[k]! * STEP }
-const elev = (lat: number, lon: number) => z[Math.round((90 - lat) * 2) * W + Math.round((wrap(lon) + 180) * 2)]!
+const elev = (lat: number, lon: number) => z[Math.round((90 - lat) * 2) * W + Math.round((wrapLongitude(lon) + 180) * 2)]!
 const fits: { horz: number; score: number }[] = []
 for (let h = -180; h < 180; h += 1) {
   let s = 0
@@ -112,7 +104,7 @@ const places = Object.fromEntries(Object.entries(pos).filter(([k]) => !spec.fixe
   const f = spec.fixed[k]
   return [k, {
     barsoom: { lat: round(p.lat), lonHorz: round(p.lon) },
-    iau: [round(wrap(p.lon + horz)), round(p.lat)],
+    iau: [round(wrapLongitude(p.lon + horz)), round(p.lat)],
     elevationM: Math.round(elev(p.lat, p.lon + horz)),
     basis: f ? f.basis : own.length ? 'derived' : 'assumed',
     worstSd: round(worst),
