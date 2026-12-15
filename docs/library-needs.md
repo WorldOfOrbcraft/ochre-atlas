@@ -114,3 +114,33 @@ not an audit), 6 (meridian labels at the rim of polar azimuthal views). Deferred
 MOLA displacement and share images or a turntable from `./production` (both large; the plan ranks them after the
 items above), `scripts/place.ts` on `locateOnSphere` (needs `.local/sources` to rebuild and a byte-identical
 `content/placed.json`).
+
+## After the 0.26.0 upgrade (2026-12-15)
+
+Met and adopted (every item the 0.25 round left open):
+
+- **4, complement-painted regions**: `auditRegionCoverage` of `./overlays` audits the realms in `tests/data.test.ts`
+  (in place of the site's area sum). It found five realms wound the other way from d3; `build-content.ts` now stores
+  them `woundForSphere`, so d3, GeoJSON exports and plane painters read them right too.
+- **6, meridian labels at the rim**: `graticuleLabelRequests(..., {rim})` names the meridians where they end at the rim
+  of the stereographic and azimuthal polar views.
+- **Search facets**: `./content/search-facets` (`searchFacetsOfItems`, `facetFilter`, `facetCounts`) and `./react/content` `FacetFilter` over the flat index
+  (placement and a new layer facet) replace the search page's own buttons.
+- **`scripts/place.ts` on `locateOnSphere`**: the site's pattern search is gone; every place moves by at most 0.03°.
+- **Share picture and turntable**: `./production` (`createRegistry`, `createProducer`) with a `scientific` MOLA source
+  writes `public/share` (og:image, a 16 s turntable on the About page, a manifest of what they show).
+- **Three globe of Mars**: a lazy `GlobeView` chunk (three, `./three/planet` `PlanetObject`) shows the MOLA relief
+  standing out of the globe (exaggeration ×1/×4/×8/×16, the reader's choice and labelled), coloured by the map's
+  ramp, with the novels' places and IAU names on it; the camera is `mountCameraView` + `mapCameras('orthographic')` and
+  is shared with the flat map both ways. Checked by the `globe-3d` smoke route.
+
+New needs (small):
+
+1. **A land-only terrain material** (`PlanetSurface.setTerrainStyle({sea: false})` or similar): the material shades only
+   where `height - seaLevel >= 0`, so the globe sets the sea level at -8,200 m (below every MOLA node) and registers a
+   second copy of the ramp shifted by as much (`ochre-mars-floor`).
+2. **Screen positions of surface points on a `PlanetObject`** (lon, lat, elevation, exaggeration → pixel and a
+   front-side test): `GlobeView` projects its places and labels with its own `unitPosition` × radius × exaggeration and a
+   limb test; the same helper would let `./labels` lay out names over any Three planet.
+3. **`ElevationGrid.values` as any typed array on the GPU path**: the worker hands over a `Float32Array`, but the
+   type admits others, so the globe copies to `Float32Array` when needed.
