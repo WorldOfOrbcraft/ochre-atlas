@@ -23,6 +23,14 @@ a { color: var(--link); }
 .map-page { position: relative; flex: 1; min-height: 0; }
 .map-host { position: absolute; inset: 0; touch-action: none; }
 .map-canvas { display: block; width: 100%; height: 100%; cursor: grab; }
+.globe { position: absolute; inset: 0; background: #0d0a0a; }
+.globe-host { position: absolute; inset: 0; touch-action: none; cursor: grab; }
+.globe-gl, .globe-labels { position: absolute; inset: 0; display: block; }
+.globe-labels { pointer-events: none; }
+.globe-exaggeration { position: absolute; right: 10px; top: 10px; display: flex; gap: 6px; align-items: center; font-size: 12.5px; color: var(--muted); background: rgba(36, 22, 18, 0.92); border: 1px solid var(--line); border-radius: 8px; padding: 5px 8px; }
+.globe-exaggeration select { background: var(--panel-2); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 2px; font: inherit; }
+.globe-loading { display: grid; place-items: center; color: var(--muted); }
+.globe-toggle { margin-top: 8px; }
 .map-controls { position: absolute; top: 10px; left: 10px; background: rgba(36, 22, 18, 0.92); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: 13px; max-width: 250px; max-height: calc(100% - 60px); overflow: auto; }
 .map-controls select { width: 100%; background: var(--panel-2); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 4px; font: inherit; }
 .map-controls fieldset { border: none; margin: 8px 0 0; padding: 0; }

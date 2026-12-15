@@ -22,13 +22,15 @@
   "dependencies": {
     "@dajiaohuang/orbcraft": "file:vendor/dajiaohuang-orbcraft-0.26.0.tgz",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "three": "^0.184.0"
   },
   "devDependencies": {
     "@types/bun": "^1.4.5",
     "@types/geojson": "^7946.0.16",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.184.0",
     "playwright-core": "1.65.2",
     "typescript": "~5.9.3",
     "vite": "^7.3.8"

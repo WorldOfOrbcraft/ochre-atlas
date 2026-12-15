@@ -10,12 +10,11 @@ import { elevationColor, sampleElevation } from '@dajiaohuang/orbcraft/terrain'
 import { createRegistry } from '@dajiaohuang/orbcraft/production'
 import { createProducer } from '@dajiaohuang/orbcraft/production/node'
 import { decodeRelief } from '../src/map/relief-decode'
-import { MARS_PALETTE } from '../src/map/palette'
+import { FLOOR_M, MARS_PALETTE } from '../src/map/palette'
 
 const MARS_RADIUS_M = 3_389_500
-// The lowest MOLA node is at about -8,200 m: with the sea level there, every node is land, the geometry stands on the
-// reference sphere at the bottom of the basins, and the material reads the elevation back as height - 8200.
-const FLOOR_M = -8200
+// FLOOR_M (src/map/palette.ts), the sea level, is below every MOLA node: all of it is land, the geometry stands on the
+// reference sphere at the bottom of the basins, and the material reads the elevation back as height + FLOOR_M.
 const EXAGGERATION = 8
 const relief = decodeRelief(new Uint8Array(gunzipSync(readFileSync('src/map/data/mola-0p5.bin'))))
 
