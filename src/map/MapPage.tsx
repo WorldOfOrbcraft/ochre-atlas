@@ -208,7 +208,7 @@ export default function MapPage({ focus }: { focus: string | null }) {
           const job = reliefJob.current = new AbortController()
           const relief = s.relief
           const fw = Math.max(1, Math.round(width)), fh = Math.max(1, Math.round(height))
-          void paintReliefSliced(relief, proj, frame.viewport, fw, fh, job.signal).then(rgba => {
+          void paintReliefSliced(relief, proj, s.projection, frame.viewport, fw, fh, job.signal).then(rgba => {
             if (!rgba || job.signal.aborted) return
             reliefFine.current = { key: view, bitmap: toBitmap(reliefFine.current?.bitmap, rgba, fw, fh) }
             reliefJob.current = null

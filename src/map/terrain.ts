@@ -3,7 +3,7 @@
 // Colours follow elevation; a hillshade from the same grid (sun from the north-west, 45° up) darkens slopes.
 import type { GeoProjection } from 'd3-geo'
 import type { ProjectionId, Viewport } from '@dajiaohuang/orbcraft'
-import { RasterProjectionCache, packElevationPalette, registerElevationPalette, sampleElevation, writeShadedElevationColor } from '@dajiaohuang/orbcraft/terrain'
+import { RasterProjectionCache, registerElevationPalette, renderElevationPalette, renderElevationPaletteSliced, sampleElevation } from '@dajiaohuang/orbcraft/terrain'
 import molaUrl from './data/mola-0p5.bin?url'
 import { WorkerRpc } from '@dajiaohuang/orbcraft/render/worker'
 import { reliefFrom, type Relief, type ReliefArrays } from './relief-grid'
@@ -36,25 +36,15 @@ export const MARS_PALETTE = registerElevationPalette('ochre-mars', [
   [-8000, [62, 24, 16]], [-4000, [112, 44, 24]], [-2000, [156, 70, 36]], [0, [190, 104, 54]], [2000, [210, 134, 76]],
   [4000, [222, 158, 98]], [8000, [232, 186, 134]], [14000, [242, 212, 176]], [21000, [252, 238, 222]],
 ])
-const STOPS = packElevationPalette(MARS_PALETTE)
 
-/** The ramp colour of `elevation` brightened or darkened by the hillshade (the site's own 0.35 + 0.9 · shade). */
-function colourAt(elevation: number, out: Uint8ClampedArray, offset: number, light: number) {
-  writeShadedElevationColor(STOPS, elevation, 0.35 + 0.9 * light, out, offset)
-}
+/** The site's brightness from the hillshade: 0.35 + 0.9 · shade (0.7 where the shade grid has no value). */
+const brightness = (relief: Relief) => (lon: number, lat: number) => 0.35 + 0.9 * (sampleElevation(relief.shade, lon, lat) ?? 0.7)
 
 const cache = new RasterProjectionCache(8 * 1024 * 1024)
 
 /** RGBA pixels of the relief under a projection, `width` × `height` pixels covering `viewport` CSS pixels. */
 export function paintRelief(relief: Relief, projection: GeoProjection, projectionId: ProjectionId, viewport: Viewport, width: number, height: number, key: string): Uint8ClampedArray<ArrayBuffer> {
-  const rgba = new Uint8ClampedArray(new ArrayBuffer(width * height * 4))
-  // /terrain exports the pixel visitor only through the cache (library request: a palette render with hillshade).
-  cache.visit(key, projection, projectionId, { viewport, width, height }, (offset, [lon, lat]) => {
-    const z = sampleElevation(relief.grid, lon, lat)
-    if (z === null) return
-    colourAt(z, rgba, offset, sampleElevation(relief.shade, lon, lat) ?? 0.7)
-  })
-  return rgba
+  return renderElevationPalette(relief.grid, { projection, projectionId, viewport, width, height, shade: brightness(relief) }, MARS_PALETTE, cache, key) as Uint8ClampedArray<ArrayBuffer>
 }
 
 export function elevationAt(relief: Relief | null, lon: number, lat: number): number | null {
@@ -63,32 +53,14 @@ export function elevationAt(relief: Relief | null, lon: number, lat: number): nu
 
 /**
  * The relief at rest, painted in slices of rows of about 8 ms so that no task runs long while the page loads or the
- * reader acts (library request: a time-sliced `renderElevationPalette`). A pixel is on the planet when the
- * projection's inverse gives a point that projects back onto it. Resolves null when `signal` aborts.
+ * reader acts (`renderElevationPaletteSliced`, orbcraft 0.25). Resolves null when `signal` aborts.
  */
-export async function paintReliefSliced(relief: Relief, projection: GeoProjection, viewport: Viewport, width: number, height: number, signal: AbortSignal): Promise<Uint8ClampedArray<ArrayBuffer> | null> {
-  const rgba = new Uint8ClampedArray(new ArrayBuffer(width * height * 4))
-  const sx = viewport.width / width, sy = viewport.height / height
-  const tolerance = Math.max(sx, sy)
-  const invert = projection.invert!
-  let deadline = performance.now() + 8
-  for (let y = 0; y < height; y++) {
-    const py = (y + 0.5) * sy
-    for (let x = 0; x < width; x++) {
-      const px = (x + 0.5) * sx
-      const ll = invert([px, py])
-      if (!ll || !Number.isFinite(ll[0]) || !Number.isFinite(ll[1])) continue
-      const back = projection(ll)
-      if (!back || Math.abs(back[0] - px) > tolerance || Math.abs(back[1] - py) > tolerance) continue
-      const z = sampleElevation(relief.grid, ll[0], ll[1])
-      if (z === null) continue
-      colourAt(z, rgba, (y * width + x) * 4, sampleElevation(relief.shade, ll[0], ll[1]) ?? 0.7)
-    }
-    if (performance.now() > deadline) {
-      await new Promise(resolve => setTimeout(resolve, 0))
-      if (signal.aborted) return null
-      deadline = performance.now() + 8
-    }
+export async function paintReliefSliced(relief: Relief, projection: GeoProjection, projectionId: ProjectionId, viewport: Viewport, width: number, height: number, signal: AbortSignal): Promise<Uint8ClampedArray<ArrayBuffer> | null> {
+  try {
+    const rgba = await renderElevationPaletteSliced(relief.grid, { projection, projectionId, viewport, width, height, shade: brightness(relief) }, MARS_PALETTE, { budgetMs: 8, signal })
+    return signal.aborted ? null : rgba as Uint8ClampedArray<ArrayBuffer>
+  } catch (error) {
+    if (signal.aborted) return null
+    throw error
   }
-  return signal.aborted ? null : rgba
 }
