@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "data": "bun scripts/build-data.ts",
+    "produce": "bun scripts/produce.ts",
     "build": "tsc --noEmit && vite build",
     "build:vercel": "bun run build && orbcraft-site precompress",
     "preview": "vite preview",

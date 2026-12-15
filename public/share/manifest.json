@@ -1,0 +1,15 @@
+{
+ "note": "Pictures of the real Mars from the MOLA display grid. Scientific data only: the novels' places, realms and canals are not in them.",
+ "data": "scientific",
+ "source": "MGS MOLA MEGDR (docs/data-provenance.md), the 0.5-degree display copy src/map/data/mola-0p5.bin",
+ "radiusM": 3389500,
+ "verticalExaggeration": 8,
+ "rimLight": "the blue glow at the limb is the renderer's rim light, not the Martian atmosphere",
+ "colours": "ochre-mars ramp (src/map/palette.ts), by elevation above the areoid",
+ "generatedBy": "scripts/produce.ts",
+ "files": [
+  "mars-share.png",
+  "mars-turntable.mp4",
+  "mars-turntable.webm"
+ ]
+}

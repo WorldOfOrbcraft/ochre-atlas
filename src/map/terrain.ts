@@ -3,10 +3,11 @@
 // Colours follow elevation; a hillshade from the same grid (sun from the north-west, 45° up) darkens slopes.
 import type { GeoProjection } from 'd3-geo'
 import type { ProjectionId, Viewport } from '@dajiaohuang/orbcraft'
-import { RasterProjectionCache, registerElevationPalette, renderElevationPalette, renderElevationPaletteSliced, sampleElevation } from '@dajiaohuang/orbcraft/terrain'
+import { RasterProjectionCache, renderElevationPalette, renderElevationPaletteSliced, sampleElevation } from '@dajiaohuang/orbcraft/terrain'
 import molaUrl from './data/mola-0p5.bin?url'
 import { WorkerRpc } from '@dajiaohuang/orbcraft/render/worker'
 import { reliefFrom, type Relief, type ReliefArrays } from './relief-grid'
+import { MARS_PALETTE } from './palette'
 export type { Relief } from './relief-grid'
 
 let pending: Promise<Relief> | null = null
@@ -30,12 +31,7 @@ export function loadRelief(): Promise<Relief> {
   return pending
 }
 
-/** Elevation stops in metres and colours: deep basins dark rust, plains ochre, highlands pale, volcano summits white.
- * Registered as `ochre-mars` so that any library terrain view (palette renders, Three terrain) can use the same ramp. */
-export const MARS_PALETTE = registerElevationPalette('ochre-mars', [
-  [-8000, [62, 24, 16]], [-4000, [112, 44, 24]], [-2000, [156, 70, 36]], [0, [190, 104, 54]], [2000, [210, 134, 76]],
-  [4000, [222, 158, 98]], [8000, [232, 186, 134]], [14000, [242, 212, 176]], [21000, [252, 238, 222]],
-])
+export { MARS_PALETTE }
 
 /** The site's brightness from the hillshade: 0.35 + 0.9 · shade (0.7 where the shade grid has no value). */
 const brightness = (relief: Relief) => (lon: number, lat: number) => 0.35 + 0.9 * (sampleElevation(relief.shade, lon, lat) ?? 0.7)

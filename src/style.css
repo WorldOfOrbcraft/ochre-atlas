@@ -96,3 +96,6 @@ th, td { text-align: left; border-bottom: 1px solid var(--line); padding: 6px 8p
   .panel { top: auto; bottom: 34px; right: 8px; left: 8px; width: auto; max-height: 45%; overflow: auto; }
   .page h1 { font-size: 25px; }
 }
+.share { margin: 14px 0; }
+.share video { display: block; max-width: 100%; height: auto; border-radius: 8px; background: #05070d; }
+.share figcaption { margin-top: 6px; font-size: 13px; color: var(--muted); }
