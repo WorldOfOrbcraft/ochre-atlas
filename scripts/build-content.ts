@@ -21,6 +21,7 @@ import { DEG, wrapLongitude } from '@dajiaohuang/orbcraft'
 import { modelProfile } from '@dajiaohuang/orbcraft/content/model'
 import { splitLayerAtAntimeridian } from '@dajiaohuang/orbcraft/content/antimeridian'
 import { initialBearing, sphereDestination } from '@dajiaohuang/orbcraft/geodesy'
+import { woundForSphere } from '@dajiaohuang/orbcraft/overlays'
 import type { AtlasIndex, Basis, Canal, Entry, EntryFile, Fact, IndexEntry } from '../src/content/types'
 
 const check = process.argv.includes('--check')
@@ -125,7 +126,11 @@ const refined = refineRegionLayer(source, { maxSegment: 0.6, roughness: 0.24, se
 // Cut at ±180° and closed along the pole where a ring winds round it (Okar and the Valley Dor are polar caps, the
 // Toonolian Marshes cross the antimeridian): unsplit, the painters read those three as their complements and tinted
 // about 99 % of the planet.
-const layer: RegionLayer = splitLayerAtAntimeridian({ ...refined.layer, id: 'realms', title: { en: 'Realms of the novels (illustrative)', zh: '小说中的国度（示意）' } })
+const cut = splitLayerAtAntimeridian({ ...refined.layer, id: 'realms', title: { en: 'Realms of the novels (illustrative)', zh: '小说中的国度（示意）' } })
+// Wound the way d3 reads polygons on a sphere (outlines clockwise): the rings came out either way round, which the map's
+// painters correct on every draw, but d3, GeoJSON exports and drawPlaneRegions under a sphere read the other way as the
+// rest of the globe (orbcraft 0.26 auditRegionCoverage: `complement`, five realms before this). The shapes are unchanged.
+const layer: RegionLayer = { ...cut, regions: cut.regions.map(region => region.geometry.type === 'Polygon' || region.geometry.type === 'MultiPolygon' ? { ...region, geometry: woundForSphere(region.geometry) } : region) }
 const regionBytes = gzipSync(encodeRecordLayers(layer, { digits: 3 }), { level: 9 })
 const roundTrip = decodeRecordLayers(encodeRecordLayers(layer, { digits: 3 }))
 if (roundTrip[0]?.regions.length !== layer.regions.length) throw Error('realms: record round trip lost regions')
