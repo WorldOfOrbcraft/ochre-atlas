@@ -68,6 +68,15 @@ export default defineSite({
       },
       { path: '/search?q=thoat&lang=en', name: 'search-en', selector: '.cards li', text: 'Thoat' },
       { path: `/search?q=${encodeURIComponent('赫利厄姆')}&lang=zh`, name: 'search-zh', selector: '.cards li', text: '赫利厄姆' },
+      {
+        // The placement filter lists the places whose coordinates the novels state, with an empty query.
+        path: '/search?lang=en', name: 'search-basis', selector: '.basis-filter button', viewports: ['desktop'],
+        act: async page => {
+          await page.click('.basis-filter button[data-basis="stated"]')
+          await page.waitForSelector('.cards li', { timeout: 5000 })
+          expect(await page.locator('.cards li').count() > 0, 'the stated-coordinates filter lists nothing')
+        },
+      },
       // The about page names its sources; every page carries the disclaimer.
       { path: '/about?lang=en', name: 'about', text: ['MOLA', 'Gazetteer', 'not affiliated'] },
     ],
