@@ -1,7 +1,8 @@
 # Performance
 
-Budget (from the site brief): first-screen JS at most 160 KB Brotli; mobile LCP at most 2.5 s (local Lighthouse 12.8.2,
-mobile preset, one browser at a time, against `dist/` served by `scripts/lib/serve.ts` with Brotli).
+No budget blocks since 2026-12-15 (owner: sizes and times are measured and printed, never a failure). The earlier
+targets were first-screen JS at most 160 KB Brotli and mobile LCP at most 2.5 s (local Lighthouse 12.8.2, mobile
+preset, one browser at a time, against `dist/` served by `scripts/lib/serve.ts` with Brotli).
 
 Measured 2026-12-11:
 

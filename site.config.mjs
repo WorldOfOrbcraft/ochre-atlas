@@ -20,8 +20,8 @@ const expect = (pass, message) => { if (!pass) throw Error(message) }
 export default defineSite({
   routes: ['/', '/entries', '/entries/helium', '/search', '/about'],
   // `orbcraft-site size`: the entry, its static imports and the map page chunk (the first screen is the map) at Brotli
-  // 11, JS within 160 KB.
-  firstScreen: { include: [/MapPage/], budget: { js: 160 * 1024 } },
+  // 11, printed (no budget: sizes do not block, 2026-12-15).
+  firstScreen: { include: [/MapPage/] },
   vercel: { buildCommand: 'bun run build:vercel', extensions: PRECOMPRESS_EXTENSIONS, spa: ['/entries', '/entries/:id', '/search', '/about'] },
   smoke: {
     screenshots: '.local/screens',

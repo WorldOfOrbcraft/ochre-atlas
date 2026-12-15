@@ -19,7 +19,7 @@ Built on [Orbcraft](https://github.com/WorldOfOrbcraft/orbcraft) 0.17.0 (vendore
 bun install
 bun run dev             # local development
 bun run check           # typecheck, content checks, unit tests, .vercelignore and licensing checks
-bun run build:vercel    # production build, Brotli-precompressed as deployed; bun run size for the first-screen budget
+bun run build:vercel    # production build, Brotli-precompressed as deployed; bun run size prints the first-screen size
 bun run site:check      # orbcraft-site check: vercel.json against the build, .vercelignore, licensing
 bun run smoke           # orbcraft-site smoke: focused interaction tests in Chrome against dist/ (site.config.mjs)
 bun run perf            # phone measurement (Orbcraft ./perf, mobile preset) of dist/ served by vercel.json
