@@ -144,3 +144,29 @@ New needs (small):
    limb test; the same helper would let `./labels` lay out names over any Three planet.
 3. **`ElevationGrid.values` as any typed array on the GPU path**: the worker hands over a `Float32Array`, but the
    type admits others, so the globe copies to `Float32Array` when needed.
+
+## After the 0.27.0 upgrade (2026-12-15)
+
+Adopted:
+
+- **Styles**: `styles/tokens.css`, `base.css`, `components.css`, `ui.css`. The site's `:root` is `--oc-*` overrides (ochre,
+  rust and gold, dark only with `data-oc-theme="dark"`); `--rust`, `--sci` and `--edi` stay site roles. The site's
+  `.sr-only`, `color-scheme`, page font, `.foot`, `.chips`, `.cards`, `.close` and the CSS-drawn placement marks are gone.
+- **Shell**: `SiteShell`, the router (`Link`, `navigate`, `usePath`, `useSearchParams`) and `LanguageToggle` replace
+  `src/nav.ts` and the header and footer of `src/shell.tsx`; the notice text stays the site's.
+- **Components**: `ProjectionSelect`, `LayerToggles`, `ZoomControls` (new on the map), `MapCard` (the place panel),
+  `Chips`, `EntryCard`, `Badge` (the layer tags), `StateMessage` (loading). `PlacementLegend`/`PlacementBadge` take
+  glyphs (`●`, `○`, `◌`) for the map's marks instead of CSS `::before` circles.
+- **Map style**: `mergeTheme(themeFor('darkTerrain', 'dark'), …)` in `src/map/theme.ts` holds the canvas colours and
+  fonts (sphere, graticule and its labels, realm outlines, canals as `line.river`, cities as `point`, place and realm
+  names); the flat map and the 3D globe read it. The IAU names and the meridians of Horz keep site colours (no theme
+  field). Dark only, so no `watchColorScheme`.
+
+Still open (from 0.26.0, not in 0.27.0): a land-only terrain material for `PlanetSurface`, screen positions of surface
+points on a `PlanetObject`, `ElevationGrid.values` typed for the GPU path.
+
+New:
+
+1. **`ProjectionSelect` `disabled`**: the menu is wrapped in a `fieldset disabled` while the 3D globe shows.
+2. **A theme field for a scientific point layer** (a second `point` style, or `point.kinds`): the IAU names are drawn as
+   crosses in their own colour and italic face beside the novels' cities.
