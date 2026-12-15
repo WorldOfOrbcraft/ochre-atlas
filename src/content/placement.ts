@@ -10,5 +10,5 @@ const BASES: PlacementBasisDefinition[] = [
 
 export const PLACEMENT_REGISTRY: Pick<ContentRegistry, 'placementBases'> = { placementBases: new Map(BASES.map(b => [b.id, b])) }
 export const PLACEMENT_BASES = BASES.map(b => b.id)
-/** No glyph: the legend draws the map's own marks (filled, ringed, dashed ring) with CSS. */
-export const NO_GLYPHS: Record<string, string> = { stated: '', derived: '', assumed: '' }
+/** The map's own marks for each basis (a filled dot, a ring, a dotted ring), as the legend's and badges' glyphs. */
+export const BASIS_GLYPHS: Record<string, string> = { stated: '●', derived: '○', assumed: '◌' }

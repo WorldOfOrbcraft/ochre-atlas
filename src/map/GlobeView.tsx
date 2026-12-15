@@ -12,6 +12,7 @@ import { t, tr, type Lang } from '../i18n'
 import type { AtlasIndex, IndexEntry } from '../content/types'
 import type { Relief } from './terrain'
 import { FLOOR_M, MARS_PALETTE_ON_FLOOR } from './palette'
+import { OCHRE_LAYERS, OCHRE_THEME } from './theme'
 
 const MARS = { id: 'mars', name: 'Mars', radiusM: 3_389_500, coordinates: 'body-fixed-east-north-degrees' } as const
 const FOV = 36
@@ -19,7 +20,8 @@ const LIMITS = { min: -1, max: 5 }
 /** Camera distance (planet radii from the centre) with the whole globe in view, and the relief standing out of it. */
 const FIT_DISTANCE = 1.14 / Math.sin(FOV * Math.PI / 360)
 const EXAGGERATIONS = [1, 4, 8, 16]
-const COLORS = { city: '#f3c560', iau: '#c9e3ff', label: '#fff4e2', halo: 'rgba(20,10,8,0.85)' }
+// The flat map's colours (./theme): one place for the site's palette.
+const COLORS = { city: OCHRE_THEME.point.fill, iau: OCHRE_LAYERS.iau, label: OCHRE_THEME.label.place.fill, halo: OCHRE_THEME.label.place.halo }
 
 export interface GlobeViewProps {
   relief: Relief

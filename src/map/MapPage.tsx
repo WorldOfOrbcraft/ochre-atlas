@@ -14,14 +14,16 @@ import { graticuleLabelRequests, layoutLabels, regionLabelAnchors, regionLabelCa
 import type { Region, RegionLayer } from '@dajiaohuang/orbcraft/content'
 import { isSeamStep } from '@dajiaohuang/orbcraft/content/antimeridian'
 import { t, tr, useLang, type Lang } from '../i18n'
-import { navigate } from '../nav'
 import { A } from '../shell'
+import { LayerToggles, MapCard, ProjectionSelect, ZoomControls } from '@dajiaohuang/orbcraft/react/map-ui'
+import { Badge, StateMessage } from '@dajiaohuang/orbcraft/react/ui'
+import { OCHRE_THEME as THEME, OCHRE_LAYERS as COLORS } from './theme'
 import { loadIndex } from '../content/data'
 import type { AtlasIndex, IndexEntry } from '../content/types'
 import { elevationAt, loadRelief, paintRelief, paintReliefSliced, type Relief } from './terrain'
 import { loadRegions } from './regions'
 import { PlacementLegend } from '@dajiaohuang/orbcraft/react/model'
-import { NO_GLYPHS, PLACEMENT_BASES, PLACEMENT_REGISTRY } from '../content/placement'
+import { BASIS_GLYPHS, PLACEMENT_BASES, PLACEMENT_REGISTRY } from '../content/placement'
 
 // The globe (three and the library's PlanetObject) is its own chunk, fetched when the reader asks for it.
 const GlobeView = lazy(() => import('./GlobeView'))
@@ -36,13 +38,6 @@ const LIMITS = { min: -1, max: 6 }
 const wrap = (lon: number) => ((((lon + 180) % 360) + 360) % 360) - 180
 const fmt = (v: number, pos: string, neg: string) => `${Math.abs(v).toFixed(1)}°${v >= 0 ? pos : neg}`
 
-const COLORS = {
-  space: '#0d0a0a', sphere: '#2a1712', grid: 'rgba(255,240,220,0.13)', horz: 'rgba(240,196,90,0.55)',
-  canal: 'rgba(110,214,200,0.85)', city: '#f3c560', iau: '#c9e3ff', label: '#fff4e2', halo: 'rgba(20,10,8,0.85)',
-  realm: 'rgba(255,214,150,0.92)', gridLabel: 'rgba(255,240,220,0.6)',
-}
-const REALM_FONT = 'italic 600 11px system-ui, sans-serif'
-const GRID_FONT = '10px system-ui, sans-serif'
 const REGION_FILL: Record<string, string> = {
   nation: 'rgba(240,190,80,0.20)', horde: 'rgba(130,200,110,0.20)', polar: 'rgba(170,210,255,0.22)', wild: 'rgba(200,120,200,0.16)', marsh: 'rgba(80,190,160,0.22)',
 }
@@ -91,6 +86,7 @@ export default function MapPage({ focus }: { focus: string | null }) {
   const [readout, setReadout] = useState<[number, number] | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [globe, setGlobe] = useState(false)
+  const [controller, setController] = useState<ReturnType<typeof mountCameraView>['controller'] | null>(null)
 
   const state = useRef({ camera: { longitude: -60, latitude: 10, zoom: 0.6 } as Camera, projection, layers, index, relief, regions, selected, lang: l, hovered: null as string | null })
   Object.assign(state.current, { projection, layers, index, relief, regions, selected, lang: l })
@@ -150,13 +146,14 @@ export default function MapPage({ focus }: { focus: string | null }) {
         surface.style.cursor = id ? 'pointer' : 'grab'
     }
     view.current = v
+    setController(v.controller)
     // Start with the whole globe in view, unless an entry asked for a closer look.
     if (!focus) {
       const { viewport } = v.measure()
       state.current.camera = normalizeCamera({ ...state.current.camera, zoom: fitZoom('orthographic', viewport, 24) }, 'orthographic', LIMITS)
       v.controller.jumpTo(state.current.camera)
     }
-    return () => { v.dispose(); view.current = null }
+    return () => { v.dispose(); view.current = null; setController(null) }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
@@ -183,9 +180,9 @@ export default function MapPage({ focus }: { focus: string | null }) {
     const { width, height } = frame.viewport
     const proj = frame.projection
     const path = mapPath(frame, ctx)
-    ctx.fillStyle = COLORS.space
+    ctx.fillStyle = THEME.background
     ctx.fillRect(0, 0, width, height)
-    ctx.beginPath(); path({ type: 'Sphere' }); ctx.fillStyle = COLORS.sphere; ctx.fill()
+    ctx.beginPath(); path({ type: 'Sphere' }); ctx.fillStyle = THEME.ocean; ctx.fill()
 
     // Scientific: MOLA relief. A coarse picture at once (and while the view moves); at rest a full one at CSS
     // resolution (the grid is 0.5°, coarser than a CSS pixel at most zooms), painted in slices, replaces it.
@@ -221,7 +218,7 @@ export default function MapPage({ focus }: { focus: string | null }) {
     if (s.layers.grid) {
       ctx.beginPath()
       for (const line of GRID) path(line)
-      ctx.strokeStyle = COLORS.grid; ctx.lineWidth = 0.7; ctx.stroke()
+      ctx.strokeStyle = THEME.graticule.stroke; ctx.lineWidth = THEME.graticule.width; ctx.stroke()
     }
     if (s.layers.horz && s.index) {
       const offset = s.index.horzLon
@@ -243,7 +240,7 @@ export default function MapPage({ focus }: { focus: string | null }) {
     if (s.layers.authored && s.layers.regions && s.regions) {
       drawn.current.regions = drawRegions(ctx, proj, s.regions, {
         fill: region => REGION_FILL[String(region.attributes?.kind ?? 'nation')] ?? REGION_FILL.nation!,
-        stroke: 'rgba(255,220,150,0.55)', strokeWidth: 0.9, seams: isSeamStep,
+        stroke: THEME.region.stroke.stroke, strokeWidth: THEME.region.stroke.width, seams: isSeamStep,
         selected: s.selected ? s.regions.regions.find(r => r.ref === s.selected)?.id ?? null : null,
         hovered: s.hovered ? s.regions.regions.find(r => r.ref === s.hovered)?.id ?? null : null,
       })
@@ -251,7 +248,7 @@ export default function MapPage({ focus }: { focus: string | null }) {
     if (s.layers.authored && s.index) {
       ctx.beginPath()
       for (const canal of s.index.canals) path({ type: 'LineString', coordinates: canal.coords })
-      ctx.strokeStyle = COLORS.canal; ctx.lineWidth = 1.2; ctx.stroke()
+      ctx.strokeStyle = THEME.line.river.stroke; ctx.lineWidth = THEME.line.river.width; ctx.stroke()
     }
 
     const visible = (e: IndexEntry) => e.point && ((e.layer === 'authored' && s.layers.authored) || (e.layer === 'science' && s.layers.iau))
@@ -266,9 +263,9 @@ export default function MapPage({ focus }: { focus: string | null }) {
       if (e.layer === 'authored') {
         const r = on ? 5.5 : 4
         ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2)
-        if (e.basis === 'stated') { ctx.fillStyle = COLORS.city; ctx.fill() }
-        else { ctx.fillStyle = 'rgba(20,10,8,0.6)'; ctx.fill(); if (e.basis === 'assumed') ctx.setLineDash([2, 2]); ctx.strokeStyle = COLORS.city; ctx.lineWidth = 1.6; ctx.stroke(); ctx.setLineDash([]) }
-        if (on) { ctx.beginPath(); ctx.arc(x, y, r + 3, 0, Math.PI * 2); ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.2; ctx.stroke() }
+        if (e.basis === 'stated') { ctx.fillStyle = THEME.point.fill; ctx.fill() }
+        else { ctx.fillStyle = 'rgba(20,10,8,0.6)'; ctx.fill(); if (e.basis === 'assumed') ctx.setLineDash([2, 2]); ctx.strokeStyle = THEME.point.fill; ctx.lineWidth = 1.6; ctx.stroke(); ctx.setLineDash([]) }
+        if (on) { ctx.beginPath(); ctx.arc(x, y, r + 3, 0, Math.PI * 2); ctx.strokeStyle = THEME.point.selected; ctx.lineWidth = 1.2; ctx.stroke() }
         points.push({ id: e.id, x, y, radius: r })
       } else {
         const r = on ? 4 : 2.5
@@ -287,7 +284,7 @@ export default function MapPage({ focus }: { focus: string | null }) {
     const requests: LabelRequest<MapLabel>[] = labels.map(placeRequest)
     if (s.layers.authored && s.layers.regions && s.regions) {
       const anchors = realmAnchors(s.regions)
-      ctx.font = REALM_FONT
+      ctx.font = THEME.label.region.font
       // A realm named like a place already labelled (Helium the nation, Helium the city) is not named twice.
       const named = new Set(labels.map(l => l.text))
       for (const region of s.regions.regions) {
@@ -297,29 +294,29 @@ export default function MapPage({ focus }: { focus: string | null }) {
       }
     }
     if (s.layers.grid) {
-      ctx.font = GRID_FONT
+      ctx.font = THEME.graticule.label.font
       // Looking down on a pole (the stereographic and azimuthal views) the meridians are named round the rim of the drawn
       // disc, where each ends, and not beside the parallels' labels near the pole (orbcraft 0.26 `rim`); elsewhere a
       // line also gets a label where it ends at the limb or at the edge of a lobe.
       const polar = (s.projection === 'stereographic' || s.projection === 'azimuthal-equidistant') && Math.abs(frame.camera.latitude) > 60
       for (const r of graticuleLabelRequests(GRID, proj, { measure: text => [ctx.measureText(text).width + 4, 13], extent: [[0, 0], [width, height - 34]], kind: 'graticule', rim: polar ? { meridian: 'only' } : 'also' })) requests.push({ ...r, data: { grid: r.data! } })
     }
-    ctx.lineWidth = 3; ctx.strokeStyle = COLORS.halo; ctx.lineJoin = 'round'
+    ctx.lineWidth = THEME.label.place.haloWidth; ctx.strokeStyle = THEME.label.place.halo; ctx.lineJoin = 'round'
     for (const label of layoutLabels(requests, { width, height, padding: 2, gap: 4, keepOut: [[0, height - 34, 420, height]], order: LABEL_ORDER })) {
       const d = label.request.data!
       if ('place' in d) {
         const left = label.box[0], top = label.box[1]
         ctx.textAlign = 'start'; ctx.textBaseline = 'alphabetic'
-        ctx.font = d.place.kind === 'city' ? '600 12px system-ui, sans-serif' : 'italic 11.5px system-ui, sans-serif'
+        ctx.font = d.place.kind === 'city' ? THEME.label.place.font : COLORS.iauFont
         ctx.strokeText(d.place.text, left, top + 11)
-        ctx.fillStyle = d.place.kind === 'city' ? COLORS.label : COLORS.iau
+        ctx.fillStyle = d.place.kind === 'city' ? THEME.label.place.fill : COLORS.iau
         ctx.fillText(d.place.text, left, top + 11)
       } else {
         const text = 'realm' in d ? d.realm : d.grid.text
         ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
-        ctx.font = 'realm' in d ? REALM_FONT : GRID_FONT
+        ctx.font = 'realm' in d ? THEME.label.region.font : THEME.graticule.label.font
         ctx.strokeText(text, label.x, label.y)
-        ctx.fillStyle = 'realm' in d ? COLORS.realm : COLORS.gridLabel
+        ctx.fillStyle = 'realm' in d ? THEME.label.region.fill : THEME.graticule.label.fill
         ctx.fillText(text, label.x, label.y)
       }
     }
@@ -343,13 +340,13 @@ export default function MapPage({ focus }: { focus: string | null }) {
   const toggle = (key: keyof Layers) => setLayers(prev => ({ ...prev, [key]: !prev[key] }))
 
   return (
-    <main className="map-page">
-      <h1 className="sr-only">{t('赭色图集：伯勒斯火星小说的非官方地图', 'Ochre Atlas: an unofficial map of Burroughs’s Mars novels', l)}</h1>
+    <div className="map-page">
+      <h1 className="oc-sr-only">{t('赭色图集：伯勒斯火星小说的非官方地图', 'Ochre Atlas: an unofficial map of Burroughs’s Mars novels', l)}</h1>
       <div className="map-host" ref={host}>
         <canvas ref={canvas} className="map-canvas" aria-label={t('火星地图', 'Map of Mars', l)} />
       </div>
       {globe && relief && (
-        <Suspense fallback={<div className="globe globe-loading">{t('正在载入球体…', 'Loading the globe…', l)}</div>}>
+        <Suspense fallback={<StateMessage kind="loading" className="globe globe-loading">{t('正在载入球体…', 'Loading the globe…', l)}</StateMessage>}>
           <GlobeView relief={relief} index={index} showAuthored={layers.authored} showIau={layers.iau} selected={selected} camera={state.current.camera} lang={l}
             onPick={id => { setSelected(id); history.replaceState(null, '', id ? `/?focus=${encodeURIComponent(id)}` : '/') }}
             onCamera={camera => { state.current.camera = { ...state.current.camera, longitude: camera.longitude, latitude: camera.latitude } }}
@@ -357,29 +354,27 @@ export default function MapPage({ focus }: { focus: string | null }) {
         </Suspense>
       )}
       <div className="map-controls" role="group" aria-label={t('地图设置', 'Map settings', l)}>
-        <select value={projection} disabled={globe} onChange={e => void changeProjection(e.target.value as ProjectionId)} aria-label={t('投影', 'Projection', l)}>
-          {PROJECTIONS.map(p => <option key={p.id} value={p.id}>{t(p.name.zh ?? p.name.en, p.name.en, l)}</option>)}
-        </select>
+        {/* The globe has no projection: the fieldset disables the menu while it shows. */}
+        <fieldset className="projection" disabled={globe}>
+          <ProjectionSelect choices={PROJECTIONS} value={projection} grouped={false} language={l} onChange={choice => void changeProjection(choice.id)} labels={{ projection: t('投影', 'Projection', l) }} />
+        </fieldset>
         <label className="toggle globe-toggle"><input type="checkbox" checked={globe} disabled={!relief} onChange={() => setGlobe(g => !g)} />{t('立体球体（地形夸大）', '3D globe (relief exaggerated)', l)}</label>
-        <fieldset>
-          <legend>{t('科学数据', 'Scientific data', l)}</legend>
-          <Toggle on={layers.relief} set={() => toggle('relief')}>{t('MOLA 地形', 'MOLA relief', l)}</Toggle>
-          <Toggle on={layers.iau} set={() => toggle('iau')}>{t('IAU 地名', 'IAU names', l)}</Toggle>
-          <Toggle on={layers.grid} set={() => toggle('grid')}>{t('经纬网', 'Graticule', l)}</Toggle>
-        </fieldset>
-        <fieldset>
-          <legend>{t('小说设定（本站示意放置）', 'From the novels (placed by this site)', l)}</legend>
-          <Toggle on={layers.authored} set={() => toggle('authored')}>{t('城市与运河', 'Cities & canals', l)}</Toggle>
-          <Toggle on={layers.regions} set={() => toggle('regions')}>{t('国度范围', 'Realms', l)}</Toggle>
-          <Toggle on={layers.horz} set={() => toggle('horz')}>{t('霍尔兹经线', 'Meridians of Horz', l)}</Toggle>
-        </fieldset>
+        <LayerToggles title={t('科学数据', 'Scientific data', l)} values={layers} onChange={id => toggle(id as keyof Layers)} layers={[
+          { id: 'relief', label: t('MOLA 地形', 'MOLA relief', l) },
+          { id: 'iau', label: t('IAU 地名', 'IAU names', l) },
+          { id: 'grid', label: t('经纬网', 'Graticule', l) }]} />
+        <LayerToggles title={t('小说设定（本站示意放置）', 'From the novels (placed by this site)', l)} values={layers} onChange={id => toggle(id as keyof Layers)} layers={[
+          { id: 'authored', label: t('城市与运河', 'Cities & canals', l) },
+          { id: 'regions', label: t('国度范围', 'Realms', l) },
+          { id: 'horz', label: t('霍尔兹经线', 'Meridians of Horz', l) }]} />
         <Legend l={l} />
       </div>
+      {!globe && <ZoomControls controller={controller} position="bottom-right" labels={{ group: t('缩放', 'Zoom', l), in: t('放大', 'Zoom in', l), out: t('缩小', 'Zoom out', l) }} />}
       {sel && <Panel entry={sel} l={l} close={() => { setSelected(null); history.replaceState(null, '', '/') }} />}
       <div className="readout" aria-live="off">
         {error ? <span className="err">{error}</span> : readout ? <Readout at={readout} index={index} relief={relief} l={l} /> : <span>{t('拖动旋转，滚轮或双指缩放，点击地点查看条目', 'Drag to turn, scroll or pinch to zoom, click a place for its entry', l)}</span>}
       </div>
-    </main>
+    </div>
   )
 }
 
@@ -390,14 +385,10 @@ function toBitmap(reuse: HTMLCanvasElement | undefined, rgba: Uint8ClampedArray<
   return bitmap
 }
 
-function Toggle({ on, set, children }: { on: boolean; set: () => void; children: React.ReactNode }) {
-  return <label className="toggle"><input type="checkbox" checked={on} onChange={set} />{children}</label>
-}
-
 function Legend({ l }: { l: Lang }) {
   return (
     <div className="legend">
-      <PlacementLegend bases={PLACEMENT_BASES} language={l} registry={PLACEMENT_REGISTRY} glyphs={NO_GLYPHS} />
+      <PlacementLegend bases={PLACEMENT_BASES} language={l} registry={PLACEMENT_REGISTRY} glyphs={BASIS_GLYPHS} />
       <p><i className="cross" />{t('IAU 正式地名（真实）', 'IAU name (real Mars)', l)}</p>
     </div>
   )
@@ -418,14 +409,12 @@ function Readout({ at: [lon, lat], index, relief, l }: { at: [number, number]; i
 function Panel({ entry, l, close }: { entry: IndexEntry; l: Lang; close: () => void }) {
   const science = entry.layer === 'science'
   return (
-    <aside className="panel">
-      <button type="button" className="close" onClick={close} aria-label={t('关闭', 'Close', l)}>×</button>
-      <p className={`tag ${science ? 'sci' : 'ill'}`}>{science ? t('科学数据 · IAU 地名', 'Scientific · IAU name', l) : basisText(entry, l)}</p>
-      <h2>{tr(entry.name, l)}</h2>
-      {l === 'zh' && entry.name.zh && <p className="alt">{entry.name.en}</p>}
+    <MapCard className="panel" position="top-right" headingLevel={2} title={tr(entry.name, l)} onClose={close} closeLabel={t('关闭', 'Close', l)}>
+      <Badge className={`tag ${science ? 'sci' : 'ill'}`} tone={science ? undefined : 'illustrative'}>{science ? t('科学数据 · IAU 地名', 'Scientific · IAU name', l) : basisText(entry, l)}</Badge>
+      {l === 'zh' && entry.name.zh && <p className="alt" lang="en">{entry.name.en}</p>}
       <p>{tr(entry.summary, l)}</p>
       <p><A href={`/entries/${encodeURIComponent(entry.id)}`}>{t('阅读条目 →', 'Read the entry →', l)}</A></p>
-    </aside>
+    </MapCard>
   )
 }
 
@@ -440,4 +429,3 @@ export function basisText(entry: Pick<IndexEntry, 'basis'>, l: Lang) {
 
 // Used by the entry page's "show on map" link.
 export function mapHref(id: string) { return `/?focus=${encodeURIComponent(id)}` }
-export { navigate }

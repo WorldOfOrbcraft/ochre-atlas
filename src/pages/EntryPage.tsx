@@ -4,8 +4,9 @@ import { A } from '../shell'
 import { loadEntry } from '../content/data'
 import type { EntryFile, Fact } from '../content/types'
 import { BOOK_PG, bookTitle, typeLabel } from '../content/labels'
-import { NO_GLYPHS, PLACEMENT_REGISTRY } from '../content/placement'
+import { BASIS_GLYPHS, PLACEMENT_REGISTRY } from '../content/placement'
 import { PlacementBadge } from '@dajiaohuang/orbcraft/react/model'
+import { Badge, StateMessage } from '@dajiaohuang/orbcraft/react/ui'
 
 const natureLabel = (f: Fact, l: Lang) => f.nature === 'scientific' ? t('科学数据', 'Scientific', l) : f.nature === 'illustrative' ? t('示意', 'Illustrative', l) : t('原著陈述', 'Stated in the novel', l)
 
@@ -16,12 +17,12 @@ export default function EntryPage({ id }: { id: string }) {
   const meta = file?.meta
   const entry = file?.entry
   useEffect(() => { if (meta) document.title = `${tr(meta.name, l)} · ${t('赭色图集', 'Ochre Atlas', l)}` }, [meta, l])
-  if (file === undefined) return <main className="page"><p role="status">{t('载入中…', 'Loading…', l)}</p></main>
-  if (!meta || !entry) return <main className="page"><h1>{t('没有这个条目', 'No such entry', l)}</h1><p><A href="/entries">{t('全部条目', 'All entries', l)}</A></p></main>
+  if (file === undefined) return <div className="page"><StateMessage kind="loading" language={l} /></div>
+  if (!meta || !entry) return <div className="page"><h1>{t('没有这个条目', 'No such entry', l)}</h1><p><A href="/entries">{t('全部条目', 'All entries', l)}</A></p></div>
   const name = (rid: string) => file.names[rid]
   const p = entry?.placement
   return (
-    <main className="page entry">
+    <article className="page entry">
       <p className="crumbs"><A href="/entries">{t('条目', 'Entries', l)}</A> › <A href={`/entries?kind=${meta.type}`}>{typeLabel(meta.type, l)}</A></p>
       <h1>{tr(meta.name, l)}{l === 'zh' && meta.name.zh && <small lang="en">{meta.name.en}</small>}</h1>
       <p className="lede">{tr(meta.summary, l)}</p>
@@ -31,7 +32,7 @@ export default function EntryPage({ id }: { id: string }) {
         {p && (
           <section className="box ill">
             <h2>{t('位置（本站示意）', 'Position (illustrative)', l)}</h2>
-            <p><PlacementBadge basis={p.basis} language={l} registry={PLACEMENT_REGISTRY} glyphs={NO_GLYPHS} /></p>
+            <p><PlacementBadge basis={p.basis} language={l} registry={PLACEMENT_REGISTRY} glyphs={BASIS_GLYPHS} /></p>
             <dl>
               {p.barsoom && <><dt>{t('巴尔苏姆坐标', 'Barsoomian', l)}</dt><dd>{Math.abs(p.barsoom.lat)}°{p.barsoom.lat >= 0 ? 'N' : 'S'}, {Math.abs(p.barsoom.lonHorz)} {t('卡拉德', 'karads', l)} {p.barsoom.lonHorz >= 0 ? t('霍尔兹以东', 'east of Horz', l) : t('霍尔兹以西', 'west of Horz', l)}</dd></>}
               <dt>{t('真实火星（IAU）', 'Real Mars (IAU)', l)}</dt><dd>{Math.abs(p.iau[1])}°{p.iau[1] >= 0 ? 'N' : 'S'}, {Math.abs(p.iau[0])}°{p.iau[0] >= 0 ? 'E' : 'W'}</dd>
@@ -45,7 +46,7 @@ export default function EntryPage({ id }: { id: string }) {
             <ol>
               {entry.facts.map((f, k) => (
                 <li key={k} className={f.nature}>
-                  <span className="tag">{natureLabel(f, l)}</span> {tr(f.text, l)}
+                  <Badge className="tag" tone={f.nature === 'illustrative' ? 'illustrative' : undefined}>{natureLabel(f, l)}</Badge> {tr(f.text, l)}
                   {f.nature === 'editorial' && f.source in BOOK_PG && (
                     <cite> — <a href={`https://www.gutenberg.org/ebooks/${BOOK_PG[f.source]}`} rel="noopener">{bookTitle(f.source, l)}</a>{f.line ? t(`，古登堡纯文本第 ${f.line} 行`, `, Project Gutenberg text line ${f.line}`, l) : ''}{f.quote && <q lang="en">{f.quote}</q>}</cite>
                   )}
@@ -63,6 +64,6 @@ export default function EntryPage({ id }: { id: string }) {
         )}
         {meta.books.length > 0 && meta.type !== 'book' && <p className="books">{t('见于：', 'Appears in: ', l)}{meta.books.map((b, k) => <span key={b}>{k ? t('、', ', ', l) : ''}<A href={`/entries/${b}`}>{bookTitle(b, l)}</A></span>)}</p>}
       </>
-    </main>
+    </article>
   )
 }

@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { t, useLang } from '../i18n'
 import { BOOK_PG, BOOK_TITLES } from '../content/labels'
+import { Badge } from '@dajiaohuang/orbcraft/react/ui'
 
 const REPO = 'https://github.com/WorldOfOrbcraft/ochre-atlas'
 
@@ -9,14 +10,14 @@ export default function AboutPage() {
   useEffect(() => { document.title = `${t('来源与许可', 'Sources & licence', l)} · ${t('赭色图集', 'Ochre Atlas', l)}` }, [l])
   const zh = l === 'zh'
   return (
-    <main className="page about">
+    <div className="page about">
       <h1>{t('来源与许可', 'Sources & licence', l)}</h1>
       <section className="box">
         <h2>{t('三类内容，分开标注', 'Three kinds of content, kept apart', l)}</h2>
         <ul>
-          <li><span className="tag sci">{t('科学数据', 'Scientific', l)}</span> {zh ? '真实火星：MOLA 高程、IAU 正式地名、火星平均半径 3389.5 千米。坐标为 IAU 行星中心坐标，东经为正。' : 'The real Mars: MOLA elevation, IAU-approved names, mean radius 3,389.5 km. Coordinates are IAU planetocentric, east-positive.'}</li>
-          <li><span className="tag edi">{t('原著陈述', 'Stated in the novels', l)}</span> {zh ? '小说中写明的事实。每条都注明书名与古登堡纯文本行号，并附原文短引（引文已逐条与原文比对）。' : 'What the novels say. Each fact names its book and the line of the Project Gutenberg text, with a short quotation checked against that line.'}</li>
-          <li><span className="tag ill">{t('示意', 'Illustrative', l)}</span> {zh ? '本站的推定：把小说中的地点放到真实火星上的位置、国度轮廓、运河走向。这些不是原著内容，也不是科学数据。' : 'The site’s own reconstruction: where the novels’ places sit on the real Mars, realm outlines and canal courses. These are neither in the novels nor science.'}</li>
+          <li><Badge className="tag sci">{t('科学数据', 'Scientific', l)}</Badge> {zh ? '真实火星：MOLA 高程、IAU 正式地名、火星平均半径 3389.5 千米。坐标为 IAU 行星中心坐标，东经为正。' : 'The real Mars: MOLA elevation, IAU-approved names, mean radius 3,389.5 km. Coordinates are IAU planetocentric, east-positive.'}</li>
+          <li><Badge className="tag edi">{t('原著陈述', 'Stated in the novels', l)}</Badge> {zh ? '小说中写明的事实。每条都注明书名与古登堡纯文本行号，并附原文短引（引文已逐条与原文比对）。' : 'What the novels say. Each fact names its book and the line of the Project Gutenberg text, with a short quotation checked against that line.'}</li>
+          <li><Badge className="tag ill" tone="illustrative">{t('示意', 'Illustrative', l)}</Badge> {zh ? '本站的推定：把小说中的地点放到真实火星上的位置、国度轮廓、运河走向。这些不是原著内容，也不是科学数据。' : 'The site’s own reconstruction: where the novels’ places sit on the real Mars, realm outlines and canal courses. These are neither in the novels nor science.'}</li>
         </ul>
       </section>
 
@@ -66,6 +67,6 @@ export default function AboutPage() {
         <li>{t('地图引擎：', 'Map engine: ', l)}<a href="https://github.com/WorldOfOrbcraft/orbcraft">Orbcraft</a> 0.26.0 (MIT).</li>
         <li>{t('整个图集的数据包（orbcraft.content/v1）：', 'The whole atlas as a data pack (orbcraft.content/v1): ', l)}<a href="/data/ochre-atlas.pack.json">ochre-atlas.pack.json</a></li>
       </ul>
-    </main>
+    </div>
   )
 }
