@@ -1,5 +1,5 @@
 {
- "note": "Positions of the novels' places in the Barsoomian frame: latitude (the novels' equator and poles are the real ones) and karads east of the meridian of Horz. 'fixed' are stated (or the centre of a stated area); 'constraints' are what the texts say of distances and bearings, each with book and line of the Project Gutenberg text. scripts/place.ts finds positions that break them least, reports what is left over, and fits the meridian of Horz to MOLA by 'terrain'. Distances in degrees of arc: 100 haads = 1 karad = 1°; Earth miles × 1.609344 / 59.157 km.",
+ "note": "Positions of the novels' places in the Barsoomian frame: latitude (the novels' equator and poles are the real ones) and karads east of the meridian of Horz. 'fixed' are stated (or the centre of a stated area); 'constraints' are what the texts say of distances and bearings, each with book and line of the Project Gutenberg text. scripts/place.ts finds positions that break them least, reports what is left over, and fits the meridian of Horz to MOLA by 'terrain'. Distances in degrees of arc: 100 haads = 1 karad = 1°; Earth miles × 1.609344 / 59.157 km. 'start' is the first guess of the fit (karads east of Horz, latitude): the statements leave several positions about equally good (Kadabra, at the pole, may stand at any longitude), and these are the ones this atlas has published since 2026-12-11, so a rebuild moves a place only where the fit improves it.",
  "fixed": {
   "gathol": {
    "lat": 5,
@@ -60,6 +60,104 @@
    "lat": 20,
    "sigma": 40
   }
+ },
+ "start": {
+  "amhor": [
+   146.58,
+   19.94
+  ],
+  "bantoom": [
+   -30.42,
+   -4.59
+  ],
+  "duhor": [
+   -178.4,
+   64.12
+  ],
+  "hastor": [
+   111.11,
+   -39.71
+  ],
+  "helium": [
+   129.43,
+   -26.75
+  ],
+  "horz": [
+   -0.01,
+   -19.99
+  ],
+  "jahar": [
+   -28.3,
+   -48.89
+  ],
+  "kadabra": [
+   92.61,
+   86.01
+  ],
+  "kaol": [
+   -60.56,
+   0.01
+  ],
+  "korad": [
+   149.23,
+   -35.38
+  ],
+  "lesser-helium": [
+   129.54,
+   -28.75
+  ],
+  "lothar": [
+   33.15,
+   -44.36
+  ],
+  "manator": [
+   -36,
+   4.05
+  ],
+  "phor-tak": [
+   -68.55,
+   -54.99
+  ],
+  "phundahl": [
+   -115.16,
+   50.42
+  ],
+  "ptarth": [
+   -154.81,
+   35.2
+  ],
+  "thark": [
+   145.47,
+   -38.01
+  ],
+  "tjanath": [
+   -94.36,
+   -62.23
+  ],
+  "toonol": [
+   -54.73,
+   28.7
+  ],
+  "torquas": [
+   41.11,
+   -40.55
+  ],
+  "u-gor": [
+   -16.46,
+   -57.52
+  ],
+  "warhoon": [
+   154.44,
+   -31.25
+  ],
+  "xanator": [
+   14.73,
+   -48.52
+  ],
+  "zodanga": [
+   148.41,
+   -6.42
+  ]
  },
  "constraints": [
   {
