@@ -3,12 +3,12 @@ import { createScanSearch } from '@dajiaohuang/orbcraft/content'
 import { facetCounts, facetFilter, searchFacetsOfItems, type FacetSelection } from '@dajiaohuang/orbcraft/content/search-facets'
 import { FacetFilter } from '@dajiaohuang/orbcraft/react/content'
 import { t, tr, useLang } from '../i18n'
-import { navigate } from '../nav'
-import { A } from '../shell'
+import { navigate } from '@dajiaohuang/orbcraft/react/shell'
 import { loadIndex } from '../content/data'
 import type { AtlasIndex } from '../content/types'
 import { typeLabel } from '../content/labels'
 import { PLACEMENT_REGISTRY } from '../content/placement'
+import { EntryCard } from '@dajiaohuang/orbcraft/react/shell'
 
 // The filters over the site's own index (orbcraft 0.26 `searchFacetsOfItems`, `facetFilter`, `FacetFilter`): how a novel's place
 // was put on real Mars (`placement`: stated / derived / assumed, in the words of the map legend) and which layer an entry is
@@ -43,19 +43,19 @@ export default function SearchPage({ query }: { query: string }) {
   // The counts beside the choices follow the query's hits (all entries while the box is empty).
   const counts = useMemo(() => facets ? facetCounts(facets, q.trim() ? search?.search(q.trim(), { limit: Infinity }).map(h => h.ref) : undefined) : undefined, [facets, search, q])
   return (
-    <main className="page search">
+    <div className="page search">
       <h1>{t('搜索', 'Search', l)}</h1>
       <input type="search" value={q} autoFocus placeholder={t('地名、人物、生物……（中英文皆可）', 'Places, people, creatures… (English or Chinese)', l)}
-        onChange={e => { setQ(e.target.value); navigate(`/search?q=${encodeURIComponent(e.target.value)}`, true) }} aria-label={t('搜索', 'Search', l)} />
+        onChange={e => { setQ(e.target.value); navigate(`/search?q=${encodeURIComponent(e.target.value)}`, { replace: true }) }} aria-label={t('搜索', 'Search', l)} />
       {facets && <FacetFilter className="basis-filter" facets={facets} selection={selection} onChange={setSelection} language={l} registry={PLACEMENT_REGISTRY} counts={counts}
         headings={{ placement: t('小说地点的定位依据', 'Places from the novels, placed by', l), layer: t('图层', 'Layer', l) }}
         labels={{ layer: (value, language) => LAYER_WORDS[value]?.[language] }} />}
       {(q.trim() || picked) && <p className="lede">{t(`${hits.length} 条结果`, `${hits.length} results`, l)}</p>}
       <ul className="cards">
         {hits.map(h => { const e = byId.get(h.ref)!; return (
-          <li key={h.ref}><A href={`/entries/${encodeURIComponent(h.ref)}`}><b>{tr(e.name, l)}</b><i>{typeLabel(e.type, l)}</i><span>{tr(e.summary, l)}</span></A></li>
+          <EntryCard key={h.ref} as="li" headingLevel={2} href={`/entries/${encodeURIComponent(h.ref)}`} title={tr(e.name, l)} eyebrow={typeLabel(e.type, l)} summary={tr(e.summary, l)} />
         ) })}
       </ul>
-    </main>
+    </div>
   )
 }

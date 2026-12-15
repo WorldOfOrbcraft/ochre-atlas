@@ -47,7 +47,7 @@ export default defineSite({
             expect(await colours(page) > 100, `projection ${id} looks blank`)
           }
           await page.click('.lang')
-          expect((await page.textContent('.bar nav'))?.includes('地图'), 'language did not switch to Chinese')
+          expect((await page.textContent('.oc-shell-nav'))?.includes('地图'), 'language did not switch to Chinese')
         },
       },
       {
@@ -55,7 +55,7 @@ export default defineSite({
         // entry with its evidence.
         path: '/?focus=helium&lang=en', name: 'focus-helium', selector: '.panel h2', text: 'Helium', mark: 'map-drawn', viewports: ['desktop'],
         act: async page => {
-          await page.click('.panel .close')
+          await page.click('.panel .oc-map-card-close')
           const box = await page.locator('canvas').boundingBox()
           await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2)
           await page.waitForSelector('.panel h2', { timeout: 5000 })
