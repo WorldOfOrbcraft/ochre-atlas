@@ -12,5 +12,3 @@ export const PLACEMENT_REGISTRY: Pick<ContentRegistry, 'placementBases'> = { pla
 export const PLACEMENT_BASES = BASES.map(b => b.id)
 /** No glyph: the legend draws the map's own marks (filled, ringed, dashed ring) with CSS. */
 export const NO_GLYPHS: Record<string, string> = { stated: '', derived: '', assumed: '' }
-/** The bases with their words, in rank order (the search page's filter). */
-export const PLACEMENT_BASIS_LIST: readonly PlacementBasisDefinition[] = BASES
