@@ -20,6 +20,16 @@ export default function AboutPage() {
         </ul>
       </section>
 
+      <figure className="share">
+        <video controls loop muted playsInline preload="none" poster="/share/mars-share.png" width={480} height={480} aria-label={t('火星转台视频', 'Turntable of the real Mars', l)}>
+          <source src="/share/mars-turntable.webm" type="video/webm" />
+          <source src="/share/mars-turntable.mp4" type="video/mp4" />
+        </video>
+        <figcaption>{zh
+          ? '真实火星一周：由 MOLA 高程网格渲染（科学数据，只有行星本身，没有小说的地点、国度和运河）。起伏垂直夸大 8 倍，颜色按海拔取自地图同一色带；球体边缘的蓝色光晕是渲染器的边缘光，不表示火星大气。'
+          : 'The real Mars turning once, rendered from the MOLA elevation grid (scientific data: the planet only, none of the novels’ places, realms or canals). Relief is exaggerated 8 times vertically and coloured by elevation with the map’s own ramp; the blue glow at the limb is the renderer’s rim light, not a claim about the Martian atmosphere.'} <a href="/share/manifest.json">manifest</a></figcaption>
+      </figure>
+
       <h2>{t('小说如何放到真实火星上', 'How the novels are placed on the real Mars', l)}</h2>
       {zh ? <>
         <p>小说以「卡拉德」（1 卡拉德 = 1 度 = 100 哈德）计量，经度从古城霍尔兹的经线起算，赤道与两极就是真实的赤道与两极。原著直接给出的坐标只有少数几处：杜萨尔（北纬 15°、霍尔兹以东 20 卡拉德）、阿安索尔（南纬 50°、霍尔兹以东 40 卡拉德）、加索尔国境（赤道至北纬 10°、霍尔兹以西 10–20 卡拉德）、南极的多尔谷。</p>
@@ -53,7 +63,7 @@ export default function AboutPage() {
         <li>{t('地形：', 'Topography: ', l)}<a href="https://pds-geosciences.wustl.edu/missions/mgs/megdr.html">MGS MOLA MEGDR</a> (Smith et al., NASA PDS, MEGT90N000CB, 4 px/°){t('。本站显示副本为 0.5° 网格、20 米步长；原始数据未改动。', '. The site shows a 0.5° grid rounded to 20 m; the source is unchanged.', l)}</li>
         <li>{t('地名：', 'Names: ', l)}<a href="https://planetarynames.wr.usgs.gov/">Gazetteer of Planetary Nomenclature</a> (IAU WGPSN / USGS){t('，选取 118 个大型地物及以人名命名的撞击坑（包括伯勒斯撞击坑）。中文译名为本站意译。', '; 118 large features and craters named for people (Burroughs crater among them). Chinese renderings are the site’s.', l)}</li>
         <li>{t('半径：', 'Radius: ', l)}Archinal et al. 2018, IAU WGCCRE 2015 {t('报告，火星平均半径 3389.50 千米。', 'report: Mars mean radius 3,389.50 km.', l)}</li>
-        <li>{t('地图引擎：', 'Map engine: ', l)}<a href="https://github.com/WorldOfOrbcraft/orbcraft">Orbcraft</a> 0.15.9 (MIT).</li>
+        <li>{t('地图引擎：', 'Map engine: ', l)}<a href="https://github.com/WorldOfOrbcraft/orbcraft">Orbcraft</a> 0.26.0 (MIT).</li>
         <li>{t('整个图集的数据包（orbcraft.content/v1）：', 'The whole atlas as a data pack (orbcraft.content/v1): ', l)}<a href="/data/ochre-atlas.pack.json">ochre-atlas.pack.json</a></li>
       </ul>
     </main>
