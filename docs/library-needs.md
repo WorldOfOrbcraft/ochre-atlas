@@ -93,3 +93,24 @@ needs `.local/sources` and `content/placed.json` must stay byte-identical. Still
 Deferred from the 0.24 plan: a Three globe of Mars with MOLA displacement (large: a new lazy view, three.js in a
 chunk), share images and a turntable from `./production` with a `scientific` MOLA source (no page uses share images
 yet), a placement facet on the search page, stereographic and interrupted Mollweide in the menu.
+
+## After the 0.25.0 upgrade (2026-12-15)
+
+Met and adopted:
+
+- **Time-sliced palette render** (the open need above): `renderElevationPaletteSliced` with the site's brightness as the
+  request's `shade` function replaces `paintReliefSliced`'s own loop; the coarse picture is `renderElevationPalette`
+  with the raster cache. Colours are identical; the full picture now counts limb pixels by the library's visitor (the
+  coarse picture's rule): 853 of 540,000 px differ on the orthographic globe at 900 × 600.
+- **Projection menu**: `./projections/catalog` choices (`orthographicChoice` … `interruptedMollweideChoice`) replace the
+  site's list, lazy table and registration set; stereographic (opens on a pole) and interrupted Mollweide are new.
+- **Budgets**: `firstScreen.budget` is gone from site.config.mjs (sizes printed only); no budget need remains.
+
+Site work done: a placement-basis filter on the search page (the site's flat index, not a content pack, so it filters
+`IndexEntry.basis` with the registry's words rather than through `placementFacet`).
+
+Still open: 4 (a check for regions painted as their complement; the 0.25 lobe fix covers drawing under lobed maps,
+not an audit), 6 (meridian labels at the rim of polar azimuthal views). Deferred again: a Three globe of Mars with
+MOLA displacement and share images or a turntable from `./production` (both large; the plan ranks them after the
+items above), `scripts/place.ts` on `locateOnSphere` (needs `.local/sources` to rebuild and a byte-identical
+`content/placed.json`).
