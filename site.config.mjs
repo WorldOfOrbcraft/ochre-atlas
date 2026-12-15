@@ -69,12 +69,15 @@ export default defineSite({
       { path: '/search?q=thoat&lang=en', name: 'search-en', selector: '.cards li', text: 'Thoat' },
       { path: `/search?q=${encodeURIComponent('赫利厄姆')}&lang=zh`, name: 'search-zh', selector: '.cards li', text: '赫利厄姆' },
       {
-        // The placement filter lists the places whose coordinates the novels state, with an empty query.
-        path: '/search?lang=en', name: 'search-basis', selector: '.basis-filter button', viewports: ['desktop'],
+        // The placement filter lists the places whose coordinates the novels state, with an empty query; adding the scientific layer leaves none.
+        path: '/search?lang=en', name: 'search-basis', selector: '.basis-filter fieldset[data-facet="placement"]', viewports: ['desktop'],
         act: async page => {
-          await page.click('.basis-filter button[data-basis="stated"]')
+          await page.locator('.basis-filter fieldset[data-facet="placement"] label').first().locator('input').check()
           await page.waitForSelector('.cards li', { timeout: 5000 })
-          expect(await page.locator('.cards li').count() > 0, 'the stated-coordinates filter lists nothing')
+          const stated = await page.locator('.cards li').count()
+          expect(stated > 0, 'the stated-coordinates filter lists nothing')
+          await page.locator('.basis-filter fieldset[data-facet="layer"] label').filter({ hasText: 'Scientific' }).locator('input').check()
+          expect(await page.locator('.cards li').count() === 0, 'a place of the novels is listed as scientific')
         },
       },
       // The about page names its sources; every page carries the disclaimer.
