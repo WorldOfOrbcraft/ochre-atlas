@@ -66,6 +66,26 @@ export default defineSite({
           expect(await page.locator('.facts li').count() > 2, 'entry lists too few facts')
         },
       },
+      {
+        // The 3D globe (a lazy chunk with three) draws the MOLA relief and the places, turns under a drag and changes
+        // its exaggeration; unchecked, the flat map comes back.
+        path: '/?lang=en', name: 'globe-3d', mark: 'map-drawn', viewports: ['desktop'],
+        act: async page => {
+          await page.locator('.globe-toggle input').check()
+          await page.waitForSelector('.globe-gl[data-ready="true"]', { timeout: 20000 })
+          expect(Number(await page.getAttribute('.globe-gl', 'data-places')) > 5, 'the globe shows too few places')
+          const box = await page.locator('.globe-host').boundingBox()
+          await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2)
+          await page.mouse.down()
+          await page.mouse.move(box.x + box.width / 2 - 150, box.y + box.height / 2, { steps: 8 })
+          await page.mouse.up()
+          await page.selectOption('.globe-exaggeration select', '16')
+          await page.waitForSelector('.globe-gl[data-exaggeration="16"]', { timeout: 5000 })
+          await page.locator('.globe-toggle input').uncheck()
+          expect(await page.locator('.globe').count() === 0, 'the globe did not close')
+          expect(await colours(page) > 100, 'the flat map did not come back')
+        },
+      },
       { path: '/search?q=thoat&lang=en', name: 'search-en', selector: '.cards li', text: 'Thoat' },
       { path: `/search?q=${encodeURIComponent('赫利厄姆')}&lang=zh`, name: 'search-zh', selector: '.cards li', text: '赫利厄姆' },
       {

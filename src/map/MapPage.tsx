@@ -2,7 +2,7 @@
 // places them (illustrative), each layer labelled and switchable. Coordinates are IAU planetocentric, east-positive
 // longitude; the readout also gives Barsoomian coordinates (karads east of the meridian of Horz) for the site's
 // choice of that meridian.
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import { fitZoom, matchZoom, normalizeCamera, visiblePointProjector, invertPoint, type Camera, type ProjectionId } from '@dajiaohuang/orbcraft'
 import { azimuthalEquidistantChoice, equalEarthChoice, equirectangularChoice, interruptedMollweideChoice, mollweideChoice, orthographicChoice, stereographicChoice, type ProjectionChoice } from '@dajiaohuang/orbcraft/projections/catalog'
 import { mapPath, prepareMapCanvas } from '@dajiaohuang/orbcraft/view'
@@ -23,6 +23,8 @@ import { loadRegions } from './regions'
 import { PlacementLegend } from '@dajiaohuang/orbcraft/react/model'
 import { NO_GLYPHS, PLACEMENT_BASES, PLACEMENT_REGISTRY } from '../content/placement'
 
+// The globe (three and the library's PlanetObject) is its own chunk, fetched when the reader asks for it.
+const GlobeView = lazy(() => import('./GlobeView'))
 type Layers = { relief: boolean; iau: boolean; authored: boolean; regions: boolean; horz: boolean; grid: boolean }
 // The menu from the library's catalogue (orbcraft 0.25 `./projections/catalog`): names in both languages, and each
 // projection beyond the core five loads its own chunk on first choice. Stereographic opens on a pole (conformal, for
@@ -88,6 +90,7 @@ export default function MapPage({ focus }: { focus: string | null }) {
   const [selected, setSelected] = useState<string | null>(focus)
   const [readout, setReadout] = useState<[number, number] | null>(null)
   const [error, setError] = useState<string | null>(null)
+  const [globe, setGlobe] = useState(false)
 
   const state = useRef({ camera: { longitude: -60, latitude: 10, zoom: 0.6 } as Camera, projection, layers, index, relief, regions, selected, lang: l, hovered: null as string | null })
   Object.assign(state.current, { projection, layers, index, relief, regions, selected, lang: l })
@@ -158,6 +161,10 @@ export default function MapPage({ focus }: { focus: string | null }) {
   }, [])
 
   useEffect(() => { view.current?.invalidate() }, [projection, layers, index, relief, regions, selected, l])
+  // Back from the globe, the flat map looks where the globe turned to.
+  useEffect(() => {
+    if (!globe) view.current?.controller.jumpTo(normalizeCamera(state.current.camera, state.current.projection, LIMITS))
+  }, [globe])
 
   // Places first (within 14 CSS px of their dot), then the realm under the pixel.
   function pick(pixel: [number, number]): string | null {
@@ -341,10 +348,19 @@ export default function MapPage({ focus }: { focus: string | null }) {
       <div className="map-host" ref={host}>
         <canvas ref={canvas} className="map-canvas" aria-label={t('火星地图', 'Map of Mars', l)} />
       </div>
+      {globe && relief && (
+        <Suspense fallback={<div className="globe globe-loading">{t('正在载入球体…', 'Loading the globe…', l)}</div>}>
+          <GlobeView relief={relief} index={index} showAuthored={layers.authored} showIau={layers.iau} selected={selected} camera={state.current.camera} lang={l}
+            onPick={id => { setSelected(id); history.replaceState(null, '', id ? `/?focus=${encodeURIComponent(id)}` : '/') }}
+            onCamera={camera => { state.current.camera = { ...state.current.camera, longitude: camera.longitude, latitude: camera.latitude } }}
+            onUnavailable={message => { setError(`${t('此设备无法显示球体：', 'This device cannot show the globe: ', l)}${message}`); setGlobe(false) }} />
+        </Suspense>
+      )}
       <div className="map-controls" role="group" aria-label={t('地图设置', 'Map settings', l)}>
-        <select value={projection} onChange={e => void changeProjection(e.target.value as ProjectionId)} aria-label={t('投影', 'Projection', l)}>
+        <select value={projection} disabled={globe} onChange={e => void changeProjection(e.target.value as ProjectionId)} aria-label={t('投影', 'Projection', l)}>
           {PROJECTIONS.map(p => <option key={p.id} value={p.id}>{t(p.name.zh ?? p.name.en, p.name.en, l)}</option>)}
         </select>
+        <label className="toggle globe-toggle"><input type="checkbox" checked={globe} disabled={!relief} onChange={() => setGlobe(g => !g)} />{t('立体球体（地形夸大）', '3D globe (relief exaggerated)', l)}</label>
         <fieldset>
           <legend>{t('科学数据', 'Scientific data', l)}</legend>
           <Toggle on={layers.relief} set={() => toggle('relief')}>{t('MOLA 地形', 'MOLA relief', l)}</Toggle>
