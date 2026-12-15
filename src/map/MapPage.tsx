@@ -291,7 +291,11 @@ export default function MapPage({ focus }: { focus: string | null }) {
     }
     if (s.layers.grid) {
       ctx.font = GRID_FONT
-      for (const r of graticuleLabelRequests(GRID, proj, { measure: text => [ctx.measureText(text).width + 4, 13], extent: [[0, 0], [width, height - 34]], kind: 'graticule' })) requests.push({ ...r, data: { grid: r.data! } })
+      // Looking down on a pole (the stereographic and azimuthal views) the meridians are named round the rim of the drawn
+      // disc, where each ends, and not beside the parallels' labels near the pole (orbcraft 0.26 `rim`); elsewhere a
+      // line also gets a label where it ends at the limb or at the edge of a lobe.
+      const polar = (s.projection === 'stereographic' || s.projection === 'azimuthal-equidistant') && Math.abs(frame.camera.latitude) > 60
+      for (const r of graticuleLabelRequests(GRID, proj, { measure: text => [ctx.measureText(text).width + 4, 13], extent: [[0, 0], [width, height - 34]], kind: 'graticule', rim: polar ? { meridian: 'only' } : 'also' })) requests.push({ ...r, data: { grid: r.data! } })
     }
     ctx.lineWidth = 3; ctx.strokeStyle = COLORS.halo; ctx.lineJoin = 'round'
     for (const label of layoutLabels(requests, { width, height, padding: 2, gap: 4, keepOut: [[0, height - 34, 420, height]], order: LABEL_ORDER })) {
