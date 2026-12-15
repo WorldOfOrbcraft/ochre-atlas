@@ -3,7 +3,8 @@
 // longitude; the readout also gives Barsoomian coordinates (karads east of the meridian of Horz) for the site's
 // choice of that meridian.
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { azimuthalEquidistantLabel, equalEarthLabel, equirectangularLabel, fitZoom, matchZoom, mollweideLabel, normalizeCamera, orthographicLabel, registerProjection, visiblePointProjector, invertPoint, type Camera, type ProjectionId, type ProjectionLabel } from '@dajiaohuang/orbcraft'
+import { fitZoom, matchZoom, normalizeCamera, visiblePointProjector, invertPoint, type Camera, type ProjectionId } from '@dajiaohuang/orbcraft'
+import { azimuthalEquidistantChoice, equalEarthChoice, equirectangularChoice, interruptedMollweideChoice, mollweideChoice, orthographicChoice, stereographicChoice, type ProjectionChoice } from '@dajiaohuang/orbcraft/projections/catalog'
 import { mapPath, prepareMapCanvas } from '@dajiaohuang/orbcraft/view'
 import { defaultGestures, doubleTapZoom, mapCameras, mountCameraView, tapPick, type CameraViewFrame } from '@dajiaohuang/orbcraft/view/interact'
 import { drawRegions } from '@dajiaohuang/orbcraft/overlays'
@@ -23,18 +24,11 @@ import { PlacementLegend } from '@dajiaohuang/orbcraft/react/model'
 import { NO_GLYPHS, PLACEMENT_BASES, PLACEMENT_REGISTRY } from '../content/placement'
 
 type Layers = { relief: boolean; iau: boolean; authored: boolean; regions: boolean; horz: boolean; grid: boolean }
-const PROJECTIONS: { id: ProjectionId; name: ProjectionLabel }[] = [
-  { id: 'orthographic', name: orthographicLabel },
-  { id: 'equirectangular', name: equirectangularLabel },
-  { id: 'equal-earth', name: equalEarthLabel },
-  { id: 'mollweide', name: mollweideLabel },
-  { id: 'azimuthal-equidistant', name: azimuthalEquidistantLabel },
-]
-const LAZY: Partial<Record<ProjectionId, () => Promise<{ definition: Parameters<typeof registerProjection>[0] }>>> = {
-  mollweide: () => import('@dajiaohuang/orbcraft/projections/mollweide'),
-  'azimuthal-equidistant': () => import('@dajiaohuang/orbcraft/projections/azimuthal-equidistant'),
-}
-const registered = new Set<ProjectionId>(['orthographic', 'equirectangular', 'equal-earth'])
+// The menu from the library's catalogue (orbcraft 0.25 `./projections/catalog`): names in both languages, and each
+// projection beyond the core five loads its own chunk on first choice. Stereographic opens on a pole (conformal, for
+// the polar caps); interrupted Mollweide unrolls the whole planet in lobes, the realms cut at its seams by drawRegions.
+const PROJECTIONS: readonly ProjectionChoice[] = [orthographicChoice, equirectangularChoice, equalEarthChoice, mollweideChoice,
+  azimuthalEquidistantChoice, stereographicChoice, interruptedMollweideChoice]
 const LIMITS = { min: -1, max: 6 }
 
 const wrap = (lon: number) => ((((lon + 180) % 360) + 360) % 360) - 180
@@ -323,11 +317,11 @@ export default function MapPage({ focus }: { focus: string | null }) {
   }
 
   async function changeProjection(next: ProjectionId) {
-    const lazy = LAZY[next]
-    if (lazy && !registered.has(next)) { registerProjection((await lazy()).definition); registered.add(next) }
+    await PROJECTIONS.find(choice => choice.id === next)?.load()
     const c = state.current.camera
     let camera: Camera = { ...c, zoom: matchZoom(projection, next, c) }
     if (next === 'azimuthal-equidistant') camera = { longitude: c.longitude, latitude: c.latitude >= 0 ? 90 : -90, zoom: 0.2 }
+    if (next === 'stereographic') camera = { longitude: c.longitude, latitude: c.latitude >= 0 ? 90 : -90, zoom: Math.max(c.zoom, 0.4) }
     state.current.camera = normalizeCamera(camera, next, LIMITS)
     state.current.projection = next
     view.current?.controller.setModel(mapCameras(next), state.current.camera, LIMITS)

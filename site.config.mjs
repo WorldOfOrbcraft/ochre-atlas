@@ -41,7 +41,7 @@ export default defineSite({
         // Every projection paints; the language switch works.
         path: '/?lang=en', name: 'projections', mark: 'map-drawn', viewports: ['desktop'],
         act: async page => {
-          for (const id of ['equirectangular', 'mollweide', 'azimuthal-equidistant', 'equal-earth']) {
+          for (const id of ['equirectangular', 'mollweide', 'azimuthal-equidistant', 'equal-earth', 'stereographic', 'interrupted-mollweide']) {
             await page.selectOption('.map-controls select', id)
             await page.waitForTimeout(1000)
             expect(await colours(page) > 100, `projection ${id} looks blank`)
