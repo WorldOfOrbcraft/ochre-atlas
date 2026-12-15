@@ -3,11 +3,11 @@
 // Colours follow elevation; a hillshade from the same grid (sun from the north-west, 45° up) darkens slopes.
 import type { GeoProjection } from 'd3-geo'
 import type { ProjectionId, Viewport } from '@dajiaohuang/orbcraft'
-import { RasterProjectionCache, sampleElevation } from '@dajiaohuang/orbcraft/terrain'
+import { RasterProjectionCache, packElevationPalette, registerElevationPalette, sampleElevation, writeShadedElevationColor } from '@dajiaohuang/orbcraft/terrain'
 import molaUrl from './data/mola-0p5.bin?url'
 import { WorkerRpc } from '@dajiaohuang/orbcraft/render/worker'
-import { fetchRelief, reliefFrom, type Relief, type ReliefArrays } from './relief-decode'
-export type { Relief } from './relief-decode'
+import { reliefFrom, type Relief, type ReliefArrays } from './relief-grid'
+export type { Relief } from './relief-grid'
 
 let pending: Promise<Relief> | null = null
 
@@ -22,7 +22,7 @@ export function loadRelief(): Promise<Relief> {
       const { values, shade } = await rpc.call({ url })
       return reliefFrom(values, shade)
     } catch {
-      return fetchRelief(url)
+      return (await import('./relief-decode')).fetchRelief(url)
     } finally {
       rpc.fail(null)
     }
@@ -30,25 +30,17 @@ export function loadRelief(): Promise<Relief> {
   return pending
 }
 
-/** Elevation stops in metres and colours: deep basins dark rust, plains ochre, highlands pale, volcano summits white. */
-export const MARS_PALETTE: readonly (readonly [number, readonly [number, number, number]])[] = [
+/** Elevation stops in metres and colours: deep basins dark rust, plains ochre, highlands pale, volcano summits white.
+ * Registered as `ochre-mars` so that any library terrain view (palette renders, Three terrain) can use the same ramp. */
+export const MARS_PALETTE = registerElevationPalette('ochre-mars', [
   [-8000, [62, 24, 16]], [-4000, [112, 44, 24]], [-2000, [156, 70, 36]], [0, [190, 104, 54]], [2000, [210, 134, 76]],
   [4000, [222, 158, 98]], [8000, [232, 186, 134]], [14000, [242, 212, 176]], [21000, [252, 238, 222]],
-]
+])
+const STOPS = packElevationPalette(MARS_PALETTE)
 
+/** The ramp colour of `elevation` brightened or darkened by the hillshade (the site's own 0.35 + 0.9 · shade). */
 function colourAt(elevation: number, out: Uint8ClampedArray, offset: number, light: number) {
-  const p = MARS_PALETTE
-  let r = p[p.length - 1]![1][0], g = p[p.length - 1]![1][1], b = p[p.length - 1]![1][2]
-  if (elevation <= p[0]![0]) [r, g, b] = p[0]![1]
-  else for (let i = 1; i < p.length; i++) {
-    const [e1, c1] = p[i]!, [e0, c0] = p[i - 1]!
-    if (elevation > e1) continue
-    const t = (elevation - e0) / (e1 - e0)
-    r = c0[0] + t * (c1[0] - c0[0]); g = c0[1] + t * (c1[1] - c0[1]); b = c0[2] + t * (c1[2] - c0[2])
-    break
-  }
-  const f = 0.35 + 0.9 * light
-  out[offset] = r * f; out[offset + 1] = g * f; out[offset + 2] = b * f; out[offset + 3] = 255
+  writeShadedElevationColor(STOPS, elevation, 0.35 + 0.9 * light, out, offset)
 }
 
 const cache = new RasterProjectionCache(8 * 1024 * 1024)

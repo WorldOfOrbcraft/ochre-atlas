@@ -4,6 +4,8 @@ import { A } from '../shell'
 import { loadEntry } from '../content/data'
 import type { EntryFile, Fact } from '../content/types'
 import { BOOK_PG, bookTitle, typeLabel } from '../content/labels'
+import { NO_GLYPHS, PLACEMENT_REGISTRY } from '../content/placement'
+import { PlacementBadge } from '@dajiaohuang/orbcraft/react/model'
 
 const natureLabel = (f: Fact, l: Lang) => f.nature === 'scientific' ? t('科学数据', 'Scientific', l) : f.nature === 'illustrative' ? t('示意', 'Illustrative', l) : t('原著陈述', 'Stated in the novel', l)
 
@@ -29,6 +31,7 @@ export default function EntryPage({ id }: { id: string }) {
         {p && (
           <section className="box ill">
             <h2>{t('位置（本站示意）', 'Position (illustrative)', l)}</h2>
+            <p><PlacementBadge basis={p.basis} language={l} registry={PLACEMENT_REGISTRY} glyphs={NO_GLYPHS} /></p>
             <dl>
               {p.barsoom && <><dt>{t('巴尔苏姆坐标', 'Barsoomian', l)}</dt><dd>{Math.abs(p.barsoom.lat)}°{p.barsoom.lat >= 0 ? 'N' : 'S'}, {Math.abs(p.barsoom.lonHorz)} {t('卡拉德', 'karads', l)} {p.barsoom.lonHorz >= 0 ? t('霍尔兹以东', 'east of Horz', l) : t('霍尔兹以西', 'west of Horz', l)}</dd></>}
               <dt>{t('真实火星（IAU）', 'Real Mars (IAU)', l)}</dt><dd>{Math.abs(p.iau[1])}°{p.iau[1] >= 0 ? 'N' : 'S'}, {Math.abs(p.iau[0])}°{p.iau[0] >= 0 ? 'E' : 'W'}</dd>

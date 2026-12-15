@@ -29,11 +29,12 @@ a { color: var(--link); }
 .map-controls legend { color: var(--muted); font-size: 12px; padding: 0; margin-bottom: 2px; }
 .toggle { display: flex; gap: 6px; align-items: center; cursor: pointer; line-height: 1.7; }
 .legend { list-style: none; margin: 8px 0 0; padding: 8px 0 0; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); }
-.legend li { display: flex; align-items: center; gap: 7px; line-height: 1.8; }
-.dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
-.dot.stated { background: var(--accent); }
-.dot.derived { border: 1.6px solid var(--accent); }
-.dot.assumed { border: 1.6px dashed var(--accent); }
+.legend li, .legend p { display: flex; align-items: center; gap: 7px; line-height: 1.8; margin: 0; }
+.oc-placement { display: inline-flex; align-items: center; gap: 7px; }
+.oc-placement::before { content: ''; width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; box-sizing: border-box; }
+.oc-placement[data-basis=stated]::before { background: var(--accent); }
+.oc-placement[data-basis=derived]::before { border: 1.6px solid var(--accent); }
+.oc-placement[data-basis=assumed]::before { border: 1.6px dashed var(--accent); }
 .cross { width: 9px; height: 9px; flex: none; background: linear-gradient(var(--sci), var(--sci)) center / 100% 1.5px no-repeat, linear-gradient(var(--sci), var(--sci)) center / 1.5px 100% no-repeat; }
 .panel { position: absolute; top: 10px; right: 10px; width: min(340px, calc(100% - 20px)); background: rgba(36, 22, 18, 0.95); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; font-size: 14px; }
 .panel h2 { margin: 2px 0; font-size: 20px; }

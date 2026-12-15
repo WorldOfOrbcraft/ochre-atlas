@@ -3,7 +3,7 @@
 // longitude; the readout also gives Barsoomian coordinates (karads east of the meridian of Horz) for the site's
 // choice of that meridian.
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { fitZoom, matchZoom, normalizeCamera, registerProjection, visiblePointProjector, invertPoint, type Camera, type ProjectionId } from '@dajiaohuang/orbcraft'
+import { azimuthalEquidistantLabel, equalEarthLabel, equirectangularLabel, fitZoom, matchZoom, mollweideLabel, normalizeCamera, orthographicLabel, registerProjection, visiblePointProjector, invertPoint, type Camera, type ProjectionId, type ProjectionLabel } from '@dajiaohuang/orbcraft'
 import { mapPath, prepareMapCanvas } from '@dajiaohuang/orbcraft/view'
 import { defaultGestures, doubleTapZoom, mapCameras, mountCameraView, tapPick, type CameraViewFrame } from '@dajiaohuang/orbcraft/view/interact'
 import { drawRegions } from '@dajiaohuang/orbcraft/overlays'
@@ -19,14 +19,16 @@ import { loadIndex } from '../content/data'
 import type { AtlasIndex, IndexEntry } from '../content/types'
 import { elevationAt, loadRelief, paintRelief, paintReliefSliced, type Relief } from './terrain'
 import { loadRegions } from './regions'
+import { PlacementLegend } from '@dajiaohuang/orbcraft/react/model'
+import { NO_GLYPHS, PLACEMENT_BASES, PLACEMENT_REGISTRY } from '../content/placement'
 
 type Layers = { relief: boolean; iau: boolean; authored: boolean; regions: boolean; horz: boolean; grid: boolean }
-const PROJECTIONS: { id: ProjectionId; zh: string; en: string }[] = [
-  { id: 'orthographic', zh: '球面', en: 'Globe' },
-  { id: 'equirectangular', zh: '等距圆柱', en: 'Plate carrée' },
-  { id: 'equal-earth', zh: '等面积', en: 'Equal Earth' },
-  { id: 'mollweide', zh: '摩尔维德', en: 'Mollweide' },
-  { id: 'azimuthal-equidistant', zh: '极方位', en: 'Polar' },
+const PROJECTIONS: { id: ProjectionId; name: ProjectionLabel }[] = [
+  { id: 'orthographic', name: orthographicLabel },
+  { id: 'equirectangular', name: equirectangularLabel },
+  { id: 'equal-earth', name: equalEarthLabel },
+  { id: 'mollweide', name: mollweideLabel },
+  { id: 'azimuthal-equidistant', name: azimuthalEquidistantLabel },
 ]
 const LAZY: Partial<Record<ProjectionId, () => Promise<{ definition: Parameters<typeof registerProjection>[0] }>>> = {
   mollweide: () => import('@dajiaohuang/orbcraft/projections/mollweide'),
@@ -343,7 +345,7 @@ export default function MapPage({ focus }: { focus: string | null }) {
       </div>
       <div className="map-controls" role="group" aria-label={t('地图设置', 'Map settings', l)}>
         <select value={projection} onChange={e => void changeProjection(e.target.value as ProjectionId)} aria-label={t('投影', 'Projection', l)}>
-          {PROJECTIONS.map(p => <option key={p.id} value={p.id}>{t(p.zh, p.en, l)}</option>)}
+          {PROJECTIONS.map(p => <option key={p.id} value={p.id}>{t(p.name.zh ?? p.name.en, p.name.en, l)}</option>)}
         </select>
         <fieldset>
           <legend>{t('科学数据', 'Scientific data', l)}</legend>
@@ -380,12 +382,10 @@ function Toggle({ on, set, children }: { on: boolean; set: () => void; children:
 
 function Legend({ l }: { l: Lang }) {
   return (
-    <ul className="legend">
-      <li><i className="dot stated" />{t('原著给出坐标', 'Coordinates stated in the novels', l)}</li>
-      <li><i className="dot derived" />{t('由原著距离方位推得', 'Derived from distances and bearings', l)}</li>
-      <li><i className="dot assumed" />{t('本站假定位置', 'Position assumed by this site', l)}</li>
-      <li><i className="cross" />{t('IAU 正式地名（真实）', 'IAU name (real Mars)', l)}</li>
-    </ul>
+    <div className="legend">
+      <PlacementLegend bases={PLACEMENT_BASES} language={l} registry={PLACEMENT_REGISTRY} glyphs={NO_GLYPHS} />
+      <p><i className="cross" />{t('IAU 正式地名（真实）', 'IAU name (real Mars)', l)}</p>
+    </div>
   )
 }
 
