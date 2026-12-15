@@ -1,6 +1,6 @@
 // Places the novels' places on Mars (illustrative): bun scripts/place.ts
 // 1. In the Barsoomian frame (latitude; karads east of the meridian of Horz), finds the positions that break the
-//    distances and bearings of content/placement.json least (weighted least squares over the sphere, many starts),
+//    distances and bearings of content/placement.json least (orbcraft's `locateOnSphere`: weighted least squares on the sphere, Huber beyond 4 sd, from the published positions),
 //    with stated positions held fixed. What is left over is written out per constraint, so a reader sees where the
 //    novels disagree with one another.
 // 2. Fits the one number that ties that frame to the real planet, the IAU longitude of the meridian of Horz, to the
@@ -9,12 +9,14 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
 import { DEG, RAD, centralAngle, initialBearing, wrapLongitude } from '@dajiaohuang/orbcraft'
+import { locateOnSphere, type LocateConstraint } from '@dajiaohuang/orbcraft/geodesy/locate'
 
 type P = { lat: number; lon: number }
 interface Constraint { a: string; latMin?: number; latMax?: number; b?: string; deg?: number; bearing?: number; lonDiff?: number; lonHorz?: number; equalTo?: [string, string]; sd: number; ref: string; weak?: boolean; kind?: string }
 const spec = JSON.parse(readFileSync('content/placement.json', 'utf8')) as {
   fixed: Record<string, { lat: number; lonHorz: number; basis: string; ref: string; why?: string; aux?: boolean }>
   priors: Record<string, { lat: number; sigma: number; why?: string }>
+  start: Record<string, [number, number]>
   constraints: Constraint[]
   terrain: { place: string; want: 'high' | 'low'; ref: string; why: string }[]
 }
@@ -23,10 +25,6 @@ const arc = (p: P, q: P) => centralAngle([p.lon, p.lat], [q.lon, q.lat]) * DEG
 const bearing = (p: P, q: P) => initialBearing([p.lon, p.lat], [q.lon, q.lat])
 const angle = (a: number, b: number) => Math.abs(wrapLongitude(a - b))
 
-const names = new Set<string>()
-for (const c of spec.constraints) { names.add(c.a); if (c.b) names.add(c.b) }
-for (const k of Object.keys(spec.priors)) names.add(k)
-const free = [...names].filter(n => !spec.fixed[n]).sort()
 
 function residuals(pos: Record<string, P>) {
   return spec.constraints.map(c => {
@@ -43,39 +41,39 @@ function residuals(pos: Record<string, P>) {
     return { c, value, target, miss, z: miss / c.sd }
   })
 }
-function cost(pos: Record<string, P>) {
-  let s = 0
-  for (const r of residuals(pos)) s += (r.c.weak ? 0.5 : 1) * Math.min(r.z * r.z, 16 + Math.abs(r.z)) // robust beyond 4 sd
-  for (const [k, p] of Object.entries(spec.priors)) s += ((pos[k]!.lat - p.lat) / p.sigma) ** 2
-  return s
+// The fit is orbcraft's `locateOnSphere` (Levenberg–Marquardt on the sphere, guided and seeded starts, Huber beyond 4 sd):
+// the Barsoomian frame is a sphere of Mars' radius, so a distance in degrees of arc is that many degrees of the radius.
+const RADIUS_M = 3_389_500, M_PER_DEGREE = RADIUS_M * RAD
+function constraintsOf(): LocateConstraint[] {
+  const out: LocateConstraint[] = spec.constraints.map(c => {
+    const base = { id: c.ref, weight: c.weak ? 0.5 : 1 }
+    if (c.latMin !== undefined) return { ...base, kind: 'latitude', at: c.a, min: c.latMin, max: c.latMax, sd: c.sd }
+    if (c.lonHorz !== undefined) return { ...base, kind: 'longitude', at: c.a, min: c.lonHorz, max: c.lonHorz, sd: c.sd }
+    if (c.equalTo) return { ...base, kind: 'same-distance', from: c.a, to: c.b!, as: c.equalTo, sd: c.sd * M_PER_DEGREE }
+    if (c.deg !== undefined) return { ...base, kind: 'distance', from: c.a, to: c.b!, metres: c.deg * M_PER_DEGREE, sd: c.sd * M_PER_DEGREE }
+    if (c.bearing !== undefined) return { ...base, kind: 'bearing', from: c.a, to: c.b!, degrees: c.bearing, sd: c.sd }
+    return { ...base, kind: 'longitude-difference', from: c.a, to: c.b!, degrees: c.lonDiff!, sd: c.sd }
+  })
+  for (const [k, p] of Object.entries(spec.priors)) out.push({ kind: 'latitude', at: k, min: p.lat, max: p.lat, sd: p.sigma, id: `prior ${k}` })
+  // A place that only a latitude prior touches (Kadabra) has no statement about its longitude: left alone the fit drifts
+  // along that flat direction. It is held at its start by a loose position prior (500 km, 8° of arc), which says nothing
+  // the novels do not: the longitude stays where this atlas put it and the place stays `assumed`.
+  const stated = new Set(spec.constraints.flatMap(c => [c.a, c.b, ...(c.equalTo ?? [])]))
+  for (const k of Object.keys(spec.priors)) if (!stated.has(k) && !spec.fixed[k]) out.push({ kind: 'position', at: k, position: spec.start[k]!, sd: 500_000, id: `start ${k}` })
+  return out
 }
-
-for (const [k, p] of Object.entries(spec.priors)) void k, void p
-let seed = 20261211
-const rand = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 2 ** 32)
 const fixedPos: Record<string, P> = Object.fromEntries(Object.entries(spec.fixed).map(([k, f]) => [k, { lat: f.lat, lon: f.lonHorz }]))
 
 function solve(): Record<string, P> {
-  let best: Record<string, P> | null = null, bestCost = Infinity
-  for (let start = 0; start < 40; start++) {
-    const pos: Record<string, P> = { ...fixedPos }
-    for (const n of free) pos[n] = { lat: Math.asin(rand() * 2 - 1) / RAD, lon: rand() * 360 - 180 }
-    let step = 20, c = cost(pos)
-    while (step > 0.01) {
-      let improved = false
-      for (const n of free) for (const [dl, dn] of [[1, 0], [-1, 0], [0, 1], [0, -1], [0.7, 0.7], [-0.7, -0.7], [0.7, -0.7], [-0.7, 0.7]] as const) {
-        const p = pos[n]!
-        const next = { lat: Math.max(-90, Math.min(90, p.lat + dl * step)), lon: wrapLongitude(p.lon + dn * step / Math.max(Math.cos(p.lat * RAD), 0.2)) }
-        pos[n] = next
-        const nc = cost(pos)
-        if (nc < c - 1e-9) { c = nc; improved = true } else pos[n] = p
-      }
-      if (!improved) step /= 2
-    }
-    if (c < bestCost) { bestCost = c; best = Object.fromEntries(Object.entries(pos).map(([k, v]) => [k, { ...v }])) }
-  }
-  console.log(`placement: ${free.length} free places, cost ${bestCost.toFixed(2)}`)
-  return best!
+  const fit = locateOnSphere(constraintsOf(), {
+    radius: RADIUS_M, robust: 4, seed: 20261211,
+    // The statements leave several positions about equally good (Kadabra at the pole may stand at any longitude): the fit
+    // starts from the positions published since 2026-12-11 and keeps them, moving a place only where the fit improves it.
+    initial: spec.start, starts: 0, sequentialStarts: 0, maxIterations: 2000,
+    fixed: Object.fromEntries(Object.entries(spec.fixed).map(([k, f]) => [k, [f.lonHorz, f.lat] as [number, number]])),
+  })
+  console.log(`placement: ${fit.free.length} free places, cost ${fit.cost.toFixed(2)}, rms ${fit.rms.toFixed(2)} sd, ${fit.starts} starts${fit.converged ? '' : ', NOT converged'}`)
+  return { ...fixedPos, ...Object.fromEntries(Object.entries(fit.positions).map(([k, [lon, lat]]) => [k, { lat, lon }])) }
 }
 
 const pos = solve()
