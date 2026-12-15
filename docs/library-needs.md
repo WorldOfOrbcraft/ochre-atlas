@@ -65,3 +65,31 @@ The relief worker speaks `WorkerRpc`/`serveWorkerRpc`; the scripts take `wrapLon
 `centralAngle` and `initialBearing` from the main entry (`content/placed.json` is byte-identical). Still open: 4–6
 above, plus a hillshade over a whole `ElevationGridView` with a planet radius, azimuth/altitude and exaggeration
 (`relief-decode.ts` keeps its own; `hillshadeShade` works per sample), so the MOLA shade grid could come from the library.
+
+## After the 0.24.0 upgrade (2026-12-15)
+
+Met and adopted:
+
+- **Whole-grid hillshade** (the 0.23 note above): `hillshadeGrid(grid, {radiusM: 3_389_500, style: {light:
+  hillshadeLight(315, 45), clamp: [0, Infinity]}, exaggeration: 12, minCosLatitude: 0.05})` of `./terrain` replaces
+  `relief-decode.ts`'s `hillshade()` and `CELL_M`. Every row but the two pole rows is identical to the site's loop
+  (max difference 0); the pole rows differ by at most 0.02 in shade because the library takes the one-sided difference
+  over one cell where the site divided it by two.
+- **Palette registry**: the MOLA ramp is registered as `ochre-mars` (`registerElevationPalette`) and painted with
+  `packElevationPalette` + `writeShadedElevationColor`; the site keeps its `0.35 + 0.9 · shade` brightness. Pixels are
+  byte-identical to the old `colourAt` over the whole elevation and shade range.
+- **Placement legend and badge**: `PlacementLegend` (map) and `PlacementBadge` (entry page) of `./react/model` with a
+  page-side registry of the three bases (`src/content/placement.ts`); the map's own marks stay, drawn by CSS on
+  `data-basis`.
+- **Projection names**: `orthographicLabel`, `equirectangularLabel`, `equalEarthLabel`, `mollweideLabel`,
+  `azimuthalEquidistantLabel` in place of the site's table (the menu now reads the library's names, e.g. 正射 /
+  Orthographic instead of 球面 / Globe).
+
+Status of the earlier needs: 5 (joint placement of many points) is met by `locateOnSphere` per the 0.24 geo notes
+(any number of free points, robust weights, fixed points); `scripts/place.ts` is kept this round because a rebuild
+needs `.local/sources` and `content/placed.json` must stay byte-identical. Still open: 4 (complement-painted regions),
+6 (meridian labels at the rim), the time-sliced `renderElevationPalette` (`paintReliefSliced`).
+
+Deferred from the 0.24 plan: a Three globe of Mars with MOLA displacement (large: a new lazy view, three.js in a
+chunk), share images and a turntable from `./production` with a `scientific` MOLA source (no page uses share images
+yet), a placement facet on the search page, stereographic and interrupted Mollweide in the menu.
