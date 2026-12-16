@@ -70,19 +70,22 @@ for (let r = 0; r < count; r++) {
   records.push(record)
 }
 // Large features of the kinds a reader looks for on a whole-planet map, and craters named for people this atlas is about.
-const kinds: Record<string, string> = { MO: 'mons', PL: 'planitia', PM: 'planum', VA: 'vallis', TA: 'terra', CH: 'chasma', PE: 'patera', VS: 'vastitas', AA: 'crater', TH: 'tholus', LA: 'labyrinthus', FO: 'fossa', CM: 'chaos', SC: 'scopulus', DO: 'dorsum', MN: 'mensa' }
+const kinds: Record<string, string> = { MO: 'mons', PL: 'planitia', PM: 'planum', VA: 'vallis', TA: 'terra', CM: 'chasma', PE: 'patera', VS: 'vastitas', AA: 'crater', TH: 'tholus', LA: 'labyrinthus', FO: 'fossa', CH: 'chaos', SC: 'scopulus', DO: 'dorsum', MN: 'mensa' }
 const people = new Set(['Burroughs', 'Lowell', 'Schiaparelli', 'Wells', 'Antoniadi', 'Flammarion', 'Gale', 'Jezero', 'Huygens'])
-const minSize: Record<string, number> = { mons: 350, planitia: 700, planum: 700, vallis: 700, terra: 1000, chasma: 500, patera: 250, vastitas: 0, crater: 400, tholus: 150, labyrinthus: 600, fossa: 1500, chaos: 800 }
+const minSize: Record<string, number> = { mons: 350, planitia: 700, planum: 700, vallis: 700, terra: 1000, chasma: 800, patera: 250, vastitas: 0, crater: 400, tholus: 150, labyrinthus: 600, fossa: 1500, chaos: 500 }
+// Gazetteer feature IDs in the Valles Marineris region, selected for the local view.
+const regionalIds = new Set([1712, 2096, 3812, 3484, 476, 1013, 1809, 2402, 4184, 2874, 4476, 4478])
+const regional = (link: string) => regionalIds.has(Number(link.split('/').at(-1)))
 const features = records
   .filter(r => r.approval === 'Adopted by IAU' && kinds[r.code])
   .map(r => ({ r, kind: kinds[r.code]!, diameter: Number(r.diameter) }))
-  .filter(({ r, kind, diameter }) => people.has(r.name) || (minSize[kind] !== undefined && diameter >= minSize[kind]!))
+  .filter(({ r, kind, diameter }) => people.has(r.name) || regional(r.link) || (minSize[kind] !== undefined && diameter >= minSize[kind]!))
   .map(({ r, kind, diameter }) => {
     let lon = Number(r.center_lon)
     if (lon > 180) lon -= 360
     return {
       id: 'iau-' + r.clean_name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''),
-      name: r.name, kind, lon: Math.round(lon * 1000) / 1000, lat: Math.round(Number(r.center_lat) * 1000) / 1000,
+      name: r.name, kind, ...(regional(r.link) ? { regional: true } : {}), lon: Math.round(lon * 1000) / 1000, lat: Math.round(Number(r.center_lat) * 1000) / 1000,
       diameterKm: Math.round(diameter), origin: r.origin, approved: r.approvaldt.slice(0, 4), link: r.link,
     }
   })

@@ -423,7 +423,7 @@
   {
    "id": "iau-capri-chasma",
    "name": "Capri Chasma",
-   "kind": "chaos",
+   "kind": "chasma",
    "lon": -42.066,
    "lat": -8.274,
    "diameterKm": 1472,
@@ -467,7 +467,7 @@
   {
    "id": "iau-eos-chasma",
    "name": "Eos Chasma",
-   "kind": "chaos",
+   "kind": "chasma",
    "lon": -39.174,
    "lat": -12.147,
    "diameterKm": 1306,
@@ -643,7 +643,7 @@
   {
    "id": "iau-coprates-chasma",
    "name": "Coprates Chasma",
-   "kind": "chaos",
+   "kind": "chasma",
    "lon": -60.738,
    "lat": -13.365,
    "diameterKm": 958,
@@ -753,7 +753,7 @@
   {
    "id": "iau-ius-chasma",
    "name": "Ius Chasma",
-   "kind": "chaos",
+   "kind": "chasma",
    "lon": -84.389,
    "lat": -7.289,
    "diameterKm": 840,
@@ -786,7 +786,7 @@
   {
    "id": "iau-candor-chasma",
    "name": "Candor Chasma",
-   "kind": "chaos",
+   "kind": "chasma",
    "lon": -70.779,
    "lat": -6.533,
    "diameterKm": 811,
@@ -808,7 +808,7 @@
   {
    "id": "iau-tithonium-chasma",
    "name": "Tithonium Chasma",
-   "kind": "chaos",
+   "kind": "chasma",
    "lon": -84.289,
    "lat": -4.605,
    "diameterKm": 803,
@@ -885,7 +885,7 @@
   {
    "id": "iau-aurorae-chaos",
    "name": "Aurorae Chaos",
-   "kind": "chasma",
+   "kind": "chaos",
    "lon": -34.815,
    "lat": -8.469,
    "diameterKm": 714,
@@ -929,13 +929,37 @@
   {
    "id": "iau-chryse-chaos",
    "name": "Chryse Chaos",
-   "kind": "chasma",
+   "kind": "chaos",
    "lon": -37.19,
    "lat": 9.865,
    "diameterKm": 659,
    "origin": "Classical albedo feature name.",
    "approved": "2008",
    "link": "http://planetarynames.wr.usgs.gov/Feature/14386"
+  },
+  {
+   "id": "iau-ophir-planum",
+   "name": "Ophir Planum",
+   "kind": "planum",
+   "regional": true,
+   "lon": -57.82,
+   "lat": -8.455,
+   "diameterKm": 642,
+   "origin": "Classical albedo feature name.",
+   "approved": "1973",
+   "link": "http://planetarynames.wr.usgs.gov/Feature/4478"
+  },
+  {
+   "id": "iau-nectaris-fossae",
+   "name": "Nectaris Fossae",
+   "kind": "fossa",
+   "regional": true,
+   "lon": -57.157,
+   "lat": -23.085,
+   "diameterKm": 623,
+   "origin": "Classical albedo feature name.",
+   "approved": "1985",
+   "link": "http://planetarynames.wr.usgs.gov/Feature/4184"
   },
   {
    "id": "iau-olympus-mons",
@@ -951,13 +975,49 @@
   {
    "id": "iau-hellas-chaos",
    "name": "Hellas Chaos",
-   "kind": "chasma",
+   "kind": "chaos",
    "lon": 64.408,
    "lat": -47.121,
    "diameterKm": 591,
    "origin": "Named for albedo feature Hellas.",
    "approved": "1994",
    "link": "http://planetarynames.wr.usgs.gov/Feature/2430"
+  },
+  {
+   "id": "iau-ganges-chasma",
+   "name": "Ganges Chasma",
+   "kind": "chasma",
+   "regional": true,
+   "lon": -47.885,
+   "lat": -7.955,
+   "diameterKm": 574,
+   "origin": "Classical albedo feature name.",
+   "approved": "1973",
+   "link": "http://planetarynames.wr.usgs.gov/Feature/2096"
+  },
+  {
+   "id": "iau-melas-chasma",
+   "name": "Melas Chasma",
+   "kind": "chasma",
+   "regional": true,
+   "lon": -72.539,
+   "lat": -10.518,
+   "diameterKm": 564,
+   "origin": "Classical albedo feature name.",
+   "approved": "1973",
+   "link": "http://planetarynames.wr.usgs.gov/Feature/3812"
+  },
+  {
+   "id": "iau-aurorae-planum",
+   "name": "Aurorae Planum",
+   "kind": "planum",
+   "regional": true,
+   "lon": -48.622,
+   "lat": -10.413,
+   "diameterKm": 564,
+   "origin": "Classical albedo feature name.",
+   "approved": "1973",
+   "link": "http://planetarynames.wr.usgs.gov/Feature/476"
   },
   {
    "id": "iau-alba-mons",
@@ -969,6 +1029,18 @@
    "origin": "Classical albedo feature name.",
    "approved": "2007",
    "link": "http://planetarynames.wr.usgs.gov/Feature/14306"
+  },
+  {
+   "id": "iau-louros-valles",
+   "name": "Louros Valles",
+   "kind": "vallis",
+   "regional": true,
+   "lon": -81.775,
+   "lat": -8.41,
+   "diameterKm": 516,
+   "origin": "Modern river in Greece.",
+   "approved": "1982",
+   "link": "http://planetarynames.wr.usgs.gov/Feature/3484"
   },
   {
    "id": "iau-phison-patera",
@@ -991,6 +1063,18 @@
    "origin": "Classical albedo feature name.",
    "approved": "2006",
    "link": "http://planetarynames.wr.usgs.gov/Feature/6598"
+  },
+  {
+   "id": "iau-eos-chaos",
+   "name": "Eos Chaos",
+   "kind": "chaos",
+   "regional": true,
+   "lon": -46.522,
+   "lat": -16.818,
+   "diameterKm": 498,
+   "origin": "Greek name of Aurora; albedo feature.",
+   "approved": "1982",
+   "link": "http://planetarynames.wr.usgs.gov/Feature/1809"
   },
   {
    "id": "iau-arsia-mons",
@@ -1125,6 +1209,18 @@
    "link": "http://planetarynames.wr.usgs.gov/Feature/1714"
   },
   {
+   "id": "iau-echus-chasma",
+   "name": "Echus Chasma",
+   "kind": "chasma",
+   "regional": true,
+   "lon": -79.962,
+   "lat": 2.472,
+   "diameterKm": 391,
+   "origin": "Classical albedo feature name.",
+   "approved": "1976",
+   "link": "http://planetarynames.wr.usgs.gov/Feature/1712"
+  },
+  {
    "id": "iau-orcus-patera",
    "name": "Orcus Patera",
    "kind": "patera",
@@ -1178,6 +1274,54 @@
    "origin": "Classical martian albedo feature, Coprates",
    "approved": "2015",
    "link": "http://planetarynames.wr.usgs.gov/Feature/15326"
+  },
+  {
+   "id": "iau-hebes-chasma",
+   "name": "Hebes Chasma",
+   "kind": "chasma",
+   "regional": true,
+   "lon": -76.059,
+   "lat": -1.074,
+   "diameterKm": 317,
+   "origin": "Classical albedo feature name.",
+   "approved": "1973",
+   "link": "http://planetarynames.wr.usgs.gov/Feature/2402"
+  },
+  {
+   "id": "iau-ophir-chasma",
+   "name": "Ophir Chasma",
+   "kind": "chasma",
+   "regional": true,
+   "lon": -72.352,
+   "lat": -4.003,
+   "diameterKm": 315,
+   "origin": "Classical albedo feature name.",
+   "approved": "1973",
+   "link": "http://planetarynames.wr.usgs.gov/Feature/4476"
+  },
+  {
+   "id": "iau-juventae-chasma",
+   "name": "Juventae Chasma",
+   "kind": "chasma",
+   "regional": true,
+   "lon": -61.387,
+   "lat": -3.366,
+   "diameterKm": 305,
+   "origin": "Classical albedo feature name.",
+   "approved": "1973",
+   "link": "http://planetarynames.wr.usgs.gov/Feature/2874"
+  },
+  {
+   "id": "iau-capri-mensa",
+   "name": "Capri Mensa",
+   "kind": "mensa",
+   "regional": true,
+   "lon": -47.188,
+   "lat": -13.73,
+   "diameterKm": 282,
+   "origin": "Classical albedo feature name.",
+   "approved": "2003",
+   "link": "http://planetarynames.wr.usgs.gov/Feature/1013"
   },
   {
    "id": "iau-cimmeria-tholi",

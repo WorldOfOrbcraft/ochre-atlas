@@ -77,3 +77,18 @@ midpoint displacement (`refineRegionLayer`), with stated and polar edges locked.
   than drawn.
 - `/content`: a small spherical least-squares placer for "places from distances and bearings", with residuals per
   statement. Other fiction-over-real-planet atlases would use it.
+
+### Valles Marineris regional names
+
+Twelve additional Gazetteer centres cover the canyon system and its surroundings. The IAU
+entries link to their individual USGS records. The map and globe show these points when
+zoomed in by one level from the fitted view. A directly selected point also appears.
+Distances in the Gazetteer are in kilometres. MOLA elevations are in metres above the
+areoid. The Gazetteer coordinates are planetocentric; the atlas wraps east-positive
+longitudes to ?180?. The position is a named centre. Barsoom placements and boundaries
+keep their own layer and provenance.
+
+The 2D map also draws six USGS Gazetteer MDIM 2.1 naming extents for Capri, Eos,
+Coprates, Ius, Candor, and Tithonium Chasmata. Each extent retains its Gazetteer
+feature URL and appears at regional zoom or when selected. These extents
+describe where the names apply. Physical canyon rims require separate surveys.

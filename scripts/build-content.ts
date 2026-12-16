@@ -58,7 +58,7 @@ for (const file of readdirSync('content/entries').filter(f => f.endsWith('.json'
 const placed = read<Placed>('content/placed.json')
 const realms = read<{ realms: Realm[]; canals: { id: string; from: string; to: string; ref: string; assumed?: boolean }[] }>('content/realms.json')
 const books = read<Book[]>('content/books.json')
-const iau = read<{ features: { id: string; name: string; kind: string; lon: number; lat: number; diameterKm: number; origin: string; approved: string; link: string }[] }>('src/content/iau-features.json')
+const iau = read<{ features: { id: string; name: string; kind: string; lon: number; lat: number; diameterKm: number; regional?: boolean; origin: string; approved: string; link: string }[] }>('src/content/iau-features.json')
 const iauZh = existsSync('content/iau-zh.json') ? read<Record<string, string>>('content/iau-zh.json') : {}
 const H = placed.horzLon
 const toIau = (lat: number, lonHorz: number): [number, number] => [Math.round(wrapLongitude(lonHorz + H) * 1e4) / 1e4, Math.round(lat * 1e4) / 1e4]
@@ -193,7 +193,7 @@ for (const e of entities) {
 for (const id of Object.keys(placed.places)) if (!delivered[id] && !missing.includes(id)) missing.push(id)
 
 // Scientific entries: IAU-approved names, templated from the gazetteer (nothing written by hand but the zh name).
-const KIND_ZH: Record<string, string> = { mons: '山', planitia: '平原', planum: '高原', vallis: '峡谷', terra: '高地', chasma: '深谷', patera: '火山口', vastitas: '荒原', crater: '撞击坑', tholus: '丘', fossa: '沟槽', chaos: '混杂地形' }
+const KIND_ZH: Record<string, string> = { mons: '山', planitia: '平原', planum: '高原', vallis: '峡谷', terra: '高地', chasma: '深谷', patera: '火山口', vastitas: '荒原', crater: '撞击坑', tholus: '丘', fossa: '沟槽', mensa: '桌山', chaos: '混杂地形' }
 for (const f of iau.features) {
   const zh = iauZh[f.id]
   const name = { en: f.name, zh: zh ? `${zh}` : undefined }
@@ -203,7 +203,7 @@ for (const f of iau.features) {
   const id = f.id
   const claimId = `claim-${id}`
   claims.push({ id: claimId, subject: `ochre:feature:${id}`, statement: summary, nature: 'scientific', confidence: 'high', links: [{ sourceId: 'iau-gazetteer', relation: 'supports', quote: f.origin }] })
-  index.push({ id, type: 'feature', name, summary, layer: 'science', point: [f.lon, f.lat], books: [], rank: f.diameterKm > 1500 ? 2 : f.kind === 'crater' && f.diameterKm < 300 ? 4 : 3 })
+  index.push({ id, type: 'feature', name, summary, layer: 'science', point: [f.lon, f.lat], books: [], rank: f.regional ? 5 : f.diameterKm > 1500 ? 2 : f.kind === 'crater' && f.diameterKm < 300 ? 4 : 3 })
   delivered[id] = {
     id, body: { en: `Name origin (IAU): ${f.origin}`, zh: `命名来源（IAU 原文）：${f.origin}` },
     facts: [{ text: summary, nature: 'scientific', source: 'iau-gazetteer' }],

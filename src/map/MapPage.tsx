@@ -2,6 +2,7 @@
 // places them (illustrative), each layer labelled and switchable. Coordinates are IAU planetocentric, east-positive
 // longitude; the readout also gives Barsoomian coordinates (karads east of the meridian of Horz) for the site's
 // choice of that meridian.
+import marsExtents from './data/mars-mdim21.json'
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import { fitZoom, matchZoom, normalizeCamera, visiblePointProjector, invertPoint, type Camera, type ProjectionId } from '@dajiaohuang/orbcraft'
 import { azimuthalEquidistantChoice, equalEarthChoice, equirectangularChoice, interruptedMollweideChoice, mollweideChoice, orthographicChoice, stereographicChoice, type ProjectionChoice } from '@dajiaohuang/orbcraft/projections/catalog'
@@ -27,6 +28,8 @@ import { BASIS_GLYPHS, PLACEMENT_BASES, PLACEMENT_REGISTRY } from '../content/pl
 
 // The globe (three and the library's PlanetObject) is its own chunk, fetched when the reader asks for it.
 const GlobeView = lazy(() => import('./GlobeView'))
+const extentById = new Map(marsExtents.features.map(feature => [feature.id, feature]))
+
 type Layers = { relief: boolean; iau: boolean; authored: boolean; regions: boolean; horz: boolean; grid: boolean }
 // The menu from the library's catalogue (orbcraft 0.25 `./projections/catalog`): names in both languages, and each
 // projection beyond the core five loads its own chunk on first choice. Stereographic opens on a pole (conformal, for
@@ -110,7 +113,7 @@ export default function MapPage({ focus }: { focus: string | null }) {
     const entry = index.entries.find(e => e.id === focus)
     if (entry?.point) {
       const viewport = view.current?.measure().viewport
-      const zoom = viewport ? fitZoom(state.current.projection, viewport, 24) + 1 : 1.5
+      const zoom = viewport && Math.min(viewport.width, viewport.height) > 48 ? fitZoom(state.current.projection, viewport, 24) + 1 : 1.5
       state.current.camera = normalizeCamera({ longitude: entry.point[0], latitude: entry.point[1], zoom: Math.max(state.current.camera.zoom, zoom) }, state.current.projection, LIMITS)
       view.current?.controller.jumpTo(state.current.camera)
     }
@@ -253,7 +256,22 @@ export default function MapPage({ focus }: { focus: string | null }) {
 
     const visible = (e: IndexEntry) => e.point && ((e.layer === 'authored' && s.layers.authored) || (e.layer === 'science' && s.layers.iau))
     const entries = s.index ? s.index.entries.filter(visible).sort((a, b) => (a.rank ?? 9) - (b.rank ?? 9)) : []
+    const regionalZoom = Math.min(width, height) > 48 ? fitZoom(s.projection, frame.viewport, 24) + 1 : Infinity
+    if (s.layers.iau) {
+      ctx.save()
+      ctx.strokeStyle = COLORS.iau
+      ctx.lineWidth = 1.2
+      ctx.setLineDash([4, 3])
+      ctx.beginPath()
+      for (const feature of marsExtents.features) {
+        if (frame.camera.zoom < regionalZoom && feature.id !== s.selected) continue
+        path({ type: 'MultiLineString', coordinates: feature.geometry.coordinates.flat() })
+      }
+      ctx.stroke()
+      ctx.restore()
+    }
     for (const e of entries) {
+      if (e.layer === 'science' && e.rank === 5 && frame.camera.zoom < regionalZoom && e.id !== s.selected) continue
       const p = project(e.point!)
       if (!p) continue
       const [x, y] = p
@@ -390,6 +408,7 @@ function Legend({ l }: { l: Lang }) {
     <div className="legend">
       <PlacementLegend bases={PLACEMENT_BASES} language={l} registry={PLACEMENT_REGISTRY} glyphs={BASIS_GLYPHS} />
       <p><i className="cross" />{t('IAU 正式地名（真实）', 'IAU name (real Mars)', l)}</p>
+      <p>{t('虚线：IAU 地名范围（MDIM 2.1）', 'Dashed lines: IAU naming extents (MDIM 2.1)', l)}</p>
     </div>
   )
 }
@@ -408,11 +427,13 @@ function Readout({ at: [lon, lat], index, relief, l }: { at: [number, number]; i
 
 function Panel({ entry, l, close }: { entry: IndexEntry; l: Lang; close: () => void }) {
   const science = entry.layer === 'science'
+  const extent = extentById.get(entry.id)
   return (
     <MapCard className="panel" position="top-right" headingLevel={2} title={tr(entry.name, l)} onClose={close} closeLabel={t('关闭', 'Close', l)}>
       <Badge className={`tag ${science ? 'sci' : 'ill'}`} tone={science ? undefined : 'illustrative'}>{science ? t('科学数据 · IAU 地名', 'Scientific · IAU name', l) : basisText(entry, l)}</Badge>
       {l === 'zh' && entry.name.zh && <p className="alt" lang="en">{entry.name.en}</p>}
       <p>{tr(entry.summary, l)}</p>
+      {extent && <p><a href={extent.properties.source}>{t('IAU 地名范围', 'IAU naming extent', l)}</a>{t('。', '. ', l)}{t('虚线标出地名适用范围，峡谷边缘不以此为准。', 'The dashed line marks where the name applies. The canyon rim requires separate measurements.', l)}</p>}
       <p><A href={`/entries/${encodeURIComponent(entry.id)}`}>{t('阅读条目 →', 'Read the entry →', l)}</A></p>
     </MapCard>
   )
