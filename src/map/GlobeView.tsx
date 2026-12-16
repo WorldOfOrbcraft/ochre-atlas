@@ -105,6 +105,7 @@ export default function GlobeView(props: GlobeViewProps) {
       const limb = 1 / camera3.position.length()
       const entries = s.index ? s.index.entries.filter(e => e.point && ((e.layer === 'authored' && s.showAuthored) || (e.layer === 'science' && s.showIau))).sort((a, b) => (a.rank ?? 9) - (b.rank ?? 9)) : []
       for (const entry of entries) {
+        if (entry.layer === 'science' && entry.rank === 5 && frame.camera.zoom < fit + 1 && entry.id !== s.selected) continue
         const [lon, lat] = entry.point!
         place.copy(unitPosition([lon, lat]))
         if (place.dot(toward) <= limb + 0.02) continue
