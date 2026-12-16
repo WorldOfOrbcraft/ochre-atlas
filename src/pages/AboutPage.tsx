@@ -67,6 +67,17 @@ export default function AboutPage() {
         <li>{t('地图引擎：', 'Map engine: ', l)}<a href="https://github.com/WorldOfOrbcraft/orbcraft">Orbcraft</a> 0.26.0 (MIT).</li>
         <li>{t('整个图集的数据包（orbcraft.content/v1）：', 'The whole atlas as a data pack (orbcraft.content/v1): ', l)}<a href="/data/ochre-atlas.pack.json">ochre-atlas.pack.json</a></li>
       </ul>
+      <figure style={{ margin: '2rem 0' }}>
+        <a href="/relief/impact-crater.png" aria-label={zh ? '查看原尺寸地貌图' : 'View full-size relief'}>
+          <img loading="lazy" width="960" height="720" style={{ width: '100%', height: 'auto' }}
+            src="/relief/impact-crater.png" alt={zh ? '沿坑缘向下追踪阶梯状内壁，直到坑底。中央隆起和环形坑缘彼此分离。' : 'Trace the rim down the stepped inner wall to the floor. The central rise is separate from the rim.'} />
+        </a>
+        <figcaption>
+          <strong>{zh ? '撞击坑地貌 · 原创示意' : 'Crater cross-section in relief · Original illustration'}</strong>
+          <p>{zh ? '沿坑缘向下追踪阶梯状内壁，直到坑底。中央隆起和环形坑缘彼此分离。 此模型不对应地图上的具体地点。' : 'Trace the rim down the stepped inner wall to the floor. The central rise is separate from the rim. This model represents no specific mapped location.'}</p>
+          <a href="/relief/impact-crater-light.glb" download>{zh ? '下载轻量三维模型' : 'Download lightweight 3D model'} (GLB)</a>
+        </figcaption>
+      </figure>
     </div>
   )
 }
