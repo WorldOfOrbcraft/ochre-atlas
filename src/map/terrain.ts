@@ -4,6 +4,7 @@
 import type { GeoProjection } from 'd3-geo'
 import type { ProjectionId, Viewport } from '@dajiaohuang/orbcraft'
 import { RasterProjectionCache, renderElevationPalette, renderElevationPaletteSliced, sampleElevation } from '@dajiaohuang/orbcraft/terrain'
+import { fastInverse } from '@dajiaohuang/orbcraft/terrain/fast-inverse'
 import molaUrl from './data/mola-0p5.bin?url'
 import { WorkerRpc } from '@dajiaohuang/orbcraft/render/worker'
 import { reliefFrom, type Relief, type ReliefArrays } from './relief-grid'
@@ -40,7 +41,7 @@ const cache = new RasterProjectionCache(8 * 1024 * 1024)
 
 /** RGBA pixels of the relief under a projection, `width` × `height` pixels covering `viewport` CSS pixels. */
 export function paintRelief(relief: Relief, projection: GeoProjection, projectionId: ProjectionId, viewport: Viewport, width: number, height: number, key: string): Uint8ClampedArray<ArrayBuffer> {
-  return renderElevationPalette(relief.grid, { projection, projectionId, viewport, width, height, shade: brightness(relief) }, MARS_PALETTE, cache, key) as Uint8ClampedArray<ArrayBuffer>
+  return renderElevationPalette(relief.grid, { projection, projectionId, viewport, width, height, shade: brightness(relief), inverse: fastInverse }, MARS_PALETTE, cache, key) as Uint8ClampedArray<ArrayBuffer>
 }
 
 export function elevationAt(relief: Relief | null, lon: number, lat: number): number | null {
