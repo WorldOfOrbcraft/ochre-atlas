@@ -2,7 +2,7 @@
 // places of the novels as this site places them (illustrative). A lazy chunk: three and the library's PlanetObject load
 // when a reader asks for the globe, not with the map. The vertical exaggeration is drawn, labelled and the reader's own.
 import { useEffect, useRef, useState } from 'react'
-import * as THREE from 'three'
+import { PerspectiveCamera, SRGBColorSpace, Scene, Vector3, WebGLRenderer } from 'three'
 import { fitZoom, normalizeCamera, type Camera, type ElevationGrid } from '@dajiaohuang/orbcraft'
 import { sampleElevation } from '@dajiaohuang/orbcraft/terrain'
 import { defaultGestures, mapCameras, mountCameraView, tapPick, type CameraViewFrame } from '@dajiaohuang/orbcraft/view/interact'
@@ -49,28 +49,28 @@ export default function GlobeView(props: GlobeViewProps) {
   useEffect(() => {
     const el = host.current
     if (!el) return
-    let renderer: THREE.WebGLRenderer
+    let renderer: WebGLRenderer
     try {
-      renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false })
+      renderer = new WebGLRenderer({ antialias: true, alpha: false })
     } catch (error) {
       latest.current.onUnavailable(String(error))
       return
     }
-    renderer.outputColorSpace = THREE.SRGBColorSpace
+    renderer.outputColorSpace = SRGBColorSpace
     renderer.setClearColor(0x0d0a0a)
     renderer.domElement.className = 'globe-gl'
     const overlay = document.createElement('canvas')
     overlay.className = 'globe-labels'
     el.append(renderer.domElement, overlay)
 
-    const scene = new THREE.Scene()
-    const camera3 = new THREE.PerspectiveCamera(FOV, 1, 0.001, 100)
+    const scene = new Scene()
+    const camera3 = new PerspectiveCamera(FOV, 1, 0.001, 100)
     const planet = new PlanetObject(MARS)
     planet.surface.setTerrainStyle({ palette: MARS_PALETTE_ON_FLOOR, hillshade: true })
     scene.add(planet)
     // The relief is a Float32Array at run time (the worker's transfer); the GPU path wants that type, once, so the texture is not rebuilt.
     const terrain: ElevationGrid = { ...latest.current.relief.grid, values: latest.current.relief.grid.values instanceof Float32Array ? latest.current.relief.grid.values : Float32Array.from(latest.current.relief.grid.values) }
-    const place = new THREE.Vector3(), right = new THREE.Vector3(), up = new THREE.Vector3(), toward = new THREE.Vector3(), light = new THREE.Vector3()
+    const place = new Vector3(), right = new Vector3(), up = new Vector3(), toward = new Vector3(), light = new Vector3()
     let dots: Dot[] = []
 
     function draw(frame: CameraViewFrame) {
