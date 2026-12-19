@@ -13,7 +13,7 @@ Burroughs" are that company's trademarks and are used here only to describe the 
 - **Illustrative**: where the novels' places sit on the real planet, worked out from the novels' own coordinates
   (karads from the meridian of Horz), distances and bearings ([docs/data-provenance.md](docs/data-provenance.md)).
 
-Built on [Orbcraft](https://github.com/WorldOfOrbcraft/orbcraft) 0.17.0 (vendored tarball).
+Built on [Orbcraft](https://github.com/WorldOfOrbcraft/orbcraft) (upstream GitHub release tarball; version in `package.json` and `bun.lock`).
 
 ```sh
 bun install
