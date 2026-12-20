@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { t, tr, useLang, type Lang } from '../i18n'
 import { A } from '../shell'
+import { Breadcrumbs } from '@dajiaohuang/orbcraft/react/shell'
 import { loadEntry } from '../content/data'
 import type { EntryFile, Fact } from '../content/types'
 import { BOOK_PG, bookTitle, typeLabel } from '../content/labels'
@@ -23,7 +24,7 @@ export default function EntryPage({ id }: { id: string }) {
   const p = entry?.placement
   return (
     <article className="page entry">
-      <p className="crumbs"><A href="/entries">{t('条目', 'Entries', l)}</A> › <A href={`/entries?kind=${meta.type}`}>{typeLabel(meta.type, l)}</A></p>
+      <Breadcrumbs className="crumbs" label={t('路径', 'Breadcrumb', l)} items={[{ label: t('条目', 'Entries', l), href: '/entries' }, { label: typeLabel(meta.type, l), href: `/entries?kind=${meta.type}` }]} />
       <h1>{tr(meta.name, l)}{l === 'zh' && meta.name.zh && <small lang="en">{meta.name.en}</small>}</h1>
       <p className="lede">{tr(meta.summary, l)}</p>
       {meta.point && <p><A href={`/?focus=${encodeURIComponent(id)}`} className="button">{t('在地图上查看', 'Show on the map', l)}</A></p>}

@@ -6,6 +6,7 @@ import '@dajiaohuang/orbcraft/styles/tokens.css'
 import '@dajiaohuang/orbcraft/styles/base.css'
 import '@dajiaohuang/orbcraft/styles/components.css'
 import '@dajiaohuang/orbcraft/styles/ui.css'
+import '@dajiaohuang/orbcraft/styles/kit.css'
 import './style.css'
 
 // Start an entry page's data alongside the lazy page chunk, not after it.
